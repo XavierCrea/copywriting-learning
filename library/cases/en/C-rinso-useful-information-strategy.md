@@ -62,6 +62,13 @@ Evidence status: Results are reported or relayed by the source; not independentl
 
 A named substance and location help readers recognize a task; the short direction makes the next action clear. This demonstrates navigation only. Any actual treatment must come from current product and fabric guidance.
 
+## Verified original English quotations
+
+- **Headline & subhead (Appendix):** “How to take out STAINS / USE RINSO AND FOLLOW THESE EASY DIRECTIONS”
+- **Opening & scope caveat:** “What many women don’t know is that Rinso also works like a charm on most common stains — if you know how to go about it. Here are some simple, tested hints from the scientists at Lever Brothers Company. Be sure fabric is colorfast and washable before following these directions.”
+
+*English original edition:* David Ogilvy, *Ogilvy on Advertising*, First Vintage Books Edition (1985), EPUB (ISBN 978-0-8041-7005-5), Appendix verbatim ad text (verified 2026-12-04).
+
 ## Sources
 
 - David Ogilvy, *Ogilvy on Advertising*, full-color Chinese edition, China Machine Press, first edition and first printing August 2013; printed pp. 76–77, 253–254; source PDF pp. 85–86, 262–263. Page references are to this Chinese edition.

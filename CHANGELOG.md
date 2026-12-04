@@ -2,6 +2,13 @@
 
 [English](CHANGELOG.en.md)
 
+## v1.5.2
+
+- **新增 Harry Dry《Marketing Examples》高信噪比改写与冷邮件实证包（`catalog.json` `r14`）**：精读 11 篇官网原文及 16 张关键配图，新增 11 项来源（`S-me-*`）、4 条方法（`M-032` 逐句排雷与去落地页黑话、`M-033` 单句八重古典修辞节奏、`M-034` B2B 冷邮件 PPP/先给价值/请教信/单句问、`M-035` 单问题采集客户原话与餐桌朗读检验）与 4 组中英双语案例卡（`C-me-*`）。
+- **补全四本经典著作一手英文原版回填（`catalog.json` `r15`–`r16`）**：核验 *Ogilvy on Advertising*、*The Adweek Copywriting Handbook*、*The Copywriter's Handbook*（第 4 版）与 *Influence, New and Expanded*（2021）四本英文原版 EPUB，新增 4 项英文原版来源（支持 `format: "epub"` 章节定位），为 29 篇经典案例补录逐字核验的一手英文原句与英文版出处（同步修正劳斯莱斯正文英文原版 `607 words` 校对），并将 2021 扩充版已移除的 `C-cialdini-sanka-authority` 诚实标为 `en_translated`。全库现为 **41 来源 · 35 方法（`M-001`–`M-035`） · 58 组中英双语案例（116 份卡） · 1 实证声音母版 · 1 反馈**。
+- **落地首套实证英文声音母版 `V-candid-product-en`**：实采 Basecamp、Linear、Stripe 与 Marketing Examples 公开英文原页，沉淀清醒产品官派语域母版（`library/voices/V-candid-product-en.md` & `voices.json`，`language: "en"`，`evidence_stage: "source_verified"`），并在 `voices/README.md` 确立双语通用、声音母版按 `language` 分轨防串味规范。
+- **升级 `scripts/library.py` 语种精准分轨与对应卡片路由**：新增 `--lang en|zh` 筛选（`search` 与 `get` 均支持）并自动输出 `preferred_markdown_path`（`--lang en` 优先指向 `cases/en/` 原句卡，`--lang zh` 仅命中纯中文原生案例与中文母版，不传 `--lang` 时跨语言借骨架）；同步将三行双语调用规则固化进 [SKILL.md](SKILL.md) 与 [references/writing.md](references/writing.md)。
+
 ## v1.5.1
 
 - **修复 `scripts/qa_check.py` 数值与单位子串漏洞并明确检查边界**：`--require` / `--forbid` 对型号、电压、电流、尺寸等含 ASCII 字母数字的词改用完整边界匹配（`10V` 不再误匹配 `110V`，`15A` 不再误匹配 `115A` 或 `15Ah`）；将英文 AI 套话词中的 `seamless` 收窄为营销搭配，避免误伤 `seamless tubing` 等工程术语；输出结果新增 `verdict` 与 `fact_claims_verified: false`，明确区分“格式与词表通过”和“事实/交期已核验”；新增 `tests/test_qa_check.py` 回归测试。

@@ -26,8 +26,17 @@
 
 The first line names the object, action, and restriction. The second gives two short clauses parallel weight and places *out* and *on* at the ends. It works where the product is already identified. State the Model A limit beside the claim.
 
+## Verified original English quotations (4th Edition, Ch. 2)
+
+- **Indirect industrial headline:** “Ten Million to One, We Can Mix It.” (Sounds like betting odds; body reveals the mixer blends two fluids where one is ten million times thicker than the other.)
+- **Question headlines:** “Is Your Pump Costing You More to Operate Than It Should?” (Gorman-Rupp pumps); “Know the Secret to Moister, Richer Cake?” (Duncan Hines, updated example in 4th ed.).
+- **Command headline:** “Try Burning This Coupon” (Harshaw Chemical).
+- **The 4 U’s formula (Mark Ford):** *urgent, unique, ultra-specific, and useful* — rate each 1–4 and aim for 3 or 4 on at least three U’s.
+
 ## Fit and evidence
 
 Use this for a headline, subject line, or paid placement with a specific reading job. Bly’s 4U review can help reveal a vague claim. A real deadline or need should support any urgency. The source gives writing examples and the author’s account. Results for the exercise are unknown.
 
-Case ID `C-bly-headlines-filter-readers`.
+**Sources:** Robert W. Bly, *The Copywriter’s Handbook*, Fourth Edition (St. Martin’s Griffin, April 2020), EPUB (ISBN 978-1-250-23800-9), Ch. 2 (verified 2026-12-04); also cross-referenced with Chinese 3rd ed. PDF pp. 26–37.
+
+Case ID `C-bly-headlines-filter-readers` · source record version 2.

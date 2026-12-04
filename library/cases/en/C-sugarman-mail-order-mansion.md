@@ -51,6 +51,13 @@ Evidence status: Results are reported or relayed by the source; not independentl
 
 The parallel clauses move from attraction to an ownership question. Use this as a fictional planning exercise; first-person narration in published copy needs a real narrator or clear dramatization label.
 
+## Verified original English quotations
+
+- **Headline & subheadline (Ch. 30):** “Mail Order Mansion” / “It’s only 6 million dollars and comes complete with swimming pool, tennis court and a breathtaking view.”
+- **Opening & candid outcome (Ch. 30):** “Have I got a deal. And even if you don’t buy this home, you’ll love the story.” / “But I didn’t sell enough videos and the ad was a loss, as the house did not sell, either.”
+
+*English original edition:* Joseph Sugarman, *The Adweek Copywriting Handbook*, John Wiley & Sons (2007), EPUB (ISBN 978-0-470-05124-5), Ch. 30 (*Mail Order Mansion*, verified 2026-12-04).
+
 ## Sources
 
 - Joseph Sugarman, *The Adweek Copywriting Handbook*, Chinese translation published by CITIC Press, first edition September 2011, second printing November 2011; printed pp. 221–224; source PDF pp. 233–236. Page references are to this Chinese edition.

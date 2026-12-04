@@ -56,10 +56,19 @@ Evidence status: Results are reported or relayed by the source; not independentl
 
 Repeating *at seven* holds time constant while contrasting an experienced result with a device action. The wording is useful only when the current product can deliver that distinction under stated conditions. It is not a recovered line from the ad.
 
+## Verified original English quotations
+
+- **Headline:** “Magic Baloney”
+- **Subheadline:** “You’ll love the way we hated the Magic Stat thermostat until an amazing thing happened.”
+- **Picture caption:** “It had no digital readout, an ugly case and a stupid name. It almost made us sick.”
+- **Opening copy:** “You’re probably expecting our typical sales pitch, but get ready for a shock. For instead of trying to tell you what a great product the Magic Stat thermostat is, we’re going to tear it apart. Unmercifully.”
+- **Closing callback:** “Beauty is only skin deep and a name doesn’t really mean that much. But we sure wish those guys at Magic Stat would have named their unit something more impressive. Maybe something like Twinkle Temp.”
+
 ## Sources
 
-- Joseph Sugarman, *The Adweek Copywriting Handbook*, Chinese translation published by CITIC Press, first edition September 2011, second printing November 2011; printed pp. 212–216; source PDF pp. 224–228. Page references are to this Chinese edition.
+- Joseph Sugarman, *The Adweek Copywriting Handbook*, John Wiley & Sons (2007), EPUB (ISBN 978-0-470-05124-5), Ch. 8 (*Slippery Slide Examples*) & Ch. 16 (verified 2026-12-04).
+- Joseph Sugarman, *The Adweek Copywriting Handbook*, Chinese translation published by CITIC Press, first edition September 2011, second printing November 2011; printed pp. 212–216; source PDF pp. 224–228.
 
 Related methods: M-004 — Follow the reader’s questions; M-005 — Address material objections directly; M-011 — Support reader benefits with product facts; M-019 — Clarify the real offer and next step.
 
-Case ID `C-sugarman-magicstat-objection-sequence` · source record version 3. English case notes translate the maintained Chinese analysis. English practice added here is labeled separately and is not a recovered quotation from a historical ad.
+Case ID `C-sugarman-magicstat-objection-sequence` · source record version 4. Verbatim English quotations above are verified directly from the English EPUB edition; the original practice exercise remains labeled separately.

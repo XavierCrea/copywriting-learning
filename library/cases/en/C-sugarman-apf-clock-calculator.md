@@ -53,6 +53,13 @@ Evidence status: Results are reported or relayed by the source; not independentl
 
 The second structure forces a use moment and an observable consequence. If those blanks cannot be supported, keep researching the proposition instead of decorating *new* with superlatives.
 
+## Verified original English quotations
+
+- **Setup (Ch. 19):** “It was 1973 and the president and national sales manager of a calculator company, APF, came to me with their new product. They were all excited about it and felt that they had the greatest and most exciting breakthrough in electronics since the calculator was invented.”
+- **Client enthusiasm vs. buyer reality (Ch. 19):** “So confident were they that they were willing to pay for the cost of my test ad. ‘Joe, this product is so hot that you’ll sell millions,’ said the president of the company.”
+
+*English original edition:* Joseph Sugarman, *The Adweek Copywriting Handbook*, John Wiley & Sons (2007), EPUB (ISBN 978-0-470-05124-5), Ch. 19 (verified 2026-12-04).
+
 ## Sources
 
 - Joseph Sugarman, *The Adweek Copywriting Handbook*, Chinese translation published by CITIC Press, first edition September 2011, second printing November 2011; printed pp. 142–145; source PDF pp. 154–157. Page references are to this Chinese edition.

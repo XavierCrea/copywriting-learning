@@ -53,6 +53,12 @@ Evidence status: Results are reported or relayed by the source; not independentl
 
 Parallel passive clauses hold occasion and lasting use together; *after* changes the time horizon. The second claim requires an actual wearable design. This is new practice, not a translation of the historical ad.
 
+## Verified original English quotations
+
+- **Fad cliff (Ch. 19):** “He had a strong sense of history and prided himself on creating replicas of historic American objects—Paul Revere’s lantern, a statue of George Washington at Valley Forge... Then the bottom of his business fell out. Sales plummeted and he couldn’t figure out why. And it all happened just prior to July 4th, 1976—the date of the bicentennial celebration.”
+
+*English original edition:* Joseph Sugarman, *The Adweek Copywriting Handbook*, John Wiley & Sons (2007), EPUB (ISBN 978-0-470-05124-5), Ch. 19 (*Current Fads*, verified 2026-12-04).
+
 ## Sources
 
 - Joseph Sugarman, *The Adweek Copywriting Handbook*, Chinese translation published by CITIC Press, first edition September 2011, second printing November 2011; printed pp. 135–138; source PDF pp. 147–150. Page references are to this Chinese edition.

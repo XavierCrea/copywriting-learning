@@ -61,6 +61,12 @@ Evidence status: Results are reported or relayed by the source; not independentl
 
 Lead with the buyer's timing, preserve uncertainty through *check*, and qualify *currently* with a dated fact. Do not turn an expected shortage into a statement that today's stock is gone.
 
+## Verified original English quotations
+
+- **Exclusive scarcity information study (2021 ed., Ch. 6):** “The strongest support I know for this idea—that exclusive information is more persuasive information—comes from an experiment done by a student of mine who was also a successful businessman, the owner of a beef-importing company.”
+
+*English original edition:* Robert B. Cialdini, *Influence, New and Expanded*, Harper Business (2021), EPUB, Ch. 6 (*Scarcity*, verified 2026-12-04).
+
 ## Sources
 
 - Robert B. Cialdini, *Influence*, Chinese edition, China Renmin University Press, first edition and first printing May 2006; printed pp. 321–322; source PDF pp. 336–337. Page references are to this Chinese edition.

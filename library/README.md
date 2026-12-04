@@ -1,6 +1,6 @@
 # 文案案例库
 
-这里有 54 个案例和练习，每张卡提供原文观察、解读、可借用的步骤、适用边界和来源。可按写作困境检索，也可以用 --origin 按出处类别筛选。
+这里有 58 个案例和练习，每张卡提供原文观察、解读、可借用的步骤、适用边界和来源。可按写作困境检索，也可以用 --origin 按出处类别筛选。
 
 [返回项目首页](../../README.zh-CN.md) · [English index](README.en.md) · [查看可检索的资料库](catalog.json)
 
@@ -81,3 +81,10 @@
 - [细分市场五阶段成熟度与机制破局：香烟滤嘴演进与火花喷射器对比](cases/C-schwartz-sophistication-and-mechanism-shift.md)
 - [渐进共识、阻力重定义与真实降价理由：电视维修手册、力士药皂与 Collier 清仓信](cases/C-schwartz-gradualization-and-redefinition.md)
 - [媒介伪装、克制零形容词与广告架构重排：华尔街日报、大众汽车与四篇长文案对照](cases/C-schwartz-camouflage-and-ad-architecture.md)
+
+## Marketing Examples（Harry Dry）（4 例）
+
+- [Marketing Examples 逐句排雷改写集：Trello 橡皮擦、Frontend Mentor 去黑话与 Zenbu 破封闭标题](cases/C-me-sentence-audit-eraser-and-specifics.md)
+- [单句八重修辞拆解：从“One scoop. Once a day. Every day.”到 Dettol 与 AirTag](cases/C-me-eight-rhetorical-devices.md)
+- [B2B 冷邮件四组实战模式：PPP 三行结构、Ryan Doyle 先给价值、AndCo 请教信与 Dave Gerhardt 单句问](cases/C-me-b2b-cold-email-patterns.md)
+- [对话感写作与客户原话采集：Design Academy 单问题表与 14 条反“大喇叭腔”细则](cases/C-me-conversational-and-design-academy.md)

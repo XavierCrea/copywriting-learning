@@ -58,6 +58,12 @@ Evidence status: Results are reported or relayed by the source; not independentl
 
 Imperative verbs make evaluation concrete; *then decide* preserves agency. Place real cost, duration, and return conditions alongside it. This is new wording, not a promise that sampling doubles sales.
 
+## Verified original English quotations
+
+- **Amway BUG trial instruction (2021 ed., Ch. 2):** “The confidential Amway Career Manual then instructs the salesperson to leave the BUG with the customer ‘for 24, 48, or 72 hours, at no cost or obligation to her. Just tell her you would like her to try the products. . . . That’s an offer no one can refuse.’”
+
+*English original edition:* Robert B. Cialdini, *Influence, New and Expanded*, Harper Business (2021), EPUB, Ch. 2 (*Reciprocation*, verified 2026-12-04).
+
 ## Sources
 
 - Robert B. Cialdini, *Influence*, Chinese edition, China Renmin University Press, first edition and first printing May 2006; printed pp. 33–38, 40–43; source PDF pp. 48–53, 55–58. Page references are to this Chinese edition.

@@ -1,6 +1,6 @@
 # copywriting-learning · 实证商业文案技能包
 
-[English README](README.md) · [实战一：同一产品 × 六大体裁](#实战一同一产品--六大体裁防火墙kova-64-电动磨豆机) · [实战二：B2B 展会客户跟进](#实战二b2b-客户沟通展会发完目录已读不回) · [技能架构与工作原理](#技能架构与工作原理) · [面向人群](#面向人群who-is-this-for) · [知识库全景](#知识库全景概览-catalogjson-r13) · [快速上手](#快速上手)
+[English README](README.md) · [实战一：同一产品 × 六大体裁](#实战一同一产品--六大体裁防火墙kova-64-电动磨豆机) · [实战二：B2B 展会客户跟进](#实战二b2b-客户沟通展会发完目录已读不回) · [技能架构与工作原理](#技能架构与工作原理) · [面向人群](#面向人群who-is-this-for) · [知识库全景](#知识库全景概览-catalogjson-r16) · [快速上手](#快速上手)
 
 ## 告别 AI 文案的“废话堆砌与体裁串味”：懂该说什么，更懂在不同载体该克制掉什么
 
@@ -10,7 +10,7 @@
 - **不让案例库把大模型“教成套路腔”**：面对方向未定的短标题、广告主标与视频前 3 秒钩子，刻意保留 1 个**由干净子代理在零技能上下文下盲产的「原生自由对照位」**。
 - **不拿重流程拖慢小改稿与常规新稿**：任务启动按轻重自动分流（局部微调 / 常规明确起稿 / 审稿诊断 / 按需升级查案例与盲产），客观门禁 `QA-1`–`QA-5` 盯紧会让买家买错东西的细节，不以个人风格偏好退稿。
 
-**v1.5.1 · `catalog.json` `r13` · 26 项核验信源 · 31 条可检索方法（`M-001`–`M-031`） · 54 组中英双语案例（108 份卡） · 六大体裁防火墙 · `qa_check.py` 边界精确机检 · 按需原生自由对照位**
+**v1.5.2 · `catalog.json` `r16` · 41 项核验信源 · 35 条可检索方法（`M-001`–`M-035`） · 58 组中英双语案例（116 份卡，经典书目补齐一手英文原句） · 1 套实证英文声音母版（`V-candid-product-en`） · `--lang en|zh` 双语分轨 · 六大体裁防火墙 · `qa_check.py`**
 
 [浏览中文案例索引](library/README.md) · [English Case Index](library/README.en.md) · [写作指南与六大体裁](references/writing.md) · [客观验收门禁](references/copy-qa-gate.md) · [实证声音母版规范](library/voices/README.md) · [搭配 `art-direction-learning` 联动](https://github.com/XavierCrea/art-direction-learning)
 
@@ -49,7 +49,7 @@
 
 ### 1. 轻重按需分流 + 六大体裁防火墙
 
-`copywriting-learning v1.5.1` 拒绝替写作者提前做死决定，启动时先按任务轻重分流，只有遇到卡点、方向未定或整页重构时才升级调用案例库与干净子代理：
+`copywriting-learning v1.5.2` 拒绝替写作者提前做死决定，启动时先按任务轻重分流，只有遇到卡点、方向未定或整页重构时才升级调用案例库与干净子代理：
 
 ```mermaid
 flowchart LR
@@ -57,7 +57,7 @@ flowchart LR
     TRI -->|"1. 局部改写 / 快回"| FAST["直接精修<br/>仅过 QA-1–QA-5 红线"]
     TRI -->|"2. 事实与方向明确的常规起稿"| DIRECT["过体裁默认边界直接写<br/>不强行查案例或盲产"]
     TRI -->|"3. 审稿 / 诊断旧稿"| REV["四条审稿习惯<br/>定位最贵断层 · 不造假改写"]
-    TRI -->|"4. 卡壳 / 方向未定 / 整页重构"| DRAFT["按需升级四步实证流<br/>查 54 组案例 + 短钩子留原生对照位"]
+    TRI -->|"4. 卡壳 / 方向未定 / 整页重构"| DRAFT["按需升级四步实证流<br/>查 58 组案例 (--lang 分轨) + 短钩子留原生对照位"]
     DIRECT --> QA["客观验收门禁 QA-1–QA-5<br/>含买家误解自检 + qa_check.py 精确边界机检"]
     DRAFT --> QA
     REV --> QA
@@ -70,27 +70,27 @@ flowchart LR
 | **六大体裁防火墙与写作流** | [references/writing.md](references/writing.md) | 确立 6 类体裁的**默认分工**（防把详情页规则硬套到品牌广告），同时按读者当前动作与是否独立传播允许合理例外（如 B2B 工程师在信息流靠核心规格选型的技术卡）；冷流量与红海竞争按需调用 `M-028`、`M-029`。 |
 | **客观验收门禁 + 精确边界机检** | [references/copy-qa-gate.md](references/copy-qa-gate.md) · [scripts/qa_check.py](scripts/qa_check.py) | `QA-1` 增加**“买家只看这句会以为拿到什么”**防误购自检；`qa_check.py` 对电压/电流/型号/尺寸采用完整边界匹配（`10V` 不再误匹配 `110V`），不误伤 `seamless tubing` 等工程术语，并显式标明仅作格式与词表检查（`fact_claims_verified: false`）。 |
 | **原生自由对照位（防案例腔）** | [references/writing.md](references/writing.md) §四 | 短标题、广告主标、视频开场钩子方向未定时，在 1–2 个案例推导角度外，由**零技能上下文的干净子代理**盲产 1 个原生角度；用户选中后只过 `QA-1`–`QA-5`，绝不修回套路腔。 |
-| **实证声音母版空架子** | [library/voices/README.md](library/voices/README.md) | 严禁凭空编造声音模板；仅在用户提供 3+ 篇真实品牌范文并获准后，按统一结构抽取实证声音母版（当前 `0` 条占位，用户既有品牌规范始终优先）。 |
-| **中英检索与原子演进工具链** | [scripts/library.py](scripts/library.py) · [references/learning.md](references/learning.md) | 支持 CJK bi-gram 自然口语检索、领域同义词扩展、方法自动关联 `linked_case_ids`、`apply-patch` 原子更新（保留 5 版快照）与 `feedback add` 反馈回写。 |
+| **实证声音母版库（中英分轨）** | [library/voices/README.md](library/voices/README.md) | 严禁凭空编造声音模板；严格按 `language`（`en` / `zh`）独立建卡防串味。已内置首套实证英文母版 `V-candid-product-en`（实采 Basecamp、Linear、Stripe 与 Marketing Examples），用户既有品牌规范始终优先。 |
+| **中英检索、`--lang` 路由与原子演进** | [scripts/library.py](scripts/library.py) · [references/learning.md](references/learning.md) | 支持 CJK bi-gram 自然口语检索、`--lang en|zh` 语种精准过滤与 `preferred_markdown_path` 自动切卡（`cases/en/` vs `cases/`）、EPUB 章节定位、`apply-patch` 原子更新与 `feedback add`。 |
 | **按需图字交接协议** | [references/writing.md](references/writing.md) §三 | 纯文字交付不附加冗余表单；需要搭配 [`art-direction-learning`](https://github.com/XavierCrea/art-direction-learning) 出图时，清晰交接「图字分工」「图内 vs 图外边界」与「硬保留项」。 |
 
 ### 2. 仓库即技能：平铺结构一览
 
 ```text
 copywriting-learning/
-├── SKILL.md                   # 技能主入口与轻重按需分流（v1.5.1）
+├── SKILL.md                   # 技能主入口、按需分流与双语 --lang 路由（v1.5.2）
 ├── references/                # 按需加载指南（保持精简）
-│   ├── writing.md             # 六大体裁防火墙、VoC、症状路由、图文交接与原生对照位
+│   ├── writing.md             # 六大体裁防火墙、VoC、双语路由、图文交接与原生对照位
 │   ├── copy-qa-gate.md        # QA-1–QA-5 客观验收红线、买家误解自检与 12 种渠道预设
 │   ├── learning.md            # 拆书、拆案与实战反馈入库指南
 │   ├── knowledge-contract.md  # Schema、证据分级与补丁格式规范
 │   └── source-guide.md        # 来源核验与引证边界
-├── library/                   # 双语可检索知识库（catalog.json r13）
-│   ├── catalog.json           # 26 来源 · 31 方法 · 54 案例 · 1 反馈
-│   ├── cases/ & cases/en/     # 54 组（108 份）中英双语案例卡片
-│   └── voices/                # 实证声音母版规范与模板（按需由真实范文沉淀）
+├── library/                   # 双语可检索知识库（catalog.json r16）
+│   ├── catalog.json           # 41 来源 · 35 方法 · 58 案例 · 1 反馈
+│   ├── cases/ & cases/en/     # 58 组（116 份）中英双语案例卡片
+│   └── voices/                # 实证声音母版（按语种分轨，含 V-candid-product-en）
 ├── scripts/
-│   ├── library.py             # 中英 CJK bi-gram 检索、批量 get、原子补丁与校验
+│   ├── library.py             # 中英检索（--lang en|zh）、批量 get、原子补丁与校验
 │   └── qa_check.py            # 零依赖离线精确边界质检脚本（12 种体裁预设）
 ├── tests/                     # qa_check.py 边界与防误伤回归测试
 ├── docs/                      # 实战完整演练页（KOVA 64 一物六用 & B2B 展会跟进）
@@ -110,12 +110,13 @@ copywriting-learning/
 
 ---
 
-## 知识库全景概览 (`catalog.json` `r13`)
+## 知识库全景概览 (`catalog.json` `r16`)
 
 全库通过 `learning_origin` 严格区分**经典原著典籍（`book_canon`）**、**外部实证与方法基准（`benchmark_study`）**、**实战共创拆解（`co_dissected_teardown`）**与**任务反馈（`task_feedback`）**，所有经典案例均区分原作观察、可迁移写法与现代 `QA-1`–`QA-5` 边界：
 
-| 来源与分类 (`learning_origin`) | 已核阅的核心著作、研究与案例（共 `26` 项） | 提炼的方法（`31` 条）与双语案例（`54` 组 = `108` 份卡） |
+| 来源与分类 (`learning_origin`) | 已核阅的核心著作、研究与案例（共 `41` 项） | 提炼的方法（`35` 条）与双语案例（`58` 组 = `116` 份卡） |
 | :--- | :--- | :--- |
+| **Harry Dry《Marketing Examples》** (`benchmark_study`) | 实采核验 11 篇官网原文与 16 张关键配图（17 条精修、转化文案、形容词短论、八重修辞、5 篇冷邮件拆解、对话感指南与 Design Academy VoC 采集） | 净增 `M-032`–`M-035` · `4` 组双语案例（逐句排雷改写、单句八重修辞、B2B 冷邮件四模式、对话感与客户原话采集） |
 | **Eugene M. Schwartz《Breakthrough Advertising》** (`book_canon`) | 2004 Boardroom 复刻版核验（Ch. 1–14 正文与跋完整，引言末约两页与索引缺失如实标 `partial_review`） | 净增 `M-028`–`M-031` + 增量升级 `M-005`/`006`/`009`/`012`/`019` · `4` 组高密度双语主题卡（五阶段认知与 Postum 重启、五阶段成熟度与机制破局、渐进共识/重定义/Collier 降价理由、媒介伪装/克制零形容词/架构重排） |
 | **Joseph Sugarman《文案训练手册》** (`book_canon`) | 滑梯效应、买家提问序列、安装顾虑前置、单款聚焦、真实细节与试吃体验 | `M-001`–`M-006`、`M-016`–`M-019`、`M-022`–`M-023` · `13` 组双语案例（Fireball、DC-10、Magic Stat、瑞士军表、葡萄柚、秤重问询等） |
 | **David Ogilvy《奥格威谈广告》** (`book_canon`) | 具象品质细节、定位连贯性、可查用信息广告、买家可重算净收益账本、服务实证、第二名挑战者定位 | `M-008`–`M-015` · `7` 组双语案例（劳斯莱斯、多芬、林索、壳牌车队油、沃勒斯、壳牌管道、爱维斯） |
@@ -148,17 +149,17 @@ git clone https://github.com/XavierCrea/copywriting-learning.git .agents/skills/
 在技能根目录（含 `SKILL.md`）运行：
 
 ```bash
-# 1. 中英文自然口语检索（--brief 最省上下文，支持 --kind / --channel / --origin）
-python3 scripts/library.py search "红海同质化卖点买家麻木" --brief --limit 3
-python3 scripts/library.py search "cold traffic awareness headline" --brief --limit 3
+# 1. 中英文自然口语检索（--brief 最省上下文，--lang en|zh 自动过滤语种并切卡）
+python3 scripts/library.py search "冷邮件 没回复" --lang en --brief --limit 3
+python3 scripts/library.py search "清醒 去黑话" --kind voices --lang en --brief
 
 # 2. 批量调取方法（自动带出 linked_case_ids）与案例
-python3 scripts/library.py get M-028 M-029 C-schwartz-sophistication-and-mechanism-shift
+python3 scripts/library.py get M-034 C-me-b2b-cold-email-patterns --lang en
 
 # 3. 交付前跑客观质检门禁（支持 brand_ad / outdoor_short / meta_primary / editorial_long / video_hook / pdp_section / cold_email 等 12 种预设）
 python3 scripts/qa_check.py --file draft.txt --preset brand_ad
 
-# 4. 校验资料库完整性、文件存在性与 54 篇英文卡片同步指纹
+# 4. 校验资料库完整性、文件存在性与 58 篇英文卡片同步指纹
 python3 scripts/library.py validate --check-files
 python3 tools/check_translations.py
 ```

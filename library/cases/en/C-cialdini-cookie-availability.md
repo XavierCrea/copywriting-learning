@@ -63,6 +63,12 @@ Evidence status: Results are reported or relayed by the source; not independentl
 
 *As of* dates the claim, *this batch* bounds the count, and *confirmed* distinguishes a commitment from an estimate. Add a demand explanation only if records support it; the number alone says nothing about product quality.
 
+## Verified original English quotations
+
+- **Worchel cookie jar finding (2021 ed., Ch. 6):** “As we might expect from the scarcity principle, when the cookie was one of only two available, it was evaluated more favorably than when it was one of ten. The cookie in short supply was rated as more desirable to eat in the future, more attractive as a consumer item, and more costly than the identical cookie in abundant supply.”
+
+*English original edition:* Robert B. Cialdini, *Influence, New and Expanded*, Harper Business (2021), EPUB, Ch. 6 (*Scarcity*, verified 2026-12-04).
+
 ## Sources
 
 - Robert B. Cialdini, *Influence*, Chinese edition, China Renmin University Press, first edition and first printing May 2006; printed pp. 323–324, 327–328, 334; source PDF pp. 338–339, 342–343, 349. Page references are to this Chinese edition.

@@ -62,10 +62,17 @@ Evidence status: Results are reported or relayed by the source; not independentl
 
 The first sentence names the concern; *here* directs attention to evidence; the time qualifier limits interpretation. Use only an authentic, dated image of that site, and explain what the image cannot show.
 
+## Verified original English quotations
+
+- **Headline & reveal:** “Wouldn’t you protest if Shell ran a pipeline through this beautiful countryside? / They already have!”
+- **First-person proof:** “It is five years since the line was laid, and as I fly along the route today, even I can see no sign of it. ... Every foot of the way was photographed before digging started, and the vegetation restored the way the record showed it … even to the exact varieties of grass.”
+- **Sign-off:** “You can be sure of Shell”
+
 ## Sources
 
-- David Ogilvy, *Ogilvy on Advertising*, full-color Chinese edition, China Machine Press, first edition and first printing August 2013; printed pp. 190–191, 269–270; source PDF pp. 199–200, 278–279. Page references are to this Chinese edition.
+- David Ogilvy, *Ogilvy on Advertising*, First Vintage Books Edition (1985; text copyright 1983), EPUB (ISBN 978-0-8041-7005-5), Appendix verbatim ad text (verified 2026-12-04).
+- David Ogilvy, *Ogilvy on Advertising*, full-color Chinese edition, China Machine Press, first edition and first printing August 2013; printed pp. 190–191, 269–270; source PDF pp. 199–200, 278–279.
 
 Related methods: M-005 — Address material objections directly; M-011 — Support reader benefits with product facts; M-015 — Align image, headline, and body around one promise.
 
-Case ID `C-shell-pipeline-objection` · source record version 3. English case notes translate the maintained Chinese analysis. English practice added here is labeled separately and is not a recovered quotation from a historical ad.
+Case ID `C-shell-pipeline-objection` · source record version 4. Verbatim English quotations above are verified directly from the English EPUB edition; the original practice exercise remains labeled separately.

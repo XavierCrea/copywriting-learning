@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "revision": 13,
-  "updated_at": "2026-12-03",
+  "revision": 16,
+  "updated_at": "2026-12-04",
   "sources": [
     {
       "id": "S-sugarman-adweek-cn-2011",
@@ -1167,6 +1167,291 @@
           "locator": "PDF pp. 2–12 (Foreword, Preface, Introduction truncated), pp. 13–17 (Contents), pp. 18–237 (Ch. 1–14 full text & reproduced sample ads on PDF pp. 200–201, 220–221, 224–225, 228–229, 232–233), pp. 238–239 (Epilogue)."
         }
       ],
+      "version": 1
+    },
+    {
+      "id": "S-me-copywriting-tips",
+      "kind": "web",
+      "title": "17 tips for great copywriting",
+      "author": "Harry Dry",
+      "publisher": "Marketing Examples",
+      "series": "Marketing Examples — Copywriting",
+      "url": "https://marketingexamples.com/copywriting/tips",
+      "published_at": null,
+      "retrieved_at": "2026-12-04",
+      "reading_status": "full_review",
+      "reviewed_locations": [
+        "全文 17 条要点（Tips 1–17），并逐一核阅关键配图：Trello（ctt1.png）、Frontend Mentor（ctt13.png）、Lemonade（ctt12d.png）、Zenbu（ctt14.png）。"
+      ],
+      "learning_origin": "benchmark_study",
+      "version": 1
+    },
+    {
+      "id": "S-me-copywriting-conversion",
+      "kind": "web",
+      "title": "7 practical ways to write copy that converts",
+      "author": "Harry Dry",
+      "publisher": "Marketing Examples",
+      "series": "Marketing Examples — Copywriting",
+      "url": "https://marketingexamples.com/copywriting/conversion",
+      "published_at": null,
+      "retrieved_at": "2026-12-04",
+      "reading_status": "full_review",
+      "reviewed_locations": [
+        "全文 7 条要点与 Summary（含不可证伪笼统宣称 vs. 具体细节、Call-to-value vs. Call-to-action、Etsy 与 Amazon Handmade 语域对照）。"
+      ],
+      "learning_origin": "benchmark_study",
+      "version": 1
+    },
+    {
+      "id": "S-me-copywriting-adjectives",
+      "kind": "web",
+      "title": "“How can I do the ad without any adjectives?”",
+      "author": "Harry Dry",
+      "publisher": "Marketing Examples",
+      "series": "Marketing Examples — Copywriting",
+      "url": "https://marketingexamples.com/copywriting/adjectives",
+      "published_at": null,
+      "retrieved_at": "2026-12-04",
+      "reading_status": "full_review",
+      "reviewed_locations": [
+        "全文短论及 Vogue cover shot on iPhone 7 配图说明（“Adjectives are okay. Just ideas don't start with them.”）。"
+      ],
+      "learning_origin": "benchmark_study",
+      "version": 1
+    },
+    {
+      "id": "S-me-rhetorical-devices",
+      "kind": "web",
+      "title": "One line. Eight Rhetorical Devices.",
+      "author": "Harry Dry",
+      "publisher": "Marketing Examples",
+      "series": "Marketing Examples — Copywriting",
+      "url": "https://marketingexamples.com/copywriting/rhetorical-devices",
+      "published_at": null,
+      "retrieved_at": "2026-12-04",
+      "reading_status": "full_review",
+      "reviewed_locations": [
+        "全文 8 项修辞定义与作用，并核阅前 5 组原图实例（nl1.png Parallelism、nl2aa.png Antithesis、nl3aa.png Scesis onomaton、nl5aa.png Polyptoton、nl4aa.png Asyndeton）。"
+      ],
+      "learning_origin": "benchmark_study",
+      "version": 1
+    },
+    {
+      "id": "S-me-sales-ppp",
+      "kind": "web",
+      "title": "My favourite sales email pattern",
+      "author": "Harry Dry",
+      "publisher": "Marketing Examples",
+      "series": "Marketing Examples — Sales",
+      "url": "https://marketingexamples.com/sales/ppp",
+      "published_at": null,
+      "retrieved_at": "2026-12-04",
+      "reading_status": "full_review",
+      "reviewed_locations": [
+        "全文及 3 封三行冷邮件对比配图（nl1c.png：Sabba / Harry / Sara 三例 Personalise-Pain Point-Pitch）。"
+      ],
+      "learning_origin": "benchmark_study",
+      "version": 1
+    },
+    {
+      "id": "S-me-sales-step-by-step",
+      "kind": "web",
+      "title": "One thousand replies to cold emails",
+      "author": "Harry Dry",
+      "publisher": "Marketing Examples",
+      "series": "Marketing Examples — Sales",
+      "url": "https://marketingexamples.com/sales/step-by-step",
+      "published_at": null,
+      "retrieved_at": "2026-12-04",
+      "reading_status": "full_review",
+      "reviewed_locations": [
+        "全文 Steps 1–4，并核阅 Ryan Doyle 推特数据截图（rd1d.png：20.5K sent / 70.6% open / 6.2% reply）及 Value Upfront 模板图（rd6a.png）。"
+      ],
+      "learning_origin": "benchmark_study",
+      "version": 1
+    },
+    {
+      "id": "S-me-sales-advice-email",
+      "kind": "web",
+      "title": "Try writing “advice emails” instead of sales emails",
+      "author": "Harry Dry",
+      "publisher": "Marketing Examples",
+      "series": "Marketing Examples — Sales",
+      "url": "https://marketingexamples.com/sales/advice-email",
+      "published_at": null,
+      "retrieved_at": "2026-12-04",
+      "reading_status": "full_review",
+      "reviewed_locations": [
+        "全文 Ask for Advice / Personalisation 两节及 AndCo 原始冷邮件截图（andco2.png）。"
+      ],
+      "learning_origin": "benchmark_study",
+      "version": 1
+    },
+    {
+      "id": "S-me-sales-one-line-email",
+      "kind": "web",
+      "title": "Dave Gerhardt's 1 line sales email",
+      "author": "Harry Dry",
+      "publisher": "Marketing Examples",
+      "series": "Marketing Examples — Sales",
+      "url": "https://marketingexamples.com/sales/one-line-email",
+      "published_at": null,
+      "retrieved_at": "2026-12-04",
+      "reading_status": "full_review",
+      "reviewed_locations": [
+        "全文及 Dave Gerhardt 单行冷邮件示例图（dave1a.png）。"
+      ],
+      "learning_origin": "benchmark_study",
+      "version": 1
+    },
+    {
+      "id": "S-me-sales-funny-email",
+      "kind": "web",
+      "title": "How to write a funny cold email",
+      "author": "Harry Dry",
+      "publisher": "Marketing Examples",
+      "series": "Marketing Examples — Sales",
+      "url": "https://marketingexamples.com/sales/funny-email",
+      "published_at": null,
+      "retrieved_at": "2026-12-04",
+      "reading_status": "full_review",
+      "reviewed_locations": [
+        "全文 challenge of template emails、Self Awareness、Before you pitch、Force comparisons 与 Poor ending 五节。"
+      ],
+      "learning_origin": "benchmark_study",
+      "version": 1
+    },
+    {
+      "id": "S-me-conversational",
+      "kind": "web",
+      "title": "My guide to conversational copywriting",
+      "author": "Harry Dry",
+      "publisher": "Marketing Examples",
+      "series": "Marketing Examples — Copywriting",
+      "url": "https://marketingexamples.com/copywriting/conversational",
+      "published_at": null,
+      "retrieved_at": "2026-12-04",
+      "reading_status": "full_review",
+      "reviewed_locations": [
+        "全文 14 条对话感写作细则（1/ Don't write AT the reader 至 14/ Read it aloud at the kitchen table）。"
+      ],
+      "learning_origin": "benchmark_study",
+      "version": 1
+    },
+    {
+      "id": "S-me-customers-write-copy",
+      "kind": "web",
+      "title": "Let your customers write your copy for you",
+      "author": "Harry Dry",
+      "publisher": "Marketing Examples",
+      "series": "Marketing Examples — Copywriting",
+      "url": "https://marketingexamples.com/copywriting/customers",
+      "published_at": null,
+      "retrieved_at": "2026-12-04",
+      "reading_status": "full_review",
+      "reviewed_locations": [
+        "全文 Design Academy 单问题采集流程及首屏改版前后对照图（da.png）。"
+      ],
+      "learning_origin": "benchmark_study",
+      "version": 1
+    },
+    {
+      "id": "S-ogilvy-advertising-en-1985",
+      "kind": "book",
+      "format": "epub",
+      "language": "en",
+      "title": "Ogilvy on Advertising",
+      "author": "David Ogilvy",
+      "publisher": "Vintage Books / Penguin Random House (eBook ISBN 978-0-8041-7005-5)",
+      "edition": "First Vintage Books Edition (1985; original text copyright 1983), EPUB v3.1",
+      "original_availability": "citation_only",
+      "retrieved_at": "2026-12-04",
+      "reading_status": "partial_review",
+      "coverage_note": "核验用户提供的英文原版 EPUB 版权页（epub_cop_r1.htm）、第 2 章 Do your homework / Positioning（epub_c02_r1.htm）及附录原版广告全文（epub_bm2_r1.htm：Rolls-Royce 与 Shell Pipeline 全文）。",
+      "reviewed_locations": [
+        "OEBPS/Ogil_9780804170055_epub_cop_r1.htm (Copyright & Edition)",
+        "OEBPS/Ogil_9780804170055_epub_c02_r1.htm (Ch.2: Rolls-Royce 607 words, Dove, Shell Platformate, Avis positioning)",
+        "OEBPS/Ogil_9780804170055_epub_c09_r1.htm (Ch.9: Wallachs Stores 26-year campaign)",
+        "OEBPS/Ogil_9780804170055_epub_c11_r1.htm (Ch.11: B2B specificity & fleet saving calculation caption)",
+        "OEBPS/Ogil_9780804170055_epub_bm2_r1.htm (Appendix verbatim ads: Rolls-Royce, Dove, Rinso stain guide, Shell Anglesey pipeline)"
+      ],
+      "learning_origin": "book_canon",
+      "version": 2
+    },
+    {
+      "id": "S-sugarman-adweek-en-2007",
+      "kind": "book",
+      "format": "epub",
+      "language": "en",
+      "title": "The Adweek Copywriting Handbook",
+      "author": "Joseph Sugarman",
+      "publisher": "John Wiley & Sons, Inc. (ISBN 978-0-470-05124-5)",
+      "edition": "First English Edition (2007), Wiley EPUB",
+      "original_availability": "citation_only",
+      "retrieved_at": "2026-12-04",
+      "reading_status": "partial_review",
+      "coverage_note": "核验用户提供的英文原版 EPUB 版权页（part0003.html）、Ch.8 Slippery Slide Examples（part0019_split_002.html：Magic Stat 原文）、Ch.16 Technical Explanation（part0031_split_000.html）及 Ch.24 A Fluke of Nature（part0039_split_000–001.html：Royal Ruby Red Grapefruit 原文）。",
+      "reviewed_locations": [
+        "text/part0003.html (Copyright & ISBN)",
+        "text/part0019_split_001–003.html (Ch.8: Magic Stat & Precor rower confession)",
+        "text/part0027_split_004.html (Ch.16: Fireball pinball copy sequence)",
+        "text/part0028_split_002.html (Ch.17: Bathroom scale 66-to-43-word editing exercise)",
+        "text/part0031_split_000–001.html (Ch.18: Grading, objections, scale weight inquiry)",
+        "text/part0032_split_017,024,034.html (Ch.19: 1976 bicentennial fad, APF calculator, Swiss Army watch)",
+        "text/part0039_split_000–001.html (Ch.24: Royal Ruby Red Grapefruit)",
+        "text/part0041.html (Ch.26: DC-10 objection critique)",
+        "text/part0045_split_000.html (Ch.30: Mail Order Mansion)",
+        "text/part0048_split_000.html (Ch.33: Gold Space Chains timing confound)",
+        "text/part0050_split_000,003.html (Ch.35: Nautilus Spelling Sale)",
+        "text/part0054_split_000.html (Ch.36: Catalogs vs. single-item print ads)"
+      ],
+      "learning_origin": "book_canon",
+      "version": 2
+    },
+    {
+      "id": "S-bly-copywriters-handbook-en-4e-2020",
+      "kind": "book",
+      "format": "epub",
+      "language": "en",
+      "title": "The Copywriter's Handbook (Fourth Edition)",
+      "author": "Robert W. Bly",
+      "publisher": "St. Martin's Griffin (eBook ISBN 978-1-250-23800-9)",
+      "edition": "Fourth Edition (April 2020), EPUB",
+      "original_availability": "citation_only",
+      "retrieved_at": "2026-12-04",
+      "reading_status": "partial_review",
+      "coverage_note": "核验用户提供的英文第 4 版 EPUB 版权页（copyright.xhtml）、Ch.2 Writing to Get Attention（chapter2.xhtml：Indirect/Question/Command headlines 与 4 U's formula）、Ch.3 句子节奏示例（chapter3.xhtml）及 Ch.4 Writing to Sell（chapter4.xhtml：Blackmer Pump 案例）。",
+      "reviewed_locations": [
+        "OEBPS/xhtml/copyright.xhtml (Fourth Edition April 2020 & ISBN)",
+        "OEBPS/xhtml/chapter2.xhtml (Ch.2: Indirect/Question/Command headlines & 4 U's formula)",
+        "OEBPS/xhtml/chapter4.xhtml (Ch.4: Blackmer Pump & '95 percent of orders shipped from stock')",
+        "OEBPS/xhtml/chapter7.xhtml (Ch.7: Classic direct-mail package & 'The letter sells; the brochure tells')"
+      ],
+      "learning_origin": "book_canon",
+      "version": 2
+    },
+    {
+      "id": "S-cialdini-influence-en-2021",
+      "kind": "book",
+      "format": "epub",
+      "language": "en",
+      "title": "Influence, New and Expanded: The Psychology of Persuasion",
+      "author": "Robert B. Cialdini, PhD",
+      "publisher": "Harper Business / HarperCollins e-books",
+      "edition": "New and Expanded Edition (2021), EPUB",
+      "original_availability": "citation_only",
+      "retrieved_at": "2026-12-04",
+      "reading_status": "partial_review",
+      "coverage_note": "核验用户提供的英文 2021 扩充版 EPUB 版权页与第 2、4、6、7 章对应实验段落（Amway BUG 试用品、街访见证、澳洲牛肉稀缺信息、Worchel 曲奇实验、汽车 low-ball）；早期版中的 Sanka 咖啡案例在此 2021 扩充版中已删除。",
+      "reviewed_locations": [
+        "OEBPS/text/9780062937674_Copyright.xhtml (2021 New and Expanded Edition)",
+        "OEBPS/text/9780062937674_Chapter_2.xhtml (Ch.2: Free samples & Amway BUG)",
+        "OEBPS/text/9780062937674_Chapter_4.xhtml (Ch.4: Average-person-on-the-street testimonials)",
+        "OEBPS/text/9780062937674_Chapter_6.xhtml (Ch.6: Beef-importing scarcity study & Worchel cookie jar)",
+        "OEBPS/text/9780062937674_Chapter_7.xhtml (Ch.7: Throwing the low-ball)"
+      ],
+      "learning_origin": "book_canon",
       "version": 1
     }
   ],
@@ -4436,13 +4721,356 @@
       ],
       "validation_refs": [],
       "version": 1
+    },
+    {
+      "id": "M-032",
+      "kind": "method",
+      "learning_origin": "benchmark_study",
+      "title": "用橡皮擦删词、禁用空泛落地页黑话与可证伪细节做逐句排雷",
+      "title_en": "Run a sentence-level anti-fluff audit: eraser editing, killing landing-page filler, and falsifiable specifics",
+      "status": "reference",
+      "channels": [
+        "landing_page",
+        "headline",
+        "pdp",
+        "ad_social",
+        "email",
+        "b2b_collateral"
+      ],
+      "tags": [
+        "逐句排雷",
+        "橡皮擦改稿",
+        "可证伪性",
+        "去黑话",
+        "落地页词",
+        "张力标题",
+        "开放式标题",
+        "Marketing Examples",
+        "Harry Dry"
+      ],
+      "tags_en": [
+        "eraser editing",
+        "falsifiable specifics",
+        "landing page filler",
+        "anti-fluff",
+        "sentence audit",
+        "tension",
+        "contained title",
+        "Marketing Examples"
+      ],
+      "when_stuck": {
+        "zh": [
+          "首屏和标题写满赋能、超级、无缝等空话，读完没画面也没记忆点",
+          "成稿句子太长、形容词副词堆砌，像 AI 或模板官网",
+          "标题写得四平八稳、读者看完就停住不再往下滑"
+        ],
+        "en": [
+          "hero copy is stuffed with landing-page buzzwords like unlock, empower, or supercharge",
+          "sentences are bloated, vague, and unfalsifiable",
+          "a static contained title stops readers instead of pulling them down the page"
+        ]
+      },
+      "source_refs": [
+        {
+          "source_id": "S-me-copywriting-tips",
+          "locator": "Tips 1, 6, 7, 9, 12, 13 及 Trello、Frontend Mentor、Lemonade、Zenbu 配图"
+        },
+        {
+          "source_id": "S-me-copywriting-conversion",
+          "locator": "Tip 2 (Get specific: unfalsifiable blanket claims) 与 Tip 4 (Call-to-value)"
+        },
+        {
+          "source_id": "S-me-copywriting-adjectives",
+          "locator": "全文“Adjectives are okay. Just ideas don't start with them.”"
+        }
+      ],
+      "rule": "成稿精修时把每一句放进逐句排雷筛子：先用“橡皮擦”擦掉不承担信息的引子与粘连词（多用句号、少用冗长逗号从句）；清理“赋能/释放/超级（unlock/unleash/empower/supercharge）”等空泛落地页黑话与无法证伪的笼统比较词（more/easier/faster），换成可验证的数字、事实或真实张力；避免把首屏标题写成自给自足的静态品类标签（contained title），改用能把视线拽向下一行的问题或反差。",
+      "applies_when": [
+        "SaaS/工具/DTC 官网首屏、产品卖点块、广告短标题和邮件开头的终稿精修",
+        "需要快速清除行业黑话与 AI 腔、提升单句信噪比时"
+      ],
+      "limits": [
+        "去形容词与删词不能牺牲必要限定条件、适用边界或合规披露（避免误导买家）",
+        "制造张力与反差必须以真实产品优势或交付能力为前提，不可为抢眼而夸大",
+        "原站对照图属于专业改版示范而非受控 A/B 实测，具体页面转化效果仍须结合真实流量验证"
+      ],
+      "steps": [
+        "拿掉品牌自称和虚词引子：把“XX 让你更高效地……”直接擦成动词/结果短句（如 Trello 改写）。",
+        "逐词圈出空泛落地页词（unlock/supercharge/empower 等）和无法证伪的形容词，改为有依据的具体人数、时间、机制或客观事实（如 Frontend Mentor 改写）。",
+        "检查逗号过多的长句，拆成短句并优先用主动语态；创意构思先找事实与画面，而不是先堆形容词。",
+        "复核主标是否属于“看完就停”的封闭品类标签；若读者缺乏继续往下读的理由，可引入行业痛点张力或直击结果的疑问句。"
+      ],
+      "checks": [
+        "每删掉一个词，这句话的核心意思或画面感是否真的受损？",
+        "句子里的主张能不能被证伪（有没有具体数字、场景或可核对对象），而不是任何竞品都能直接照抄的空话？",
+        "把标题里的空泛黑话删掉后，创意本身还立得住吗？"
+      ],
+      "validation_refs": [],
+      "version": 1
+    },
+    {
+      "id": "M-033",
+      "kind": "method",
+      "learning_origin": "benchmark_study",
+      "title": "用古典修辞结构打磨短标题与单句广告的节奏和记忆点",
+      "title_en": "Shape short headlines and single-line ads with classical rhetorical devices",
+      "status": "reference",
+      "channels": [
+        "headline",
+        "brand_ad",
+        "ad_social",
+        "ad_print",
+        "landing_page",
+        "outdoor",
+        "microcopy"
+      ],
+      "tags": [
+        "单句修辞",
+        "排比",
+        "对仗",
+        "省动词",
+        "同词根重复",
+        "省连词",
+        "三段式",
+        "节奏感",
+        "rhetorical devices",
+        "Marketing Examples"
+      ],
+      "tags_en": [
+        "rhetorical devices",
+        "parallelism",
+        "antithesis",
+        "scesis onomaton",
+        "polyptoton",
+        "asyndeton",
+        "tricolon",
+        "epistrophe",
+        "alliteration",
+        "headline craft"
+      ],
+      "when_stuck": {
+        "zh": [
+          "卖点是对的但一句话写出来平淡无力、记不住",
+          "英文出海广告标题、口号或首屏副标缺少节奏和击打感",
+          "想把一句话改得更有张力和朗朗上口，但不想瞎玩谐音梗"
+        ],
+        "en": [
+          "the claim is accurate but the single-line headline feels flat and forgettable",
+          "need rhythmic punch for a tagline, hero subhead, or billboard without cheesy puns",
+          "want tighter syntactic craft for short English ad copy"
+        ]
+      },
+      "source_refs": [
+        {
+          "source_id": "S-me-rhetorical-devices",
+          "locator": "全文 8 项修辞拆解（Parallelism / Antithesis / Scesis onomaton / Polyptoton / Asyndeton / Tricolon / Alliteration / Epistrophe）及原图对照"
+        }
+      ],
+      "rule": "当核心利益与事实已经站稳、但短句缺乏穿透力时，按表达目的挑选 1–3 种古典修辞压缩句法：用平行结构（Parallelism）和三段式（Tricolon）建节奏；用反义并置（Antithesis）拉出双重优势对比；用无动词短句（Scesis onomaton）和省连词（Asyndeton）提速并增强笃定感；用同词根变体（Polyptoton）、头韵（Alliteration）或句尾回响（Epistrophe）强化记忆钩子。",
+      "applies_when": [
+        "品牌 Slogan、首屏主副标、户外海报单句、社媒主视觉大字、出海英文短广告",
+        "事实与价值主张已确认，进入最后一步句法与音律打磨时"
+      ],
+      "limits": [
+        "修辞只能放大已存在的真实承诺，绝不能用来掩盖空洞卖点或编造夸大效果",
+        "避免在单句里强行堆砌过多修辞导致拗口或“炫技感”，B2B 技术规格表、合同说明与客服答复应优先清晰直白",
+        "英文同词根变体（Polyptoton）与头韵（Alliteration）不可生硬直译到中文，中文改写应按汉语节奏借用对仗、三段式与省虚词思路"
+      ],
+      "steps": [
+        "先写出一句事实准确、意思完整的素描原句（确保不靠修辞也说得清价值）。",
+        "判断要强化的方向：要突出“看似矛盾却兼得”（如温和 vs. 强效、小体积 vs. 强性能）用 Antithesis；要提速干脆，试删掉开头动词（Scesis onomaton）和连词 and/but（Asyndeton）；要朗朗上口，试对齐词性做三段平行（Parallelism + Tricolon）或用同词根动词/名词呼应（Polyptoton）。",
+        "把改后版本和原句并排朗读，核对是否既顺口又不损失原始准确含义。"
+      ],
+      "checks": [
+        "去掉修辞外衣后，句子传达的真实利益是否依然准确且有依据？",
+        "读出来是自然有力，还是像刻意卖弄文字技巧？",
+        "省掉动词或连词后，买家会不会误解交付范围或价格条件？"
+      ],
+      "validation_refs": [],
+      "version": 1
+    },
+    {
+      "id": "M-034",
+      "kind": "method",
+      "learning_origin": "benchmark_study",
+      "title": "用“真实观察 + 先给低摩擦价值/请教”破冰写 B2B 冷邮件",
+      "title_en": "Write B2B cold emails with real personalisation, upfront low-friction value, or candid advice asks",
+      "status": "reference",
+      "channels": [
+        "email",
+        "b2b_collateral"
+      ],
+      "tags": [
+        "冷邮件",
+        "开发信",
+        "B2B外联",
+        "PPP结构",
+        "先给价值",
+        "请教信",
+        "单句冷邮件",
+        "收件箱预览",
+        "cold email",
+        "Marketing Examples"
+      ],
+      "tags_en": [
+        "cold email",
+        "outreach",
+        "personalise pain point pitch",
+        "value upfront",
+        "advice email",
+        "one-line email",
+        "preview text",
+        "low-friction CTA"
+      ],
+      "when_stuck": {
+        "zh": [
+          "B2B 开发信群发出去打开率低、几乎没人回复",
+          "冷邮件一上来就自我介绍和约 15 分钟通话，对方直接删除",
+          "大批量模板开发信不知道怎么降低防备心、撬动第一轮回复"
+        ],
+        "en": [
+          "B2B cold emails get ignored or deleted with near-zero replies",
+          "asking strangers for a 15-minute call in email one creates too much friction",
+          "need a short, human cold-outreach structure that earns an initial reply"
+        ]
+      },
+      "source_refs": [
+        {
+          "source_id": "S-me-sales-ppp",
+          "locator": "Personalise. Pain Point. Pitch. 三例配图（nl1c.png）"
+        },
+        {
+          "source_id": "S-me-sales-step-by-step",
+          "locator": "Steps 1–4（精准触发线索、首行个性化预览文本、Value Upfront 低摩擦下一步模板图 rd6a.png）"
+        },
+        {
+          "source_id": "S-me-sales-advice-email",
+          "locator": "AndCo 请教型冷邮件案例及末段 30 秒个性化附注"
+        },
+        {
+          "source_id": "S-me-sales-one-line-email",
+          "locator": "Dave Gerhardt 单句提问型冷邮件"
+        },
+        {
+          "source_id": "S-me-sales-funny-email",
+          "locator": "Before you pitch 三类破冰动作、Force comparisons 与清晰 CTA 批评"
+        }
+      ],
+      "rule": "写 B2B 冷邮件的第一目标不是在一封信里成交，而是打破收件人的默认防备并赢得第一轮回复。先按共同需求信号收窄名单，再用“真实个性化首行（同时充当收件箱预览文本）→ 具体可观察痛点 → 低摩擦先给价值”三步推进（PPP + Value Upfront）；若在早期调研或难逐一深度定制时，可改用真诚的“请教信（Advice Email）”、单句直问或适度幽默/促评现状（Force comparison）先破冰，再给出极易执行的单一回复动作。",
+      "applies_when": [
+        "B2B 客户开发、外贸/SaaS/代理服务冷启动外联、合作伙伴建联",
+        "目标客户收件箱拥挤、对标准化推销模板高度免疫时"
+      ],
+      "limits": [
+        "“请教信（Advice Email）”只能在真心需要目标受众反馈或市场洞察时使用，切忌把纯推销伪装成假请教消耗信任",
+        "幽默或轻松口吻须匹配目标行业与职位语境，严肃采购/法务/合规场景慎用",
+        "原文引用的回复率与点击率（Ryan Doyle、AndCo）均为当事方/文章自述，未经过独立审计，也不等同于最终成交率；实际效果高度依赖名单精准度与发信送达率"
+      ],
+      "steps": [
+        "先收窄同一需求信号的名单（如正在招某岗位、刚融资、官网缺某项配置），避免给完全不同需求的人发同一模板。",
+        "用 30 秒–2 分钟查对方官网/产品/公开动态，把真实具体的观察写进第一行，让它同时成为收件箱预览文本（Preview Text）。",
+        "点出一个对方能立刻核实的具体缺口或机会，或让对方回想现有方案的不满（Force comparison）。",
+        "把结尾从“约 15 分钟通话”降摩擦为“先给免费小成果”或单一低门槛回复（例如：“可以发你一段 1 分钟视频，讲 3 个我觉得能提升排名的改动吗？”），或只发一句直击现状的短问先开对话。"
+      ],
+      "checks": [
+        "首行预览文本是不是一眼看出写给“这个人”，而不是群发黑话？",
+        "在提出任何推销之前，有没有先完成“个性化 / 先给真价值 / 让人会心一笑”三者之一？",
+        "结尾的下一步是不是低摩擦且清楚到收件人 10 秒就能回复？"
+      ],
+      "validation_refs": [],
+      "version": 1
+    },
+    {
+      "id": "M-035",
+      "kind": "method",
+      "learning_origin": "benchmark_study",
+      "title": "用“单问题采集客户原话 + 餐桌朗读检验”建立自然对话感",
+      "title_en": "Build conversational copy via single-question customer-voice capture and the kitchen-table read-aloud test",
+      "status": "reference",
+      "channels": [
+        "landing_page",
+        "email",
+        "ad_social",
+        "pdp",
+        "customer_reply",
+        "editorial_long"
+      ],
+      "tags": [
+        "对话感写作",
+        "客户原话",
+        "VoC采集",
+        "反大喇叭腔",
+        "餐桌朗读测试",
+        "口语节奏",
+        "conversational copy",
+        "Marketing Examples"
+      ],
+      "tags_en": [
+        "conversational copywriting",
+        "customer voice",
+        "voice of customer",
+        "kitchen table test",
+        "read aloud",
+        "plain English",
+        "contractions",
+        "Design Academy"
+      ],
+      "when_stuck": {
+        "zh": [
+          "官网和邮件读起来像财务部通告或推销大喇叭，不像真人在说话",
+          "不知道怎么系统拿到真实客户的原话，只能闭门造车写通用口号",
+          "英文文案过于书面学究，用词生僻、像背词典"
+        ],
+        "en": [
+          "copy reads like a corporate megaphone or accounts department instead of a human conversation",
+          "guessing generic catch-all copy because customer language was never systematically collected",
+          "English draft sounds stiff, overly formal, or stuffed with thesaurus words"
+        ]
+      },
+      "source_refs": [
+        {
+          "source_id": "S-me-conversational",
+          "locator": "全文 14 条对话感细则（尤以 1、2、3、5、7、9、11、14 条为核心）"
+        },
+        {
+          "source_id": "S-me-customers-write-copy",
+          "locator": "Design Academy 注册后单问题邮件 + Google Sheet 汇总 + 首屏改写对照（da.png）"
+        },
+        {
+          "source_id": "S-me-copywriting-conversion",
+          "locator": "Tip 5 (Write for one reader) 与 Tip 7 (Use your customers' voice: Etsy vs. Amazon Handmade)"
+        }
+      ],
+      "rule": "对话感不是硬装俏皮，而是像对着餐桌对面的一位真实读者讲话。上游在注册、咨询或售后环节用一个开放问题持续采集客户原话并归档，直接用反复出现的真实说法替换“覆盖所有人”的通用口号；写稿时提高第二人称（你/you）占比、用日常平实词和自然缩略/连词开头（如英文 you're、And/But/So）去掉大喇叭腔，并在定稿前做“餐桌朗读测试”——大声读出来别扭就重写。",
+      "applies_when": [
+        "落地页、欢迎/培育邮件、社媒帖子、商品介绍页及客服/销售日常沟通",
+        "产品已经有一批真实用户或询盘，可回收一线原话时"
+      ],
+      "limits": [
+        "口语化与“打破僵化语法”须服从品牌定位与法律合规：B2B 招投标、医疗/金融合规条款与正式技术文档不可过度随意或使用粗俗词",
+        "引用客户原话中的情绪词（如 Design Academy 案例中的“non-bullshitty”）须确认目标客群接受度，切忌硬抄不适合自身品牌语域的俚语",
+        "单问题收集到的是当前样本客户的痛点，样本偏窄时仍需核对是否覆盖核心付费人群"
+      ],
+      "steps": [
+        "在注册欢迎邮件、询盘表单或回访里埋入 1 个开放问题（如“你在 XX 上最大的困扰是什么？”），把真实回答持续汇总到同一张表格。",
+        "圈出客户高频重复的具体身份、痛点与口语表达，用来替换泛泛的“面向所有想提升 XX 的人”类口号。",
+        "按“只写给眼前一个人”的视角起草：用平实词替掉生僻词典词，英文自然使用缩略形式（you're/don't）与适量连词开头（And/But/So），尊重竞品而不用力过猛。",
+        "做“餐桌朗读测试”：把成稿大声念出来，凡是面对面聊天绝不会说出口的腔调立刻改写。"
+      ],
+      "checks": [
+        "这句话是“对着人群拿大喇叭喊”，还是像给一位熟人当面解释？",
+        "关键痛点与人群称呼有没有来自真实客户原话，而不是团队内部黑话？",
+        "大声朗读时有没有哪一句让人皱眉或显得刻意装酷？"
+      ],
+      "validation_refs": [],
+      "version": 1
     }
   ],
   "cases": [
     {
       "id": "C-fireball-question-sequence",
       "kind": "case",
-      "version": 3,
+      "version": 4,
       "title": "Fireball 弹球机：跟随心动、说服自己和使用顾虑安排文案",
       "tags": [
         "信息顺序",
@@ -4464,6 +5092,10 @@
             90,
             91
           ]
+        },
+        {
+          "source_id": "S-sugarman-adweek-en-2007",
+          "locator": "Ch.16 (part0027_split_004.html: Copy sequence — Fireball) & Ch.18 (part0031_split_000.html: Anticipating service objections)"
         }
       ],
       "case_type": "author_report",
@@ -4476,7 +5108,8 @@
       "observations": [
         "PDF 101–103 展示广告开头、作者段落解释及流程图，未展示完整广告。开头让读者想象与电脑对抗的刺激，再解释电脑取代传统机电计分装置的差异。",
         "102 页流程图为：兴趣激情、独特性、为什么不同、怎样玩、特性、使购买合理化、永久游戏价值、售后服务、下订单。",
-        "作者以电视、台球桌、立体声音响作成本参照，以家庭聚会和员工休息作使用场景，再回答玩腻闲置与故障维修。"
+        "作者以电视、台球桌、立体声音响作成本参照，以家庭聚会和员工休息作使用场景，再回答玩腻闲置与故障维修。",
+        "英文原版 Ch.16 实核原句：“It’s you against a computer. And the action and excitement from Fireball, your own computerized pinball machine, is nothing short of spectacular. Fireball’s computer replaces many of the mechanical, scoring, conventional electronics and sensing devices of a standard pinball machine.”；Ch.18 补充说明通过可插拔模块化电路板（modular circuit boards）前置解决维修异议。"
       ],
       "analysis": "本例的长处是辨认读者在不同阶段需要的说服。最初的难题是“不想看”：把读者放进与电脑对抗的游戏，以参与感建立欲望。欲望出现后，读者才愿意理解电脑化有什么不同；差异、玩法和特性由此成为对兴趣的回应，而非孤立规格。下一步，读者可能已经喜欢，却觉得花650美元买玩具不好交代；作者于是将个人冲动扩展成家庭聚会、长期娱乐或员工休息的价值，并提供熟悉消费的开支参照，让喜欢有可说明的理由。\n证明“值得买”没有自动证明“值得拥有”。价格合理化之后还要处理玩腻和维修，因为这两种担心指向购买后的后悔。流程图因此最适合用来编辑：检查每段是否承接刚被激活的问题，是否在读者需要时交付对应证据。真正可迁移的是兴趣、价值、持有风险的推进；九个格子不能机械套用。“永久游戏价值”是广告诉求，仍需实际设计或使用证据支持。",
       "expression_sequence": [
@@ -4550,12 +5183,13 @@
           "What will an interested reader ask next"
         ]
       },
-      "learning_origin": "book_canon"
+      "learning_origin": "book_canon",
+      "language": "en"
     },
     {
       "id": "C-dc10-objection-rewrite",
       "kind": "case",
-      "version": 3,
+      "version": 4,
       "title": "DC-10 假设改稿：先回答读者真正担心的事，让专业证据有着落",
       "tags": [
         "异议",
@@ -4579,6 +5213,10 @@
             208,
             209
           ]
+        },
+        {
+          "source_id": "S-sugarman-adweek-en-2007",
+          "locator": "Ch.26 (part0041.html: McDonnell Douglas DC-10 critique)"
         }
       ],
       "case_type": "counterfactual_rewrite",
@@ -4591,7 +5229,8 @@
       "observations": [
         "原广告由前宇航员、麦道部门副总裁彼得·康拉德署名，以制造工时、风洞和疲劳测试、运行规模支持严苛标准，结尾给地址获取资料。",
         "作者批评原稿没有明确提到促使广告出现的坠机与公众疑虑，直接展示正面资历和测试数据。",
-        "219–220页明确转入“如果让我写”的版本：先承认事故及伤亡，再叙述原因和整改、回应其他事故与检查安排，之后接回原广告专业证言。"
+        "219–220页明确转入“如果让我写”的版本：先承认事故及伤亡，再叙述原因和整改、回应其他事故与检查安排，之后接回原广告专业证言。",
+        "英文原版 Ch.26 实核原句：“This ad had a major flaw. The entire first part was missing.”；“They picked Pete Conrad to act as spokesman in an advertisement to address the public’s concern. But instead of raising the objections of the plane crashes and then resolving the problem with the excellent copy that was written, the objection was totally ignored.”"
       ],
       "analysis": "这例揭示的是证据与问题的错位。原广告并非没有硬材料：资历、制造投入和测试都很充分；问题是读者问“那场事故说明什么、现在变了什么”，广告回答的却是“我们总体标准有多高”。在公众已知负面事件的情况下，这些正面材料甚至可能被读作回避。作者的结构改动，是在原文前补上一个诚实面对具体疑虑的入口，让后续专业证据进入正确语境。\n可迁移的方法是先准确说出读者的主要异议，再按事实、处理行动、验证依据组织回应，最后用资历和整体能力补强。它也保留了原稿有效部分，说明重写不必推倒所有文字，关键是补上缺失的说服前提。作者写的整改、事故原因与检查频率属于假设改稿内容；它们不能被当作已查证的公司行动。这个案例证明的是两种文本的结构差异，作者对重建好感的判断仍是预测，没有实际受众测试。",
       "expression_sequence": [
@@ -4670,12 +5309,13 @@
           "How do I address the actual objection after an incident"
         ]
       },
-      "learning_origin": "book_canon"
+      "learning_origin": "book_canon",
+      "language": "en"
     },
     {
       "id": "C-scale-editing-exercise",
       "kind": "case",
-      "version": 3,
+      "version": 4,
       "title": "体重秤编辑练习：把喜悦提前，再压缩不承担任务的文字",
       "tags": [
         "精简",
@@ -4697,6 +5337,10 @@
             96,
             97
           ]
+        },
+        {
+          "source_id": "S-sugarman-adweek-en-2007",
+          "locator": "Ch.17 (part0028_split_002.html: The Editing Process — bathroom scale 66-to-43-word edit)"
         }
       ],
       "case_type": "writing_exercise",
@@ -4709,7 +5353,8 @@
       "observations": [
         "初稿保留“减肥不容易”的共鸣后，先说减重计划需要秤，再解释秤像成绩单，最后才呈现站上秤看到令人惊喜数字的愉悦。",
         "改稿将愉悦画面移到共鸣之后，再用成绩单/反馈机制解释；删掉“如果试过你就知道”等绕行语句并合并重复定义。",
-        "107–108 页的66到43是前两段英文单词数；据此算总减幅约34.8%。108页“几乎40%”针对第二段，脚注明示计数为英文。109页另列删冗、节奏、合句和换序等编辑动作。"
+        "107–108 页的66到43是前两段英文单词数；据此算总减幅约34.8%。108页“几乎40%”针对第二段，脚注明示计数为英文。109页另列删冗、节奏、合句和换序等编辑动作。",
+        "英文原版 Ch.17 实核改稿对照（66词→43词）：初稿 “Losing weight is not easy. Ask anyone. And, if you’ve tried it, you know that part of a good weight reduction program is your bathroom scale... In fact, one of the few pleasures of losing weight is stepping on your bathroom scale and seeing the positive results.” → 改稿 “Losing weight is not easy. Ask anyone. One of the few pleasures of losing weight is stepping on your bathroom scale and seeing positive results. Your bathroom scale is like a report card—a feedback mechanism that tells you how well you’ve done.”"
       ],
       "analysis": "这例最值得模仿的并非某个压缩比例，而是先决定读者该有什么感觉，再决定留下哪些字。两版共同的首句承认减重不易，建立同一阵线。初稿随即进入“计划需要秤”的道理，情绪被说明性文字打断；改稿立刻让人想到站上秤、看到进展的片刻快乐，给产品一个值得期待的角色，再以成绩单比喻帮助理解。这是把体验放前、解释放后，缩短读者从共鸣走到欲望的距离。\n删字也有明确任务：空泛引导语让事实迟到，重复主语和两次定义消耗耐心，合句让关系更紧；但共同困境、惊喜数字、反馈比喻仍承担不同作用，不应为了更短一并删除。作者明确说课堂学生没有整篇广告，无法完全判断销售目标和环境，因此局部最短稿不等于整体最佳稿。可迁移的编辑标准是“同样意思、同样感受、更少无效阅读”，而不是单纯追字数。",
       "expression_sequence": [
@@ -4783,12 +5428,13 @@
           "The most engaging moment comes too late"
         ]
       },
-      "learning_origin": "book_canon"
+      "learning_origin": "book_canon",
+      "language": "en"
     },
     {
       "id": "C-rolls-royce-specific-detail",
       "kind": "case",
-      "version": 4,
+      "version": 5,
       "title": "劳斯莱斯：用可听见的品质细节，引出一套值得付高价的理由",
       "tags": [
         "劳斯莱斯",
@@ -4813,6 +5459,10 @@
             7,
             240
           ]
+        },
+        {
+          "source_id": "S-ogilvy-advertising-en-1985",
+          "locator": "Ch.2 (epub_c02_r1.htm: Do your homework) & Appendix (epub_bm2_r1.htm: Rolls-Royce verbatim ad)"
         }
       ],
       "case_type": "author_report",
@@ -4831,7 +5481,8 @@
         "PDF15原广告按汽车照片、限定时速60英里的电钟噪声标题、工程师谈细节的副标题、13条编号正文、13995美元历史售价及联系经销商展开。",
         "正文第1条将听觉观察归于《汽车》杂志技术编辑并补充三个消音装置；后续列发动机安装前7小时运转、最终一周调试与98种考验、听诊器检查、5层底漆及9层面漆等广告主张。",
         "使用层面的说明包括为自己驾驶的车主设计、较大型美国车短18英寸、助力及自动排挡、三年保修、经销及零件网络，以及本特利替代选择。",
-        "PDF16作者称研究资料3周后找到标题，正文670字；称广告刊于两家报纸和杂志、花费25000美元，另提到后来500辆缺陷车及停止合作。均为作者叙述。"
+        "PDF16中译版称正文670字；核对英文原版 Ch.2 原文为 607 words（“it was followed by 607 words of factual copy”），其余 3 周研究、25000 美元花费及后来 500 辆缺陷车与停止合作均为作者叙述。",
+        "英文原版附录实核原句：标题 “At 60 miles an hour the loudest noise in this new Rolls-Royce comes from the electric clock”；副标 “What makes Rolls-Royce the best car in the world? ‘There is really no magic about it — is merely patient attention to detail’ says an eminent Rolls-Royce engineer.”；第 5 条 “Here it is subjected to 98 separate ordeals. For example, the engineers use a stethoscope to listen for axle-whine.”。"
       ],
       "analysis": "这则广告先解决“我为什么要停下来”，再解决“这是否值得认真考虑”。标题没有直接要求读者相信“极度安静”，而是给出速度、车内、电钟三个具体条件，把通常听不到的小声音变成整辆车安静的尺度。读者在脑中模拟驾驶环境，自行补出品质判断；这种推断比高级形容词更有参与感。第一条正文随即交代报道出处和消音装置，使惊奇有证据承接。\n\n副标题把一个声音细节提升为整车的制造原则，13条正文从不同方向重复证明“一丝不苟”。听诊器检查、逐层打磨之所以有力，是因为它们表现厂家愿意在顾客看不见的地方付出成本。编号让高信息密度可跳读，每个读者都能找出与自己决策相关的理由。\n\n正文也没有把豪华只写成身份。自己驾驶、容易泊车、保修与维修网络回答拥有之后的实际麻烦；售价和询问方式把形象拉回购买决定。完整机制是感官证据吸引、制造过程增信、使用与持有利益补齐、明确下一步。可迁移的是这条证据链，而不是电钟句式，也不是只要写长就有效。",
       "analysis_basis": "本轮直接重读原页后的候选机制解释，不是独立效果研究。",
@@ -4928,12 +5579,13 @@
           "The headline says premium but offers no concrete detail"
         ]
       },
-      "learning_origin": "book_canon"
+      "learning_origin": "book_canon",
+      "language": "en"
     },
     {
       "id": "C-dove-positioning-continuity",
       "kind": "case",
-      "version": 4,
+      "version": 5,
       "title": "多芬：固定洗浴滋润的利益，让不同创意都把体验讲活",
       "tags": [
         "多芬",
@@ -4964,6 +5616,10 @@
             243,
             252
           ]
+        },
+        {
+          "source_id": "S-ogilvy-advertising-en-1985",
+          "locator": "Ch.2 (epub_c02_r1.htm: Positioning) & Appendix (epub_bm2_r1.htm: Dove bath monologue ad)"
         }
       ],
       "case_type": "author_report",
@@ -4983,7 +5639,8 @@
         "PDF252对应译文以让传统香皂落伍引入，列1/4清洁乳霜、柔软顺滑与没有香皂带来干燥感等广告主张。",
         "PDF83浴缸电话画面配亲密对话标题，正文从第一次体验展开，涉及乳霜、泡沫、清洁、干燥紧绷、鹅绒丝绸般触感和易握形状；底部保留滋润承诺。",
         "同版右下另设品牌方说明框，交代购买、硬水起泡、不留浴缸残渍及退款保证；PDF261提供附录译文。",
-        "PDF17称定位25年后仍起作用；PDF23称1955年后的多芬广告持续同一不使皮肤干燥的承诺。均为作者历史回顾。"
+        "PDF17称定位25年后仍起作用；PDF23称1955年后的多芬广告持续同一不使皮肤干燥的承诺。均为作者历史回顾。",
+        "英文原版实核原句：Ch.2 定位表述 “I positioned Dove as a toilet bar for women with dry skin, and used a promise which had won in test: ‘Dove creams your skin while you bathe.’”；附录原广告句 “No, dear, it isn’t a soap. Soap was never like this! So wickedly creamy. That man on TV said that DOVE is one-quarter cleansing cream—that it creams my skin while I bathe—and now I really believe him.”"
       ],
       "analysis": "这组广告最值得学习的不是一句定位永远不变，而是如何把定位变成创意的判断尺度。对象是受到干燥困扰的人，使用场景是洗浴，希望得到的结果是洗净同时滋润。这样一来，1/4清洁乳霜不再是一条孤立配方，而成为为什么洗后不紧绷的解释；不让香皂使皮肤干燥，也把购买比较从“谁洗得干净”移到“洗净之后皮肤怎样”。\n\n初版通过香皂与多芬的视觉对立和成分理由，快速提出新品为何值得换。电话浴缸版则换了入口：照片和对话让读者仿佛旁听第一次使用后的兴奋，先产生场景兴趣，再跟随人物经历产品利益。她提到电视上的配方说法，随后用自身感受回应它；这是广告塑造的体验叙述，不应当作真实使用者研究。泡沫、乳香、丝绸般触感和握持形状让抽象滋润落到身体和动作上。\n\n这则故事并未独自承担所有说服。品牌方在单独说明框中补购买渠道、功能条件和退款承诺，末尾再次落到洗浴滋润；读者既能代入情境，也能找到品牌明确负责的信息。系列一致性由核心利益和解释逻辑维持，开场、人物、场景可以变化。可操作的经验是先写稳定的利益底稿，再允许多种创意入口，并逐一检查是否仍把读者带回同一个有依据的购买理由。",
       "analysis_basis": "本轮基于广告原版与附录译文的候选机制分析；没有分版效果实验。",
@@ -5080,12 +5737,13 @@
           "The brand promise changes across campaigns"
         ]
       },
-      "learning_origin": "book_canon"
+      "learning_origin": "book_canon",
+      "language": "en"
     },
     {
       "id": "C-rinso-useful-information-strategy",
       "kind": "case",
-      "version": 4,
+      "version": 5,
       "title": "林索：把广告做成可查用的去渍指南，同时检验它在强化什么利益",
       "tags": [
         "Rinso",
@@ -5113,6 +5771,10 @@
             253,
             254
           ]
+        },
+        {
+          "source_id": "S-ogilvy-advertising-en-1985",
+          "locator": "Appendix (epub_bm2_r1.htm: Rinso 'How to take out STAINS' verbatim ad)"
         }
       ],
       "case_type": "author_report",
@@ -5132,7 +5794,8 @@
         "正文开头实际提到衣服特别白及SOLIUM成分，再转入多数常见污渍的处理；介绍利华科学家提供的测试建议，并先说明衣物需可洗且不褪色。",
         "每条说明把问题类别、动作和产品连接；末尾另列较普通清洁剂低约20%的价格主张、生产成本解释、质量保证，以及索取免费复印件的地址。",
         "PDF85作者称此广告的阅读和记忆人数超过其他受调查的清洁剂广告；又说或许它不该用，因为背离策略，没有传达商定的更白承诺。原页没有明确说被否决或从未投放。",
-        "PDF85关于有用信息通常多吸引75%以上读者，是一般性陈述，不能记作本广告的提升幅度。"
+        "PDF85关于有用信息通常多吸引75%以上读者，是一般性陈述，不能记作本广告的提升幅度。",
+        "英文原版附录实核原句：标题 “How to take out STAINS / USE RINSO AND FOLLOW THESE EASY DIRECTIONS”；导语 “What many women don’t know is that Rinso also works like a charm on most common stains — if you know how to go about it. Here are some simple, tested hints from the scientists at Lever Brothers Company. Be sure fabric is colorfast and washable before following these directions.”"
       ],
       "analysis": "广告把读者的阅读起点从品牌自我介绍换成具体污渍。12幅形状、颜色不同的照片让读者先认出自己的问题，编号再把目光引到对应处理方法；因此它既能顺读，也能像工具页一样查找。标题承诺完成一项任务，副标题说明用什么，正文告诉读者怎么做，品牌自然进入解题动作。这比在生活知识末尾附一个标志更紧密。\n\n建议来源、材料前提和不同污渍的不同处理方式，使内容表现出实际知识，而非一句什么都能洗掉的万能宣言。价格段又提出另一种购买理由，并解释低价来自生产成本；索取复印件让这页本身成为可领取的物品。由此可以推断它有保存和再次使用的潜力，但原页没有提供实际保存率或再次购买数据。\n\n策略批评应精确理解。原广告开头明明出现更白和成分，不能说它完全没提既定利益。真正的问题是主标题、最大面积图像和12项正文共同把读者的注意力组织到去污，开头一句更白未必足以决定最后记忆。文案检查不能只搜索品牌关键词是否出现，而要看整页究竟证明了什么。可迁移的改进，是保留解决问题的实用性，再让所选问题、照片、步骤和收尾共同证明本次品牌任务；这是一种待测试的改写方向，不是已验证的优胜稿。",
       "analysis_basis": "本轮原页及译文的结构分析；保存潜力、记忆重心和改写方向为候选推断。",
@@ -5231,12 +5894,13 @@
           "The tutorial draws attention to the wrong benefit"
         ]
       },
-      "learning_origin": "book_canon"
+      "learning_origin": "book_canon",
+      "language": "en"
     },
     {
       "id": "C-shell-fleet-saving-calculation",
       "kind": "case",
-      "version": 3,
+      "version": 4,
       "title": "壳牌车队用油：公开一笔能重算的净收益账，让更高单价成为可判断的投资",
       "tags": [
         "壳牌",
@@ -5263,6 +5927,10 @@
             148,
             149
           ]
+        },
+        {
+          "source_id": "S-ogilvy-advertising-en-1985",
+          "locator": "Ch.11 (epub_c11_r1.htm: The secrets of success in business-to-business advertising)"
         }
       ],
       "case_type": "author_report",
@@ -5283,7 +5951,8 @@
         "广告以假想车队年行驶8000万英里、每加仑5英里、燃油每加仑0.50美元作为基线，旧机油每加仑1.70美元、新机油1.90美元；并列测试机型和55英里/小时等试验条件。",
         "机油用量测算把每年50000加仑被消耗和50000加仑换油排出分开；实验室6%与现场报告12%指机油消耗部分的减少，换油周期保持相同。",
         "以Caterpillar 3406列为例，燃油省120000美元，机油增支14300或8600美元，净省分别105700或111400美元；这些是广告中的特定假设计算。",
-        "PDF158图注称广告在所刊之处均获最高阅读率，并收到数百份复印请求；相邻正文提醒把询问、销售和利润分别分析。"
+        "PDF158图注称广告在所刊之处均获最高阅读率，并收到数百份复印请求；相邻正文提醒把询问、销售和利润分别分析。",
+        "英文原版 Ch.11 实核原句：“Make your promise specific. Instead of generalities, use percentages, time elapsed, dollars saved. You are talking to engineers.”；配图说明：“An effective strategy in business advertising is to show the reader how he can calculate the money your product would save him. This advertisement got the highest readership everywhere it ran, and brought hundreds of requests for reprints.”"
       ],
       "analysis": "广告面对的是一个真实采购阻力：新机油单价更贵，仅说性能先进不足以解释为什么值得换。标题先把技术优势翻译成管理者关心的年度省款，但没有要求读者直接接受一个漂亮总额，而是邀请读者自己算。这个邀请把广告从销售方的结论，变成买方能够检查和调整的决策材料。\n\n说服力的核心是把账拆开。图表先给燃油节省，再公开机油增支，最后显示净节省；让不利的一项留在图中，恰好回答了贵出来的钱怎么办。左侧补车队规模、油价、用量、实验条件，右侧按机型分列，读者可以判断自己属于哪一列、基线能否对应，而非被要求相信所有车队同样获益。实验室和现场数据又分别展示，保留不同依据和结果的差别。\n\n成本模型与测试照片承担不同工作：前者让管理者看利润，后者及具体条件给技术人员追问的入口。同一页因此可在采购链中流转。结尾索取资料承接的是进一步评估，而不是把一次阅读当作成交。可迁移的不是把数字写大，而是找出购买阻力，公开会增加的成本，用可调整的假设将技术效果算到业务结果，并给下一位决策者留下可复核的材料。",
       "analysis_basis": "本轮重读并对PDF158英文广告高清复核后的候选解释；算术核对只证明文内模型自洽，不验证试验效果。",
@@ -5395,12 +6064,13 @@
           "How can I justify a higher price with total cost"
         ]
       },
-      "learning_origin": "book_canon"
+      "learning_origin": "book_canon",
+      "language": "en"
     },
     {
       "id": "C-wallachs-service-evidence",
       "kind": "case",
-      "version": 3,
+      "version": 4,
       "title": "沃勒斯：用一件小麻烦、一份服务记录和清楚规则，把友善变成可体验的理由",
       "tags": [
         "Wallachs",
@@ -5424,6 +6094,10 @@
             128,
             260
           ]
+        },
+        {
+          "source_id": "S-ogilvy-advertising-en-1985",
+          "locator": "Ch.9 (epub_c09_r1.htm: Corporate advertising — Wallachs Stores)"
         }
       ],
       "case_type": "author_report",
@@ -5443,7 +6117,8 @@
         "接着说明这些紧急修补立等可取、不收费，不限老顾客，也不限在该店购入的衣物；收尾邀请有需要时直接进任一店，且不必羞于开口。",
         "尺码广告先模拟以身高、体形和毕业年份形容男性、却问不出衬衫尺码的对话；再承认记住多种衣物尺寸困难，提供钱包大小的空白尺码卡，可到店索取或邮寄。",
         "PDF137图注称广告连续26年每周在《纽约时报》刊两次，并称广告前纽约男士给男装店的评级中沃勒斯居末，10年后居首；不是明确的销量或营收排名。",
-        "高清原广告首段总数为1153，收尾则印1158；PDF269附录两处均作1153。这个原件内部差异予以保留。"
+        "高清原广告首段总数为1153，收尾则印1158；PDF269附录两处均作1153。这个原件内部差异予以保留。",
+        "英文原版 Ch.9 实核原句：“In the author’s judgment, this is the best corporate campaign by any retailer. The copy was written by Leslie Pearl, and appeared in the New York Times three times a week for 26 years. Woven into the copy was the idea that Wallachs not only sold superior clothes, but also gave unusually attentive, personal and friendly service. Before the campaign started, a survey was conducted to see how men rated the men’s clothing stores in New York. Wallachs came in last. Ten years later Wallachs headed the list.”"
       ],
       "analysis": "这两则广告没有从“我们重视每位顾客”开场，而是从读者真的可能遇到的扣子和尺码进入。小问题让品牌的友善有具体落点：临时衣物损坏的尴尬，以及赠礼时不知道尺寸的无助，都可以被理解，不必先接受一家商店对自己的赞美。\n\n扣子广告的说服分成两步。先以观察期和各类帮助数量证明这是一种反复发生的做法，接着公开服务规则。免费解决钱的问题，立等可取解决时间，不限老客与本店衣物解决资格，“不必害羞”解决开口的心理阻力。数字因此不是为了装点规模，而是让服务态度有行为根据；规则则把好感转成一个读者现在就能采取的动作。\n\n尺码卡进一步把理解顾客变成一个实物工具。它承认顾客不可能记住所有尺寸，把责任从顾客记性差移到商家主动帮助；钱包尺寸、按衣物留空和邮寄方式让工具适合真实生活。两则都先交付一份小帮助，再让读者接触品牌。可迁移的核心是用运营事实证明态度，并把使用帮助的门槛逐项说清。它需要真实服务支撑，不能只在文案里承诺热情；同时，品牌评级改善也不能单凭这些广告归因。",
       "analysis_basis": "本轮对两则广告表达及服务条件的候选机制分析，不是到店或购买效果实验。",
@@ -5548,12 +6223,13 @@
           "The customer needs to know what the policy actually covers"
         ]
       },
-      "learning_origin": "book_canon"
+      "learning_origin": "book_canon",
+      "language": "en"
     },
     {
       "id": "C-shell-pipeline-objection",
       "kind": "case",
-      "version": 3,
+      "version": 4,
       "title": "壳牌管道：先承认保护风景的共同立场，再让读者重看已经复原的现场",
       "tags": [
         "壳牌",
@@ -5581,6 +6257,10 @@
             269,
             270
           ]
+        },
+        {
+          "source_id": "S-ogilvy-advertising-en-1985",
+          "locator": "Appendix (epub_bm2_r1.htm: Shell Anglesey-to-Stanlow pipeline verbatim ad)"
         }
       ],
       "case_type": "author_report",
@@ -5600,7 +6280,8 @@
         "正文配具名壳牌园艺师Tom Allen（汤姆·爱伦）的肖像和职务，以第一人称讲路线、公众最初担忧及自己负责复原土地的工作。",
         "广告说管道铺好已5年，从空中看不出痕迹；地面有不显眼的标记，管道顶面在脚下约1米。该深度依据PDF199英文，不采用可能引起管径误解的译文措辞。",
         "具体做法包括开挖前逐段拍照、按照片复原植被直至草种、为避免稀有树木而调整线路，以及考古团队先行勘察以避开历史遗迹。",
-        "结尾把项目复原做法引向品牌信任；PDF200作者称此广告可能是消除敌意最好的企业广告，未附受众效果调查。"
+        "结尾把项目复原做法引向品牌信任；PDF200作者称此广告可能是消除敌意最好的企业广告，未附受众效果调查。",
+        "英文原版附录实核原句：标题 “Wouldn’t you protest if Shell ran a pipeline through this beautiful countryside? / They already have!”；正文 “It is five years since the line was laid, and as I fly along the route today, even I can see no sign of it. ... Every foot of the way was photographed before digging started, and the vegetation restored the way the record showed it … even to the exact varieties of grass.”；落款 “You can be sure of Shell”。"
       ],
       "analysis": "这则广告把争论的起点放在双方已经共有的价值：这片乡村值得保护。它没有先解释企业多重要，也没有把抗议者写成不懂工程的人。标题主动提出公众可能反对的理由，让读者的担忧成为整页讨论的中心；随后“已经铺过”的揭示改变了同一幅风景的含义。读者原先欣赏的自然景色，现在被邀请当作复原后的现场来重新检查。注意力来自看法的反转，图像同时承担问题和回答的一部分。\n\n但是，画面看起来完好还不足以让人相信工程做得好。正文随即让负责复原的人出面，并说明他的责任范围。园艺师的价值不在头衔显赫，而在他知道怎样把土地恢复，并能说出具体动作。拍摄原状、按草种复植、绕开稀有树、先做考古勘察，使“尊重环境”从立场变成一串需要付出时间、协调和成本的工作。五年这个时间点又把观察从刚收工的现场推进到后续状态，但仍只是广告所述。\n\n完整说服顺序是承认疑虑、提出可见反证、解释为什么能做到、交代谁负责，最后才给品牌信任判断。可迁移的亮点是把企业抽象的好意转换为针对公众担忧的操作记录，并让视觉与过程互相支持。它回答的是这条管道的景观复原问题；单张照片与员工叙述不能自然扩展成无生态损害、无事故风险或所有工程都如此的结论。",
       "analysis_basis": "本轮原页、跨页构图及译文对照的候选机制解释；未核验环境结果或公众态度变化。",
@@ -5700,12 +6381,13 @@
           "Readers worry the project damaged the landscape"
         ]
       },
-      "learning_origin": "book_canon"
+      "learning_origin": "book_canon",
+      "language": "en"
     },
     {
       "id": "C-avis-service-positioning",
       "kind": "case",
-      "version": 3,
+      "version": 4,
       "title": "爱维斯：把第二名转成服务动机，再用旅客会遇到的小事兑现",
       "tags": [
         "爱维斯",
@@ -5732,6 +6414,10 @@
             243,
             244
           ]
+        },
+        {
+          "source_id": "S-ogilvy-advertising-en-1985",
+          "locator": "Ch.2 (epub_c02_r1.htm: Positioning — Avis & DDB)"
         }
       ],
       "case_type": "author_report",
@@ -5751,7 +6437,8 @@
         "左版以小鱼不停游动、大鱼追赶说明生存压力，再列清烟灰缸、加满油、检查电池和雨刷等做法，最后说到柜台不会让顾客受冷落。",
         "右版标题直接问身居第二为何仍应选择；正文列脏烟灰缸、半空油箱、坏雨刷、没洗的车、旧轮胎及座椅、暖气、除霜等问题，并将避免这些问题连接到不能失去顾客的动机。",
         "正文进一步说希望顾客笑着上路，会告知在德卢斯哪里能吃到热三明治；最后邀请下次同行，并提出柜台队伍较短的利益。",
-        "PDF17作者赞赏该定位，并认为它让领先者赫兹承受压力；所读页没有Avis销量、利润、占有率或分组对照数字。"
+        "PDF17作者赞赏该定位，并认为它让领先者赫兹承受压力；所读页没有Avis销量、利润、占有率或分组对照数字。",
+        "英文原版 Ch.2 实核原句：“Doyle Dane Bernbach created one of the most powerful campaigns in the history of advertising. ‘When you’re only Number 2, you try harder. Or else.’ This diabolical positioning made life miserable for Hertz, who was Number 1.”"
       ],
       "analysis": "第二名本来可能让顾客担心是否不如领先者。广告主动把这个疑问放进标题，并给出一条关于动机的解释：我们需要每位顾客，因此不能承受敷衍服务的代价。这个逻辑使“更努力”有了商业处境的理由；承认位置也让接下来的主张不像无条件自封最好。小鱼与大鱼的画面把这种压力变得一眼可懂。\n\n真正完成说服的是服务细节。烟灰缸、油箱、雨刷和除霜器不是宏大的差异，却都是旅客拿到车后会立即感受到的事。列出它们，让更努力从品牌性格变成一张读者能检查的交车清单。右版还把清单转成潜在失误：如果这些地方没做好，顾客凭什么再来。它把公司生存与顾客体验连在同一条线上，但这仍是广告提出的动机，不能替代实际履约记录。\n\n热三明治的位置细节把服务从车的状态推进到人在陌生城市的需要，给承诺增加温度。结尾较短的队伍则把规模较小进一步翻译为读者马上可得的便利。整条路径从竞争地位走到服务激励，再走到交付标准、旅途照顾和选择行动。迁移时应找出自己的处境为何可能让客户受益，并用可兑现的行为和条件来证明；“第二名”只是此案例的材料，不是通用标题模板。",
       "analysis_basis": "本轮依据原广告、作者说明与译文分析的候选机制；未独立验证品牌排名、交付或市场结果。",
@@ -5852,12 +6539,13 @@
           "How do I position a number two brand"
         ]
       },
-      "learning_origin": "book_canon"
+      "learning_origin": "book_canon",
+      "language": "en"
     },
     {
       "id": "C-sugarman-scale-buyer-questions",
       "kind": "case",
-      "version": 3,
+      "version": 4,
       "title": "秤的重量问询：把被忽略的规格变成足以决策的答案",
       "tags": [
         "买家提问",
@@ -5880,6 +6568,10 @@
             115,
             116
           ]
+        },
+        {
+          "source_id": "S-sugarman-adweek-en-2007",
+          "locator": "Ch.18 (part0031_split_001.html: Copy element 15 — Physical dimensions & weight of the scale)"
         }
       ],
       "case_type": "author_report",
@@ -5892,7 +6584,8 @@
       "observations": [
         "作者说自己亲自接听免费订购电话，以观察人们购买过程中的真实疑虑。",
         "本例广告有放在地上的秤的照片，也曾用手拿着展示；给了客户预期的容量，却没给产品本身重量。作者原以为重量不重要，顾客却经常来电询问，最终将重量加进广告。",
-        "128页承接强调列出物理性质；随后试用期与价格比较是其他论点，未提供补写重量的销量结果。"
+        "128页承接强调列出物理性质；随后试用期与价格比较是其他论点，未提供补写重量的销量结果。",
+        "英文原版 Ch.18 实核原句：“I remember an ad for a scale pictured on the floor. I didn’t give the actual weight of the scale itself. ‘Who would care?’ I thought. But my prospects did care and frequently asked. We eventually included the weight of the scale in the ad. ... The point: List the physical dimensions even in cases where you think they are not that important.”"
       ],
       "analysis": "这个案例能训练文案作者改变资料筛选标准：从“我觉得卖点是什么”，变成“顾客还缺什么才敢决定”。重量未必是吸引眼球的利益，却可能决定搬动、摆放或适配判断；书中没有给出顾客具体使用理由，不能替他们编造，但反复提问本身已足以表明它是需要回答的信息。用手拿着展示只提供感官线索，没有给读者可比较的确定数值；容量与自重也回答两件不同的事。\n更有效的做法不是把每个来电问题塞进正文，而是记录其对应决策、出现频次和答案依据，再选择适合的位置：卖点段解决为何要，规格区解决是否合适，必要时以对照图解释数值。作者亲自听电话的价值是接触广告读后仍留下的具体问题，而不仅接收“广告好不好”的评价。对未打电话的人，作者猜测他们可能直接流失；这是合理待查假设，不能当已测量损失。",
       "analysis_basis": "基于书中可见表达和作者解释所作的实务分析；结果另行注明证据类型。",
@@ -5970,12 +6663,13 @@
           "What does the buyer still need to know"
         ]
       },
-      "learning_origin": "book_canon"
+      "learning_origin": "book_canon",
+      "language": "en"
     },
     {
       "id": "C-sugarman-grapefruit-origin-offer",
       "kind": "case",
-      "version": 3,
+      "version": 4,
       "title": "葡萄柚：用可想象的筛选动作建立品质，再让家庭试吃完成说服",
       "tags": [
         "葡萄柚",
@@ -6012,6 +6706,10 @@
             199,
             200
           ]
+        },
+        {
+          "source_id": "S-sugarman-adweek-en-2007",
+          "locator": "Ch.16 (part0031_split_000.html: Grading excerpt) & Ch.24 (part0039_split_000–001.html: A Fluke of Nature)"
         }
       ],
       "case_type": "author_report",
@@ -6026,7 +6724,8 @@
         "广告以农场主第一人称开场，讲一根枝上出现六枚异常果实的发现，接着描述大小、红色果肉、甜味和多汁，再解释皇家等级的稀少。",
         "208页将选择标准具体化：检查成熟度、自然糖分与低酸/汁量平衡，用采摘圆环剔除太小的果实，拒绝风痕或被称为“绵羊鼻”的外观缺陷；这些均是广告文本中的过程主张。",
         "209–210页首箱16–20枚，邀请先冷藏并切开其中四枚给家人品尝；无需预付，随货寄9.95美元账单，愿保留才付，不愿保留可退未吃果实且商家承担邮费。",
-        "后续提案为12月至次年4月的冬季月度俱乐部，收到货物后付款，可跳过或取消配送；结尾以供应有限和亲自判断口味推动下单。"
+        "后续提案为12月至次年4月的冬季月度俱乐部，收到货物后付款，可跳过或取消配送；结尾以供应有限和亲自判断口味推动下单。",
+        "英文原版 Ch.16 & Ch.24 实核原句：稀缺锚点 “Not one man in a thousand has ever tasted this grapefruit” / “Only 4 to 5 percent of the entire crop will qualify as a ‘Royal Ruby Red.’”；分选细节 “Sometimes the fruit will be wind scarred. I won’t accept it. Or sometimes it will have a bulge on the stem that we call ‘sheep nose.’ I won’t accept it.”；零风险收口 “Remember, it obligates you to nothing except making a taste test of the best grapefruit that has ever been grown. And this taste test is on me!”。"
       ],
       "analysis": "这则广告把普通水果的价值讲成一段可跟随的发现过程。标题和第一人称开场提出一个不寻常的来源，读者先想知道发生了什么；六枚异常果实、果肉颜色和味道给故事具体形状，使产品尚未报价就有了可想象的差异。接着，广告从偶然发现进入有意筛选，回答“既然水果都差不多，为什么这一箱值得选择”。采摘圆环尤其有效：它不是抽象地说标准严，而是让人看见工人拿着工具拒绝不够大的果实；风痕和“绵羊鼻”则补充了外观淘汰条件。质量因此表现为一连串取舍，读者能理解稀少从何而来。这里可迁移的是把工艺或品质翻译成具体动作、判断标准与舍弃成本，而非只增加技术名词。\n第一人称还有另一项作用：由谁检查、何时决定采摘、谁承担退货，都有一个可对话的负责人。口语化表达使复杂筛选仍像农场主亲自介绍。作者说它让大业务显得小而个人化；今天可以学习人的声音与责任感，却不必虚构企业规模或让职业身份代替事实证明。\n当来源、差异和筛选让人产生期待后，广告没有要求读者仅凭文字相信味道，而是给出一场具体的家庭试吃：先冷藏、切四枚、让家人判断。这个步骤把感官承诺交给用户验证。先不付款、保留才付以及退货邮费安排减少初次尝试的顾虑；季节俱乐部则在“如果你喜欢，怎样继续得到”这个自然问题上接续。来源故事、筛选证据、想象试吃和交易条件是互相配合的，不应把成功只归于其中一句或一个稀缺数字。",
       "analysis_basis": "基于书中可见表达和作者解释所作的实务分析；结果另行注明证据类型。",
@@ -6130,12 +6829,13 @@
           "What lets a buyer try the quality for themselves"
         ]
       },
-      "learning_origin": "book_canon"
+      "learning_origin": "book_canon",
+      "language": "en"
     },
     {
       "id": "C-sugarman-magicstat-objection-sequence",
       "kind": "case",
-      "version": 3,
+      "version": 4,
       "title": "Magic Stat 恒温器：先解开安装顾虑，再把技术写成一天的舒适体验",
       "tags": [
         "MagicStat",
@@ -6164,6 +6864,10 @@
             215,
             216
           ]
+        },
+        {
+          "source_id": "S-sugarman-adweek-en-2007",
+          "locator": "Ch.8 (part0019_split_002.html: Slippery Slide Examples — Magic Stat) & Ch.16 (part0031_split_000.html)"
         }
       ],
       "case_type": "author_report",
@@ -6177,7 +6881,8 @@
         "225页标题、图片说明和开头公开嫌弃名字、塑料外观、没有数字显示，副标题预告令人吃惊的反转。",
         "第一个正面发现是安装简单；作者明确说明安装、接线风险和雇人花费是主要购买障碍。随后用起床、上班、晚餐、看电视、睡眠的温度变化解释每日六次与七天程序。",
         "接着比较不同天气下按时开启与按目标时刻达到温度的不同，再写简单设定、记忆和断电处理；随后回答制造商稳定性、保修和节能回本。",
-        "227页列79美元常规款、99美元较漂亮外壳款、4美元邮费，以及一年内退货等历史提案；结尾重申舒适/节省比外观和名字重要。"
+        "227页列79美元常规款、99美元较漂亮外壳款、4美元邮费，以及一年内退货等历史提案；结尾重申舒适/节省比外观和名字重要。",
+        "英文原版 Ch.8 实核原句：Headline “Magic Baloney”；Subheadline “You’ll love the way we hated the Magic Stat thermostat until an amazing thing happened.”；Caption “It had no digital readout, an ugly case and a stupid name. It almost made us sick.”；Opening “You’re probably expecting our typical sales pitch, but get ready for a shock. For instead of trying to tell you what a great product the Magic Stat thermostat is, we’re going to tear it apart. Unmercifully.”；Closing “Beauty is only skin deep and a name doesn’t really mean that much. But we sure wish those guys at Magic Stat would have named their unit something more impressive. Maybe something like Twinkle Temp.”。"
       ],
       "analysis": "“我们不喜欢它”之所以有吸引力，一方面逆转惯常赞美，另一方面说中了读者自己看见的弱点，使作者像代读者挑选的同行人。副标题提前承诺会有发现，给继续阅读一个明确理由。但反转的第一步不是炫耀复杂功能，而是解除安装这一否决条件：只要读者仍以为需要冒险接线或花钱请人，后面节能再好也可能与自己无关。这里应学的是按阻碍的严重程度安排证据，而非随便先贬后褒。\n技术说明随后转换成生活节律。每日六次、七天程序是抽象容量；早晨起床、离家、晚饭和睡眠的场景让读者能在脑中试用。天气冷暖的反问又制造了一个现有方案的问题，给自适应预热的差异找到意义。最后厂商和保证回答长期依赖问题，价格和风险承诺回答付款问题；外观并没有突然变美，而是被重新放到舒适与节能之后。产品评价标准在阅读过程中被改变，这比一串“先进、智能、好用”更有说服力。",
       "analysis_basis": "基于书中可见表达和作者解释所作的实务分析；结果另行注明证据类型。",
@@ -6268,12 +6973,13 @@
           "Where should I address installation concerns"
         ]
       },
-      "learning_origin": "book_canon"
+      "learning_origin": "book_canon",
+      "language": "en"
     },
     {
       "id": "C-sugarman-swatch-choice-context",
       "kind": "case",
-      "version": 3,
+      "version": 4,
       "title": "瑞士军用手表：首轮广告聚焦单款，型录再帮助比较",
       "tags": [
         "瑞士军用手表",
@@ -6306,6 +7012,10 @@
             250,
             251
           ]
+        },
+        {
+          "source_id": "S-sugarman-adweek-en-2007",
+          "locator": "Ch.19 (part0032_split_034.html: Simplicity — Swiss Army watch) & Ch.36 (part0054_split_000.html: Catalogs)"
         }
       ],
       "case_type": "author_report",
@@ -6318,7 +7028,8 @@
       "observations": [
         "166页描述男、女、儿童三类，各有黑、红、浅棕三色，共九种；167页作者提出只推黑色男表。",
         "作者说两版在《华尔街日报》同时间、同区域分发，文字与版式大致相同；九款版多展示男/儿童表作尺寸比较，单款版只展示男表，选项清单不同。168页缩图可见主图及部分图文位置也有差异。",
-        "作者报告单款版卖出数量是九款版的3倍；263页又明确说型录里其他款卖得更好。168页广告出现Join the Swiss Army，263页称瑞士军用手表。"
+        "作者报告单款版卖出数量是九款版的3倍；263页又明确说型录里其他款卖得更好。168页广告出现Join the Swiss Army，263页称瑞士军用手表。",
+        "英文原版 Ch.19 & Ch.36 实核原句：“I’d like to run just the men’s watch in black in the Wall Street Journal to test the concept.”；Ch.36 总结：“I offered a single style of the Swiss Army watch and tested it against several styles. The single style offer worked best in the mail order ad, whereas the other watch styles worked best in our catalog.”"
       ],
       "analysis": "这例的价值在于拆分购买决定，而不是宣布选择越少越好。初次遇到广告时，读者还要决定“我是否想要这样的表”；男、女、儿童和多色选项同时出现，会把一个购买理由变成多个比较任务。聚焦一个清楚的对象，使图片、解释和行动都指向同一个决定。等读者已经认可产品并进入型录，比较任务才成为有价值的服务，更多型号能帮助他找到合适的一款。\n两处材料必须一起读：报纸单款较好与型录其他款更好并不矛盾，它们提示受众熟悉度、媒介目的和决策阶段会改变选项的价值。可迁移的是把“是否值得考虑”与“哪个更适合我”安排在合适层级，同时给有明确规格需求的人保留必要路径。3:1来自作者叙述，而且图片、文案清单和构图同步改变，不能将所有差异归于选项数，更不能声称现代每个落地页删到一款都会提高三倍。",
       "analysis_basis": "基于书中可见表达和作者解释所作的实务分析；结果另行注明证据类型。",
@@ -6402,12 +7113,13 @@
           "Which model should lead the ad"
         ]
       },
-      "learning_origin": "book_canon"
+      "learning_origin": "book_canon",
+      "language": "en"
     },
     {
       "id": "C-sugarman-apf-clock-calculator",
       "kind": "case",
-      "version": 3,
+      "version": 4,
       "title": "APF 时钟计算器：先把新功能接到买家的工作，再决定如何推销",
       "tags": [
         "APF",
@@ -6435,6 +7147,10 @@
             144,
             145
           ]
+        },
+        {
+          "source_id": "S-sugarman-adweek-en-2007",
+          "locator": "Ch.19 (part0032_split_024.html: APF clock-calculator innovation case)"
         }
       ],
       "case_type": "author_report",
@@ -6447,7 +7163,8 @@
       "observations": [
         "156页叙述：原计算器售价69.95美元，新机待机时显示时间，厂家拟售99.95美元，并将其视为革命性产品。",
         "作者认为买家需要时才开计算器，不需要时关闭；持续开机的时钟与该购买任务不吻合，因此怀疑加价。他仍同意写一则厂家满意的广告再测试。",
-        "157页作者说厂家很喜欢广告，发布后效果惨淡，后来产品以39.95美元结束这轮销售。书中未给广告原文、销量或分组测试数据。"
+        "157页作者说厂家很喜欢广告，发布后效果惨淡，后来产品以39.95美元结束这轮销售。书中未给广告原文、销量或分组测试数据。",
+        "英文原版 Ch.19 实核原句：“It was 1973 and the president and national sales manager of a calculator company, APF, came to me with their new product. ... ‘Joe, this product is so hot that you’ll sell millions,’ said the president of the company. ... The calculator was the same calculator they had been selling for the past year but with a new feature...”"
       ],
       "analysis": "这例能改进写作的起点：将新功能从工程变化翻译成用户工作变化。厂家知道多装时钟增加成本，却没有说明顾客因此少做什么、快做什么、在什么时刻更方便；作者的反对正建立在他对“商业工具按需开关”的使用理解上。当新增功能与主要任务脱节，再漂亮的措辞也很难让30美元加价显得必要。文案作者应先查价值是否成立，再选标题和证据。\n这不是“时钟功能永远没用”的结论，也不是证明广告已经足够好。原稿没有展示，我们只能知道厂家认可和作者报告市场反应差，无法独立评价表达，更不能拆开价格、功能、渠道和时代环境的影响。可迁移的正面做法是让产品团队与文案共同写出新功能的使用时刻、具体收益、替代方案和价格理由；若这些回答还很弱，就先测试需求、改产品呈现或调整提案，而非继续堆“革命性”形容词。后来39.95美元只是处置价格，材料没有证明它成为成功版本。",
       "analysis_basis": "基于书中可见表达和作者解释所作的实务分析；结果另行注明证据类型。",
@@ -6531,12 +7248,13 @@
           "People don't care about the feature we added"
         ]
       },
-      "learning_origin": "book_canon"
+      "learning_origin": "book_canon",
+      "language": "en"
     },
     {
       "id": "C-sugarman-mail-order-mansion",
       "kind": "case",
-      "version": 3,
+      "version": 4,
       "title": "邮购豪宅：故事能制造欲望，但仍要辨认真正的购买意向",
       "tags": [
         "豪宅",
@@ -6564,6 +7282,10 @@
             223,
             224
           ]
+        },
+        {
+          "source_id": "S-sugarman-adweek-en-2007",
+          "locator": "Ch.30 (part0045_split_000.html: Mail Order Mansion)"
         }
       ],
       "case_type": "author_report",
@@ -6575,7 +7297,8 @@
       "observations": [
         "PDF233–235把邮购与600万美元住宅并置，以不明目的的邀请开场，逐步写到现场体验、卖房委托和作者的反复推辞。",
         "海景、名流聚会、建筑与音响等细节构成体验；30天条件和付款方式通过对话转折进入提案。",
-        "PDF235–236主行动是电话安排私人会面，附带提案是20美元录像带另加3美元邮费。作者报告房产未售，录像未抵广告成本，获节目邀请但未赴约。"
+        "PDF235–236主行动是电话安排私人会面，附带提案是20美元录像带另加3美元邮费。作者报告房产未售，录像未抵广告成本，获节目邀请但未赴约。",
+        "英文原版 Ch.30 实核原句：Headline “Mail Order Mansion”；Subheadline “It’s only 6 million dollars and comes complete with swimming pool, tennis court and a breathtaking view.”；Opening “Have I got a deal. And even if you don’t buy this home, you’ll love the story.”；结果复盘：“But I didn’t sell enough videos and the ad was a loss, as the house did not sell, either.”"
       ],
       "analysis": "创意的第一层是形式与价格的反差：邮购通常联想到可标准化交付的商品，600万美元的房子让标题自带问题。第二层是叙述者为何被邀请的悬念，读者随其走进房屋，产品细节因参观而有了出现顺序。第三层把交易条件写成作者与开发商之间的障碍，拒绝、说服与让步替代突然插入的销售说明。由此可学到，故事不仅可以讲品牌经历，也能安排体验证据和购买异议。\n但本例也暴露目标的分离：好奇故事的人、愿买录像的人与能买这套房的人未必相同。广告实际有看房入口，不能说它完全跳过了会面；真正缺失的是线索质量和各阶段数据。文案是否吸引、提案是否可执行、媒体是否接触到合格买家，需要分开诊断。将失败归因于某个单因素，超出了书中证据。",
       "analysis_basis": "原文观察与作者自述已核对；说服机制及应用步骤是本轮解释，未获市场效果验证。",
@@ -6633,12 +7356,13 @@
           "How should a high-ticket ad qualify buyers"
         ]
       },
-      "learning_origin": "book_canon"
+      "learning_origin": "book_canon",
+      "language": "en"
     },
     {
       "id": "C-sugarman-1976-commemorative-jewelry",
       "kind": "case",
-      "version": 3,
+      "version": 4,
       "title": "1976 年灯笼项链：把会过期的纪念主题转成持久的佩戴理由",
       "tags": [
         "热点",
@@ -6665,6 +7389,10 @@
             137,
             138
           ]
+        },
+        {
+          "source_id": "S-sugarman-adweek-en-2007",
+          "locator": "Ch.19 (part0032_split_017.html: Current Fads — Richard Guilfoyle bicentennial replicas)"
         }
       ],
       "case_type": "author_report",
@@ -6677,7 +7405,8 @@
       "observations": [
         "148页叙述历史复制品业务1975年不错，借200周年庆典兴起，1976年7月4日前已下滑；卖家认为产品拥有长久历史价值，作者则推断顾客把它当庆典商品。",
         "一则项链广告展示保罗·里维尔灯笼复制造型，中间一颗钻石代表灯光。作者认为它首先是一件漂亮首饰，成功理由应来自本身美感，而非只靠历史性质。",
-        "作者说后续广告取得巨大成功，没有给销量、顾客研究或对照。149–150页扩展讨论潮流与时机，并承认市场时机需检验。"
+        "作者说后续广告取得巨大成功，没有给销量、顾客研究或对照。149–150页扩展讨论潮流与时机，并承认市场时机需检验。",
+        "英文原版 Ch.19 实核原句：“He had a strong sense of history and prided himself on creating replicas of historic American objects—Paul Revere’s lantern, a statue of George Washington at Valley Forge... Then the bottom of his business fell out. Sales plummeted and he couldn’t figure out why. And it all happened just prior to July 4th, 1976—the date of the bicentennial celebration.”"
       ],
       "analysis": "本例训练的是重新识别买家在购买什么。同一产品在卖家心里属于“可永久保存的历史”，在消费者心里却可能属于“这个纪念日的用品”；两种分类意味着完全不同的购买窗口。文案若仍不停强化庆典关系，就可能让商品显得即将失去意义。项链提供了另一条入口：历史形状和钻石光点本身构成可欣赏、可佩戴的设计，购买理由可以在庆典之后继续成立。\n操作重点不是抹去故事，而是调整价值层级。先让人看到它作为首饰是否好看、怎样佩戴或赠礼，再用历史来增加情感厚度；对真正的收藏买家，顺序可能相反，需要另作判断。这是由产品的实际用途选择核心承诺，让热点成为放大器，而非唯一支撑。原文没有买家访谈，因此“顾客把它当国庆商品”仍是作者对衰退的解释，不能当已证实的市场原因；可以把它转为当前任务中待检验的定位假设。",
       "analysis_basis": "基于书中可见表达和作者解释所作的实务分析；结果另行注明证据类型。",
@@ -6759,12 +7488,13 @@
           "How can seasonal copy show a lasting use"
         ]
       },
-      "learning_origin": "book_canon"
+      "learning_origin": "book_canon",
+      "language": "en"
     },
     {
       "id": "C-sugarman-precor-fiction-boundary",
       "kind": "case",
-      "version": 3,
+      "version": 4,
       "title": "Precor 划船机：让故事里的空间限制成为产品出场理由",
       "tags": [
         "Precor",
@@ -6792,6 +7522,10 @@
             48,
             49
           ]
+        },
+        {
+          "source_id": "S-sugarman-adweek-en-2007",
+          "locator": "Ch.8 (part0019_split_003.html: Precor precision rower fictional prison story & confession)"
         }
       ],
       "case_type": "author_report",
@@ -6804,7 +7538,8 @@
       "observations": [
         "作者以一名会计挪用款项的新闻原型写囚犯故事，用“最后一个愿望”作标题，妻子为服刑丈夫寻找容易存放又能充分锻炼的器材。",
         "59页广告故事由牢房空间/身体锻炼需求转到Precor；中间产品细节在书中仅由作者概述，未给完整原文。",
-        "59–60页作者在广告结尾披露：挪用款项的故事据称真实，但名字、妻子向JS&A订购、选购划船机等情节是编造的。60–61页洗衣球与电脑例子是另行提出的假设写法。"
+        "59–60页作者在广告结尾披露：挪用款项的故事据称真实，但名字、妻子向JS&A订购、选购划船机等情节是编造的。60–61页洗衣球与电脑例子是另行提出的假设写法。",
+        "英文原版 Ch.8 实核原句：“Before I tell you which rower Johnson selected, I have a confession to make. I love the Precor line of rowers so much that I probably committed a crime too. The story about Cashin Electric Company is true. Some trusted accountant was sent to prison. But his name wasn’t Johnson and his wife never called JS&A to order a thing, let alone a rower.”"
       ],
       "analysis": "故事真正有用的桥梁不是罪犯的离奇身份，而是“有限空间里仍要得到足够锻炼”这个与产品相关的约束。先以人物困境和未完成的愿望制造阅读动力，再让空间、存放、锻炼范围成为选购标准，产品才在情节中获得必要性。由此可学到：给故事安排一个产品能真实解决的任务，让读者在产品出现前就理解为什么需要这类解决方案。否则悬念虽能引人看，却可能只留下故事记忆。\n具体诈骗手法让开头生动，妻子请求建立关心身体的动机，但这些细节不承担产品性能证明。虚构情节即使在末尾披露，也不能转成真实顾客选择、使用结果或推荐。迁移时可用已核实的客户经历，或明确标记的情境演示，保留“限制→选择标准→产品对应”的骨架；把尺寸、收纳和锻炼范围另用可靠资料证明。原文未显示中间全部产品段，不能声称已重建完整广告的节奏。",
       "analysis_basis": "基于书中可见表达和作者解释所作的实务分析；结果另行注明证据类型。",
@@ -6882,12 +7617,13 @@
           "What space constraint makes the demonstration meaningful"
         ]
       },
-      "learning_origin": "book_canon"
+      "learning_origin": "book_canon",
+      "language": "en"
     },
     {
       "id": "C-sugarman-nautilus-participation",
       "kind": "case",
-      "version": 3,
+      "version": 4,
       "title": "Nautilus拼写活动：把广告变成参与任务，同时区分解谜者与买家",
       "tags": [
         "Nautilus",
@@ -6915,6 +7651,10 @@
             243,
             244
           ]
+        },
+        {
+          "source_id": "S-sugarman-adweek-en-2007",
+          "locator": "Ch.35 (part0050_split_000.html & part0050_split_003.html: Nautilus Spelling Sale)"
         }
       ],
       "case_type": "author_report",
@@ -6926,7 +7666,8 @@
       "observations": [
         "PDF253–254说明清库存和原价约束；活动以500美元起价，每找对一处拼写错误减10美元，作者称设25处错。",
         "PDF255–256列出算法、提交和运费等规则，并提供不购买也能参加的路径；产品用途、使用要求、规格及试用安排仍在文案中。",
-        "作者报告多数人找到约20处错误、利润超预期并售完库存；同时有大量无购买意向者长时间阅读及联系。作者提到随后将活动用于拼字机，未提供该次结果。"
+        "作者报告多数人找到约20处错误、利润超预期并售完库存；同时有大量无购买意向者长时间阅读及联系。作者提到随后将活动用于拼字机，未提供该次结果。",
+        "英文原版 Ch.35 实核原句：“Imagine writing an ad with dozens of misspelled words and bad grammar and running it in the Wall Street Journal. ... ‘If it had to be advertised, it had to be at the full retail price,’ was the directive from the barter company representative...”；参与结果：“There were exactly 25 misspelled words, but on average most people found around 20 of them.”"
       ],
       "analysis": "活动把“仔细读广告”变成读者为自己争取利益的动作。奖励不是抽象幸运，而是每发现一处就有可计算收益，找到错误又立即反馈进展，促使人反复扫描全文。广告不再只是卖方陈述，也成为完成任务的场所；清楚的规则负责把参与接回可执行提案。\n然而参与者可以享受解谜而不需要健身器材。原文报告商业成功，也观察到非买家投入，两者并不矛盾。复盘必须分开判断：是否增加阅读、是否接触到适合买家、是否促进有利润的交易。更有价值的迁移是让参与任务本身帮助选型或体验，使获得奖励时也增加了产品理解。这个判断有作者后来应用到拼字机的自评启发，但没有单独实验支持。",
       "analysis_basis": "原文观察与作者自述已核对；说服机制及应用步骤是本轮解释，未获市场效果验证。",
@@ -6990,12 +7731,13 @@
           "How could readers participate in this promotion"
         ]
       },
-      "learning_origin": "book_canon"
+      "learning_origin": "book_canon",
+      "language": "en"
     },
     {
       "id": "C-sugarman-gold-chains-confounds",
       "kind": "case",
-      "version": 3,
+      "version": 4,
       "title": "黄金空间项链：用选择故事制造幽默，同时检验品牌关联与真实销量原因",
       "tags": [
         "黄金项链",
@@ -7027,6 +7769,10 @@
             235,
             236
           ]
+        },
+        {
+          "source_id": "S-sugarman-adweek-en-2007",
+          "locator": "Ch.33 (part0048_split_000.html: Gold Space Chains — controversy & gold-price timing confound)"
         }
       ],
       "case_type": "author_report",
@@ -7038,7 +7784,8 @@
       "observations": [
         "PDF246–247以代理反复劝说切入，作者强调技术目录原则并多次拒绝；看到模特照片后改口，再用顾客需求、低价礼物和太空主题解释选择。",
         "PDF245提示使用“我们”而非“我”的口吻；PDF247再交代14K、礼物便利和款式价格。",
-        "PDF123保存女性读者批评信；PDF245、248中作者承认冒犯，报告售罄并提出金价上涨可能是原因，未将创意评价为优秀范本。"
+        "PDF123保存女性读者批评信；PDF245、248中作者承认冒犯，报告售罄并提出金价上涨可能是原因，未将创意评价为优秀范本。",
+        "英文原版 Ch.33 实核原句：“When we placed it in our catalog, prices for gold were pretty low. Right after the ad appeared, the price of gold skyrocketed, the response grew like crazy and we sold out. So it proved to be quite a successful ad, too—but probably due to the serendipity of our timing.”"
       ],
       "analysis": "推进力来自叙述者言行之间的落差。反复强调原则把拒绝理由抬高，突然改口使读者看见自我辩解，最后的自夸进一步完成喜剧。产品为什么进入目录，本来是品牌需要解释的难题，被写成了一场可读的选择过程。“我们”的公司口吻又让一本正经的辩解成为集体姿态。\n可借鉴的是将选择过程戏剧化：原先为何不考虑、什么事实改变了判断、读者因此得到什么。这样既能讲故事，也能解释新产品或方案的价值。不过本例的转折主要由模特照片触发，太空主题并没有形成坚实的产品关联；笑点吸引了注意，却未必帮助顾客认同选择理由。迁移时应让真正改变判断的产品事实承担转折，让幽默为价值服务。\n原文同时保留售罄、反感与金价变化，三者应共同参与复盘。商业结果不会自动消除读者反馈，读者反感也不能否认作者所报的销售；没有对照，无法分出创意、售价、商品和市场时机各自的贡献。",
       "analysis_basis": "原文观察与作者自述已核对；说服机制及应用步骤是本轮解释，未获市场效果验证。",
@@ -7101,7 +7848,8 @@
           "Did the copy alone increase sales"
         ]
       },
-      "learning_origin": "book_canon"
+      "learning_origin": "book_canon",
+      "language": "en"
     },
     {
       "id": "C-zebra-saddle-creek-workflow-proof",
@@ -7233,7 +7981,7 @@
     {
       "id": "C-cialdini-samples-and-gifts",
       "kind": "case",
-      "version": 3,
+      "version": 4,
       "title": "免费试用的双重力量：先让产品被体验，再让下一步自然发生",
       "tags": [
         "互惠",
@@ -7272,6 +8020,10 @@
             42,
             43
           ]
+        },
+        {
+          "source_id": "S-cialdini-influence-en-2021",
+          "locator": "Ch.2 (9780062937674_Chapter_2.xhtml: Reciprocation — Free samples & Amway BUG)"
         }
       ],
       "case_type": "author_report",
@@ -7286,7 +8038,8 @@
         "PDF 48–50：作者转述雷根的研究。两人表面上评画，助手在休息时给参与者带可乐或空手回来，之后请其购买彩票；书称接受可乐者购买的彩票数为另一条件的两倍，且其与助手好感的关系不再像未收可乐组那样明显。",
         "PDF 51–53：克里希纳募捐者先把花或书等送给路人，拒绝收回，再提出捐款请求。作者也记述公众后来通过绕开募捐者、拒收礼物及场所提示来防范，说明接触与接受环节会被学习改变。",
         "PDF 55–56：试用先以了解商品为名提供少量产品，作者指出它同时是礼物。奶酪轶事由作者转引万斯·派科德《秘密的劝说者》，称印地安那州一家超市让顾客自己切片品尝，数小时售出 1000 磅。",
-        "PDF 56–58：安利 BUG 包含多种家庭/个人护理用品，手册安排免费留家 24、48 或 72 小时，期末回访获取顾客愿买商品的订单。经销商报告有销量增长及平均购买其中一半商品的说法。"
+        "PDF 56–58：安利 BUG 包含多种家庭/个人护理用品，手册安排免费留家 24、48 或 72 小时，期末回访获取顾客愿买商品的订单。经销商报告有销量增长及平均购买其中一半商品的说法。",
+        "英文 2021 扩充版 Ch.2 实核原句：“The confidential Amway Career Manual then instructs the salesperson to leave the BUG with the customer ‘for 24, 48, or 72 hours, at no cost or obligation to her. Just tell her you would like her to try the products. . . . That’s an offer no one can refuse.’”"
       ],
       "analysis": "本例真正可学的不是在文案里多加一个“送”字，而是理解“先收到什么，再被请求做什么”的顺序。机场案例把礼物放在请求之前，接受礼物使后面的捐赠从是否愿意支持一个陌生团体，部分转成是否应该回报别人；原文甚至用可乐研究解释，好感不足未必能抵消负债感。超市与安利则另有一条同样重要的路径：顾客获得直接接触商品的机会，原来只能相信卖方的话，现在可以用自己的经验判断。两条路径可能同时存在，原书材料没有把它们的贡献分离。对文案工作，建设性的迁移是先交付与购买判断有关的小块价值，再为自愿的下一步建立清楚的理由。安利实例的启发尤其具体：不是抽象赠品，而是能在家里用的产品组合、足以尝试的时间、已经约定的回访。这给写作者一个完整的序列——选择合适的人、说明值得验证的效果、引导真实使用、让对方说出适配与不适配处、再提出对应购买建议。先付出可以让关系更容易开始，但不应把回报义务当作产品价值的替代。强塞礼物和不准归还解释了原案例如何施压；用户一旦识别这种意图，也可能在接受前直接避开。因此有效的迁移是让样品在未成交时也完成一次有用的判断，并让后续请求与这次体验相连。",
       "mechanism": {
@@ -7377,12 +8130,13 @@
           "What's the right next step after a trial"
         ]
       },
-      "learning_origin": "book_canon"
+      "learning_origin": "book_canon",
+      "language": "en"
     },
     {
       "id": "C-cialdini-car-quote-changed",
       "kind": "case",
-      "version": 3,
+      "version": 4,
       "title": "汽车低价诱饵：决定为何会长出新的支持理由",
       "tags": [
         "承诺和一致",
@@ -7409,6 +8163,10 @@
             128,
             129
           ]
+        },
+        {
+          "source_id": "S-cialdini-influence-en-2021",
+          "locator": "Ch.7 (9780062937674_Chapter_7.xhtml: Commitment and Consistency — Throwing the low-ball)"
         }
       ],
       "case_type": "author_report",
@@ -7424,7 +8182,8 @@
         "顾客决定后，销售员让其填表、考虑贷款，有时在签约前试开一天并给邻居同事看；作者解释其间顾客会发现额外理由支持自己的决定。",
         "PDF 142–143：随后以遗漏空调费、银行发现计算错误或老板不同意为由加回 400 块；销售员强调加价后仍与竞争者相同，并提醒车是顾客自己选的。",
         "另一变体先高估旧车折抵，再由旧车部门经理降回蓝皮书水平；作者描述一位仍签约的顾客甚至因想占便宜向销售员道歉。",
-        "PDF 141、144：作者把现象解释为个人承诺形成新的支持系统，撤掉最初诱因未必使原决定坍塌；承认该办法并非对每个人有效。"
+        "PDF 141、144：作者把现象解释为个人承诺形成新的支持系统，撤掉最初诱因未必使原决定坍塌；承认该办法并非对每个人有效。",
+        "英文 2021 扩充版 Ch.7 实核原句：“That is, the car salespeople I observed threw the low-ball by proposing sweet deals, getting favorable decisions as a result, and then taking away the sweet part of the offers.”；“It never occurs to the buyer that those additional reasons might never have existed had the choice not been made in the first place.”"
       ],
       "analysis": "低价诱饵的关键不是简单地让顾客先说一次“好”，而是把一次初步选择变成顾客自己有理由维护的决定。初始优惠使某辆车在比较中胜出；填表、讨论贷款和试开，使顾客从旁观比较进入“我将拥有这辆车”的状态，并发现、组织更多理由。作者强调的是这些新理由能独立支撑承诺，所以撤回优惠后，即使价格回到竞争者水平，顾客仍可能继续。把它只归为花了时间不愿浪费，会遗漏自我说服这一层。话术也配合这个过程：用失误或上级否决解释改价，弱化主动撤销优惠的责任；用市场同价降低新增成本的显著性；最后提醒“自己选的”，把注意力拉回既有决定。原例由此说明，强说服并不总来自卖方增加论据，也可能来自买方在参与中产生自己的论据。对文案更有价值的迁移，是在完整、可兑现的交易条件下创造这种参与：用具体问题让用户确认使用场景和取舍，安排能验证关键利益的体验，再把用户已经确认的理由和事实一一对应。这样后续提案不是泛泛重播卖点，而是帮助顾客看清自己的选择。原案例中的虚报和撤回是操纵这一机制的方式，不是迁移的必要条件；发生真实重大变更时，也必须让用户重新评估，而不能把先前的表态当作继续成交的充分理由。",
       "mechanism": {
@@ -7499,12 +8258,13 @@
           "How do I keep the offer clear after a trial"
         ]
       },
-      "learning_origin": "book_canon"
+      "learning_origin": "book_canon",
+      "language": "en"
     },
     {
       "id": "C-cialdini-scripted-testimonials",
       "kind": "case",
-      "version": 3,
+      "version": 4,
       "title": "街访见证的说服力：让同类人的经历回答眼前疑问",
       "tags": [
         "社会认同",
@@ -7535,6 +8295,10 @@
             350,
             351
           ]
+        },
+        {
+          "source_id": "S-cialdini-influence-en-2021",
+          "locator": "Ch.4 (9780062937674_Chapter_4.xhtml: Social Proof — Average-person-on-the-street testimonials)"
         }
       ],
       "case_type": "author_report",
@@ -7550,7 +8314,8 @@
         "作者认为“像你我一样的普通人”的称赞会被重视；所谓自然、非安排的来源正是该表现形式希望传达的印象。",
         "PDF 216 图 4-8 刊载戴夫·巴里对百服宁街访广告的讽刺：受访者似乎都急于向演员安吉拉·兰斯伯里问药品问题。它是评论性材料，不是消费者抽样调查。",
         "PDF 364–365：作者承认真正可靠的销量统计可为决策提供有用线索，同时批评演员假装普通用户造成某牙膏受欢迎的假象；牙膏用于阐明原则，不是有完整指标的特定投放研究。",
-        "PDF 216–217、365–366：作者倡议拒买和反馈造假，并未提供抵制人数、损失金额或实际行动结果。"
+        "PDF 216–217、365–366：作者倡议拒买和反馈造假，并未提供抵制人数、损失金额或实际行动结果。",
+        "英文 2021 扩充版 Ch.4 实核原句：“As would be expected according to the principle of social proof, these testimonials from ‘average people like you and me’ make for quite effective advertising campaigns. They have always included a relatively subtle kind of distortion: we hear only from those who like the product; as a result, we get an acutely biased picture of the amount of social support for it.”"
       ],
       "analysis": "街访格式的力量在于，它同时改变了信息的身份、距离与独立性感受。卖方直接宣称“产品好”，读者知道有销售动机；一个处境似乎相近的普通人讲自己的经历，读者更容易将其作为代理体验。街头环境、自然语气和看似偶遇的采集，又使这段话显得不像由品牌安排。原文批评的正是这种信息来源被伪装：不只是语气写得太像广告，而是把演员、剧本和筛选过程藏在“独立群众认可”的外观下。不过，全部换成真人仍不自动解决问题：只挑赞美者的说法可以真实，却无法说明总体客户的比例或代表性。尾声对可靠统计的肯定提醒我们，社会认同有积极用途——在无法把所有产品都试一遍时，别人经过可核对条件的使用经验能减少判断成本。因此文案不应停在“必须真实”的原则上，而应把真实经历组织成可供迁移的证据。优先呈现与读者同一任务、相似约束的人，让其说清原先担心什么、如何使用、具体改变是什么、哪些条件仍不适用；再把这段经历放在它实际回答的疑问旁边。生活化口吻有价值，是因为保留了人的观察与取舍，而不是因为它能遮住卖方身份。越能说明“谁在什么条件下得到什么”，读者越容易判断这条证言是否适合自己，也越不需要靠空泛热情或人数幻象来作选择。",
       "mechanism": {
@@ -7642,12 +8407,13 @@
           "Which real customer story would reassure this buyer"
         ]
       },
-      "learning_origin": "book_canon"
+      "learning_origin": "book_canon",
+      "language": "en"
     },
     {
       "id": "C-cialdini-sanka-authority",
       "kind": "case",
-      "version": 3,
+      "version": 4,
       "title": "桑卡咖啡广告：发言者身份如何改变同一句主张的分量",
       "tags": [
         "权威",
@@ -7692,7 +8458,8 @@
         "PDF 297：作者将此视为权威象征可在缺少真实专业能力时触发反应的例子，而不是杨本人具有医学资格。",
         "PDF 308–309：作者提出两个判断层次：是否是真正的专家、专业与眼前问题是否相关；即便相关，还要考虑应信任到什么程度。",
         "PDF 310：作者进一步讨论利益动机及看似违背自身利益的话如何影响可信度；本轮用来界定背书可信度，不把该页其他广告的效果算进桑卡案例。",
-        "图 6-3 可辨认出人物、咖啡产品及醒目广告标题；缩图小字未逐字复原。"
+        "图 6-3 可辨认出人物、咖啡产品及醒目广告标题；缩图小字未逐字复原。",
+        "版本核对注记（2026-12-04）：经核查 2021 年英文扩充版《Influence, New and Expanded》EPUB，该版已移除早期版本中的桑卡咖啡 / Robert Young 广告举例，故本条保留 2006 年中译版出处并标注为 en_translated（不混入中文原生 --lang zh）。"
       ],
       "analysis": "这个广告说明，“谁来说”可以在读者处理主张之前，先改变主张的可信程度。作者解释的路径是：观众长期熟悉医生角色，角色经验让这张脸带上医学知识与照护者的联想；当同一张脸谈咖啡因，读者可能直接调用这份信任，而没有重新检查演员与医生之间的身份差别。关键不是明星有名这一项，而是熟悉的角色恰好与广告所提出的健康判断匹配。把这种机制只写成“不要假专家”，会遗漏它对文案的积极启发：真实专业能力也需要被读者快速辨识，而且应在相关主张出现时就能看见。写作者应先明确读者需要哪一种判断，再选择有对应能力的人、机构或报告来发言；把资格与具体工作写清，比孤立堆一个头衔更有用。同时，“具有专业能力”与“会如实呈现”是两回事。作者的第二个问题把利益关系引入判断，因此有效的专家表达不仅要有身份，还要呈现依据、判断范围、限制和与产品的关系。建设性的迁移，是把权威从装饰标签转成可追溯的论证入口：谁在什么领域，根据什么，对哪一项产品事实作了什么判断。形式能帮助读者识别证据，却不能填补不存在的证据。原广告的角色借用仍可准确解释，但没有支持把演员的医学联想作为今天的健康背书。",
       "mechanism": {
@@ -7774,12 +8541,13 @@
           "The endorsement sounds more authoritative than the evidence"
         ]
       },
-      "learning_origin": "book_canon"
+      "learning_origin": "book_canon",
+      "language": "en_translated"
     },
     {
       "id": "C-cialdini-beef-supply-notice",
       "kind": "case",
-      "version": 3,
+      "version": 4,
       "title": "牛肉供货通知：把真实稀缺与信息提前量写成采购理由",
       "tags": [
         "短缺",
@@ -7802,6 +8570,10 @@
             321,
             322
           ]
+        },
+        {
+          "source_id": "S-cialdini-influence-en-2021",
+          "locator": "Ch.6 (9780062937674_Chapter_6.xhtml: Scarcity — Exclusive information beef-importing study)"
         }
       ],
       "case_type": "author_report",
@@ -7817,7 +8589,8 @@
         "第一组接受标准商品介绍；第二组在相同介绍之外被告知未来几个月进口牛肉可能短缺；第三组还获知这是公司从专门渠道取得的独家消息。",
         "作者认为第三组同时面对商品供应有限与知道消息者有限的双重短缺。",
         "PDF 337 原文报告，相对第一组，获知供应短缺的客户订货量“多出一倍以上”，获知短缺且消息独家的客户订货量“多出 5 倍”。",
-        "PDF 337 作者脚注明确称进口牛肉确会短缺、消息确实来自独家渠道；真实性在本案中是作者说明的前提，本轮没有独立核实。"
+        "PDF 337 作者脚注明确称进口牛肉确会短缺、消息确实来自独家渠道；真实性在本案中是作者说明的前提，本轮没有独立核实。",
+        "英文 2021 扩充版 Ch.6 实核原句：“The strongest support I know for this idea—that exclusive information is more persuasive information—comes from an experiment done by a student of mine who was also a successful businessman, the owner of a beef-importing company.”（分三组测试：常规推销 vs. 告知牛肉将短缺 vs. 告知短缺且属未公开渠道消息。）"
       ],
       "analysis": "本案的价值在于，它展示了同一商品介绍之外，一条与买方任务高度相关的信息如何改变行动时点和数量。采购员不是只在判断牛肉好不好，还要判断未来是否能持续买到。短缺消息让“以后再买”这一选项变得不再确定，当前安排采购因而具有新的理由；独家渠道又使这条消息显得难得，读者可能将它视作尚未被普遍利用的提前量。作者把后者解释为信息本身的稀缺提高了说服力，因此不能将第三组简化成又重复了一次缺货。与此同时，B2B 采购还有理性的库存规划动机：确有供应风险时，提前订货可能是对经营约束的合理应对。书中材料没有把这种决策价值与心理放大效应分开，也没有证明长期总需求增加。对文案的启发是，紧迫性最好从一个能核查、会影响买方计划的变化中产生。将“快买，数量有限”改写为具体的受影响品类、时间范围、信息来源、确定程度和可执行安排，采购员才知道为何现在要处理。若确有特殊渠道，应说明它能带来什么时间优势，而非只用“内部消息”制造神秘。最后把信息接到与需求相称的下一步，例如核对近期用量、确认可供数量或协商分批交付；这样文案的推动力来自对买方计划的帮助。原页中的增量数字保留为历史转述，不转换为当前营销承诺。",
       "mechanism": {
@@ -7899,12 +8672,13 @@
           "What does a buyer need to plan an order"
         ]
       },
-      "learning_origin": "book_canon"
+      "learning_origin": "book_canon",
+      "language": "en"
     },
     {
       "id": "C-cialdini-cookie-availability",
       "kind": "case",
-      "version": 3,
+      "version": 4,
       "title": "曲奇实验：静态稀缺、刚失去的机会与他人需求，分别改变什么",
       "tags": [
         "短缺",
@@ -7933,6 +8707,10 @@
             328,
             334
           ]
+        },
+        {
+          "source_id": "S-cialdini-influence-en-2021",
+          "locator": "Ch.6 (9780062937674_Chapter_6.xhtml: Scarcity — Worchel chocolate-chip cookie jar study)"
         }
       ],
       "case_type": "author_report",
@@ -7949,7 +8727,8 @@
         "PDF 342：同样是从 10 块换成 2 块，有人获知因为其他评议者需求太大，需要分给他们；另一组被告知研究人员发错了罐子。书称前一种因社会需求而短缺的曲奇，是研究中人们最想得到的。",
         "PDF 342–343：作者解释，有限资源加上他人需求不仅提供受欢迎的线索，也使人觉得他人正与自己争取同一资源。",
         "PDF 349 明确补充：短缺曲奇更让人想获得，参与者表示愿意出更高价，但并不认为它更美味。作者借此区分占有的满足与使用体验。",
-        "PDF 338 脚注指向沃切尔等人 1975 年文章；本轮未读取该外部原始研究。"
+        "PDF 338 脚注指向沃切尔等人 1975 年文章；本轮未读取该外部原始研究。",
+        "英文 2021 扩充版 Ch.6 实核原句：“As we might expect from the scarcity principle, when the cookie was one of only two available, it was evaluated more favorably than when it was one of ten. The cookie in short supply was rated as more desirable to eat in the future, more attractive as a consumer item, and more costly than the identical cookie in abundant supply.”"
       ],
       "analysis": "只把这项实验概括为“越少越值钱”，会漏掉两次有用的条件变化。第一层是可见数量：相同曲奇在少量罐中更值得获得；第二层是变化过程：由 10 块减到 2 块，比一直只有 2 块更有吸引力，说明读者面对的并非只有当前存量，还包括刚发生的可得性损失；第三层是原因：同样的减少若来自其他人的需求，比发错罐的解释更强。这时信息同时告诉人们“别人也想要”及“别人可能先拿走”，社会认同与竞争一起进入判断。因此，文案中一个剩余数字、一个刚变化的供应状态、一个真实需求造成的收缩，是三种不同信息，不能混写成一套万能催促词。更关键的是，349 页把吸引力与味道拆开：人更想拥有，未必觉得东西用起来更好。对写作者，这给出了利益证明与行动时机的分工。先用产品事实说明它为什么适合读者，再用真实可得性解释为什么现在需要考虑；短缺本身不能完成前一项。有效迁移也不只是加上限量按钮，而是用明确的事实讲清剩余什么、发生了什么变化、为何变化、对读者计划有何影响，以及现在能采取的动作。若只是供货失误，就不能把它改写成需求旺盛；若没有前后变化，就不编造抢购过程。对于以收藏或身份表达为目的的购买，稀少的占有可能本身构成一部分价值，但仍要说明真实的限量依据与用户用途。这种应用是对作者区分的迁移，不是曲奇实验已经证明的市场销售规律。",
       "mechanism": {
@@ -8031,7 +8810,8 @@
           "How do low stock and demand differ"
         ]
       },
-      "learning_origin": "book_canon"
+      "learning_origin": "book_canon",
+      "language": "en"
     },
     {
       "id": "C-vgc-noticing",
@@ -9414,6 +10194,10 @@
             36,
             37
           ]
+        },
+        {
+          "source_id": "S-bly-copywriters-handbook-en-4e-2020",
+          "locator": "Ch.2 (chapter2.xhtml: Indirect/Question/Command headlines & The 4 U's Formula)"
         }
       ],
       "when_stuck": {
@@ -9425,9 +10209,10 @@
         ]
       },
       "observations": [
-        "贺尔曼广告用烘焙问题吸引在意蛋糕口感的读者，并承诺提供信息。",
+        "贺尔曼广告用烘焙问题吸引在意蛋糕口感的读者，并承诺提供信息（英文第4版更新为 Duncan Hines 示例：“Know the Secret to Moister, Richer Cake?”）。",
         "工业混合设备广告的比值先像赔率，正文再把它解释成产品工况。",
-        "布莱先列产品事实与材料动作词，再为牙套尝试将贴合和转弯联系起来。"
+        "布莱先列产品事实与材料动作词，再为牙套尝试将贴合和转弯联系起来。",
+        "英文第 4 版 Ch.2 实核原句：间接工业标题 “Ten Million to One, We Can Mix It.”（正文揭示为混合黏度相差千万倍的两种流体）；提问标题 “Is Your Pump Costing You More to Operate Than It Should?”（Gorman-Rupp pumps）；命令标题 “Try Burning This Coupon”（Harshaw Chemical）；以及 Mark Ford 的 4 U’s 评分尺（urgent, unique, ultra-specific, useful，1–4 分至少三项达 3–4 分）。"
       ],
       "analysis": "先让读者自认这是自己的任务，再决定用直接叙述、悬念或双关呈现。巧表达应能在图或下一句落到相同的产品事实。",
       "application": {
@@ -9456,7 +10241,8 @@
         "标题单独出现时优先保留必要的识别和适用条件。",
         "4U 只用于编辑检查，紧迫性须有真实依据。历史广告中的数字不转用。"
       ],
-      "version": 1
+      "version": 2,
+      "language": "en"
     },
     {
       "id": "C-bly-blackmer-application-fit",
@@ -9492,6 +10278,10 @@
             56,
             57
           ]
+        },
+        {
+          "source_id": "S-bly-copywriters-handbook-en-4e-2020",
+          "locator": "Ch.4 (chapter4.xhtml: Application-based USP — Blackmer Pump)"
         }
       ],
       "when_stuck": {
@@ -9504,7 +10294,8 @@
       },
       "observations": [
         "布莱描述广告用泵厂目录圈出品牌，问读者哪些情况才值得联系它。",
-        "正文承认许多工况无特别优势，聚焦特定介质，并提供技术手册。"
+        "正文承认许多工况无特别优势，聚焦特定介质，并提供技术手册。",
+        "英文第 4 版 Ch.4 实核原句：标题 “There are only certain times you should call Blackmer for a pump. Know when?”；布莱转述正文开场 “In many applications, Blackmer performs no better or worse than any pump, so we are not a particularly advantageous choice.”，随后限定适用工况为 “viscous fluids, fluids containing abrasives, slurries, and a few other situations”，并以免费技术手册证明主张。"
       ],
       "analysis": "把笼统的品类优劣问题缩到一个会改变推荐的工况，说明理由并交出读者可自行核对的资料。对照应在同一口径下成立。",
       "application": {
@@ -9533,7 +10324,8 @@
         "没有同口径的竞品数据时，只陈述本产品的已知能力和适配条件。",
         "行业共用的真实工艺也可成为有价值的说明，称为独家要额外核实。"
       ],
-      "version": 1
+      "version": 2,
+      "language": "en"
     },
     {
       "id": "C-bly-stock-shipment-implied-claim",
@@ -9568,6 +10360,10 @@
             54,
             55
           ]
+        },
+        {
+          "source_id": "S-bly-copywriters-handbook-en-4e-2020",
+          "locator": "Ch.4 (chapter4.xhtml: False logic & implied claims — '95 percent of orders shipped from stock')"
         }
       ],
       "when_stuck": {
@@ -9580,7 +10376,8 @@
       },
       "observations": [
         "书中一家金属进口代理商写有一定比例订单从库存发出。作者说明库存归供应商。",
-        "另一例把演讲要点资料与完整代写的价格放在同一个比较里，交付范围不同。"
+        "另一例把演讲要点资料与完整代写的价格放在同一个比较里，交付范围不同。",
+        "英文第 4 版 Ch.4 实核原句：“A metals broker advertised ‘95 percent of orders shipped from stock’ to indicate ready availability. ... ‘We do ship 95 percent of orders from stock,’ the marketer explains. ‘But not from our stock—from the metal supplier’s stock. We are just a broker. But we do not advertise that, since being a broker is perceived as a negative.’”"
       ],
       "analysis": "把事实、明说的内容和读者可能得出的结论分开。若归属、时间、分母或参照交付会改变判断，把条件放在主张旁边。",
       "application": {
@@ -9608,7 +10405,8 @@
       "transfer_limits": [
         "真正需要的限定放在主张近处。无法核对的现货承诺不加入稿件。"
       ],
-      "version": 1
+      "version": 2,
+      "language": "en"
     },
     {
       "id": "C-bly-sales-letter-brochure-reply",
@@ -9648,6 +10446,10 @@
             101,
             102
           ]
+        },
+        {
+          "source_id": "S-bly-copywriters-handbook-en-4e-2020",
+          "locator": "Ch.7 (chapter7.xhtml: Writing Direct Mail — classic package & letter vs. brochure roles)"
         }
       ],
       "when_stuck": {
@@ -9660,7 +10462,8 @@
       },
       "observations": [
         "书中贝多芬套装的信先介绍试听方案，另一封信先给读者一份有用途的资料。",
-        "布莱把信件、宣传册和回函的工作分开，并给出允许读者说明时机未到的回函设计。"
+        "布莱把信件、宣传册和回函的工作分开，并给出允许读者说明时机未到的回函设计。",
+        "英文第 4 版 Ch.7 实核原句：“The ‘classic’ direct-mail package contains an outer envelope, a letter, a brochure, and a reply card. ... The heart of the package is the sales letter. Most of the selling is done in the letter; the brochure is used to highlight sales points, illustrate the product, and provide technical information not appropriate to a letter. There’s an old saying among direct-mail writers: ‘The letter sells; the brochure tells.’”"
       ],
       "analysis": "开场取决于希望得到的下一步。已知问题先回问题，尚需评估先给能查用的资料。让附件提供细节，让邮件给出相关理由和一个容易做的动作。",
       "application": {
@@ -9688,7 +10491,8 @@
       "transfer_limits": [
         "按读者关系和购买进度取舍、核对可兑现的请求。纸质投递、抽奖与回复表现不能直接迁移到电子邮件。"
       ],
-      "version": 1
+      "version": 2,
+      "language": "en"
     },
     {
       "id": "C-schwartz-awareness-and-postum-entry",
@@ -10177,6 +10981,391 @@
         "历史图书广告中的夸张速成承诺不可迁移"
       ],
       "version": 1
+    },
+    {
+      "id": "C-me-sentence-audit-eraser-and-specifics",
+      "title": "Marketing Examples 逐句排雷改写集：Trello 橡皮擦、Frontend Mentor 去黑话与 Zenbu 破封闭标题",
+      "title_en": "Marketing Examples sentence-level rewrites: Trello eraser edit, Frontend Mentor buzzword swap, and Zenbu open title",
+      "tags": [
+        "逐句排雷",
+        "橡皮擦改稿",
+        "落地页词",
+        "可证伪性",
+        "张力标题",
+        "Trello",
+        "Frontend Mentor",
+        "Lemonade",
+        "Zenbu",
+        "Marketing Examples"
+      ],
+      "tags_en": [
+        "eraser editing",
+        "landing page filler",
+        "falsifiable specifics",
+        "tension",
+        "contained title",
+        "Trello",
+        "Frontend Mentor",
+        "Lemonade",
+        "Zenbu"
+      ],
+      "channels": [
+        "landing_page",
+        "headline",
+        "ad_social"
+      ],
+      "when_stuck": {
+        "zh": [
+          "首屏标题堆满 supercharge/empower 一类空洞词汇",
+          "标题太长或太四平八稳，读者看完没有继续往下看的动力"
+        ],
+        "en": [
+          "landing page hero is stuffed with buzzwords like supercharge or empowering",
+          "headline is bloated or feels like a static label that stops scrolling"
+        ]
+      },
+      "status": "reference",
+      "case_type": "counterfactual_rewrite",
+      "learning_origin": "benchmark_study",
+      "method_ids": [
+        "M-032",
+        "M-007",
+        "M-026",
+        "M-031"
+      ],
+      "source_refs": [
+        {
+          "source_id": "S-me-copywriting-tips",
+          "locator": "Tips 1, 6, 7, 9, 12, 13 及 ctt1.png / ctt13.png / ctt12d.png / ctt14.png 原图对照"
+        },
+        {
+          "source_id": "S-me-copywriting-conversion",
+          "locator": "Tip 2 (Get specific: unfalsifiable blanket claims)"
+        },
+        {
+          "source_id": "S-me-copywriting-adjectives",
+          "locator": "全文短论"
+        }
+      ],
+      "observations": [
+        "Trello 改写图（ctt1.png）：把 “Trello lets you work more collaboratively and get more done.” 擦去虚词与粘连词，压缩为 “Work collaboratively. Get more done.”。",
+        "Frontend Mentor 改写图（ctt13.png）：把空泛落地页词 “Supercharge your front-end skills…” 与 “Join our empowering community…” 改为 “Improve your front-end skills…” 与可核对人数 “Join 22,000 frontend developers…”。",
+        "Lemonade 对比图（ctt12d.png）：将三家常规保险标语（如 “Business insurance made for you”）与 Lemonade 的反差张力首屏 “Forget Everything You Know About Insurance / Instant everything. Great prices. Big heart.” 并列。",
+        "Zenbu 改写图（ctt14.png）：把让视线停住的封闭标签 “Social media intelligence for your startup” 改为拉动下翻的疑问句 “Do you know the value of your Facebook content?”。",
+        "conversion 篇第 2 条指出落地页充斥 “more, easier, faster” 等不可证伪的笼统宣称（unfalsifiable, blanket claims），主张用可检验细节替代；adjectives 篇提出创意不应从形容词起手。"
+      ],
+      "analysis": "四组前后对照把抽象的“精简、具体”落成了四个可执行的句子级手术动作：删引子、踢黑话换可证伪数字、立行业张力、把静态标签改写为下拉钩子。同时须清醒区分：这些对比图主要是作者的教学改写示范与案例并列，展示的是表达清晰度与信噪比差异，而非受控流量实验。",
+      "outcome_evidence": {
+        "evidence_type": "writing_demonstration",
+        "claim": "页面展示改写前后与竞品并列对照，未披露任何改写后的线上 A/B 转化率数据。",
+        "verification_status": "unknown"
+      },
+      "transfer_limits": [
+        "改写中替换进来的具体数字（如 22,000 名开发者）必须来自真实可核对数据，不能为了“可证伪感”拍脑袋造数。",
+        "若流量来自完全冷启动且不了解品类的受众，纯疑问式标题（如 Zenbu 改写）可能需要副标题紧跟交代产品到底是什么，避免失去品类清晰度。",
+        "未附转化率实测，迁移到核心落地页时仍建议做线上对照验证。"
+      ],
+      "application": {
+        "status": "candidate",
+        "trigger": "落地页首屏或广告短标充斥黑话、废话或静态品类标签。",
+        "steps": [
+          "用橡皮擦先删掉“XX 让你更……”类前导词与多余连接词。",
+          "把空泛修饰词（supercharge/empowering/more/faster）替换成真实可核对的数字或具体动作。",
+          "检查主标是否让人看完就停；必要时加入反差张力或直指痛点的问题，并用副标补全机制。"
+        ],
+        "checks": [
+          "改后提到的所有人数、时间或效果是否都有真实依据？",
+          "新主标加副标能否在 5 秒内让陌生访客看懂你是做什么的？"
+        ]
+      },
+      "version": 1
+    },
+    {
+      "id": "C-me-eight-rhetorical-devices",
+      "title": "单句八重修辞拆解：从“One scoop. Once a day. Every day.”到 Dettol 与 AirTag",
+      "title_en": "Eight rhetorical devices in one line: from 'One scoop. Once a day. Every day.' to Dettol and AirTag",
+      "tags": [
+        "单句修辞",
+        "Parallelism",
+        "Antithesis",
+        "Scesis onomaton",
+        "Polyptoton",
+        "Asyndeton",
+        "Tricolon",
+        "Dettol",
+        "AirTag",
+        "Marketing Examples"
+      ],
+      "tags_en": [
+        "rhetorical devices",
+        "parallelism",
+        "antithesis",
+        "scesis onomaton",
+        "polyptoton",
+        "asyndeton",
+        "tricolon",
+        "Dettol",
+        "AirTag",
+        "iPad mini"
+      ],
+      "channels": [
+        "headline",
+        "brand_ad",
+        "ad_social",
+        "landing_page",
+        "outdoor"
+      ],
+      "when_stuck": {
+        "zh": [
+          "短标题和 Slogan 意思讲清了但平淡没记忆点",
+          "想系统拆解高水平英文短广告的句法节奏"
+        ],
+        "en": [
+          "short headline is clear but lacks rhythm and memorability",
+          "want concrete syntactic patterns for polishing English taglines and ads"
+        ]
+      },
+      "status": "reference",
+      "case_type": "comparative_field_teardown",
+      "learning_origin": "benchmark_study",
+      "method_ids": [
+        "M-033",
+        "M-012"
+      ],
+      "source_refs": [
+        {
+          "source_id": "S-me-rhetorical-devices",
+          "locator": "全文 8 项修辞及 nl1.png / nl2aa.png / nl3aa.png / nl5aa.png / nl4aa.png 配图"
+        }
+      ],
+      "observations": [
+        "文章以营养冲剂广告语 “One scoop. Once a day. Every day.” 为锚点，拆出 8 种叠加修辞：Parallelism（平行）、Antithesis（反义并置）、Scesis onomaton（无动词句）、Polyptoton（同词根重复）、Asyndeton（省连词）、Tricolon（三段式）、Alliteration（头韵）、Epistrophe（句尾重复）。",
+        "Antithesis 配图（nl2aa.png）给出两组直观改写对照：Dettol 用 “Soft on Skin / HARD ON GERMS” 取代平铺直叙的 “Kills germs”；Apple iPad mini 用 “Mega power. Mini sized.” 取代 “Small sized”。",
+        "Scesis onomaton 配图（nl3aa.png）展示砍掉动词的提速效果：砍掉 “Take” 得 “One scoop. Once a day. Every day.”；砍掉 “Start a” 得 “7 days. 7 dollars. Full access.”；砍掉 “is a” 得 “Comic Sans. A joke to designers. A tool for dyslexia.”。",
+        "Polyptoton 配图（nl5aa.png）展示同词根咬合记忆：面包广告 “Real bread isn't made in factories. It's baked in bakeries.”（非 made in bakeries）；Apple AirTag “Lose your knack for losing things.”（非 misplacing）。",
+        "Asyndeton 配图（nl4aa.png）展示省略连词带来的干脆感：删掉 and/but 得 “You, Me, Sushi?” 与 “All the latte art, none of the environmental impact.”。"
+      ],
+      "analysis": "这组拆解揭示了一个常被忽视的文案层级：许多公认极难忘的一句话广告并没有堆砌华丽形容词，而是通过极简句法结构（对仗、省动词、省连词、同词根复现）制造音律与节奏反差。实战中不必在单句里凑齐 8 种，只要针对核心卖点挑 1–2 种最贴合的结构即可显著提升记忆度。",
+      "outcome_evidence": {
+        "evidence_type": "comparative_field_teardown",
+        "claim": "展示公开品牌广告句与作者改写对照，未提供各句对应的独立转化或回忆率实验数据。",
+        "verification_status": "unknown"
+      },
+      "transfer_limits": [
+        "英文同词根变体（Polyptoton）与头韵高度依赖目标语词汇形态，中文文案应借鉴对仗、三段式、省动词/省连词结构而非机械直译。",
+        "修辞打磨只适用于核心主张已经清晰可信的前提；在复杂技术说明、报价条件或低容错合规场景中，清晰无歧义优先于节奏美感。"
+      ],
+      "application": {
+        "status": "candidate",
+        "trigger": "产品核心利益已确定，需要把短标、海报大字或副标打磨出节奏与记忆钩子。",
+        "steps": [
+          "先写出平实无修辞的核心事实句。",
+          "按卖点性质尝试 1–2 种句法压缩：双重优势用反义并置（Antithesis），步骤/权益清单用无动词三段式（Scesis onomaton + Tricolon）并删掉多余连词（Asyndeton）。",
+          "朗读对比素描句与修辞句，确认意思更锋利且不拗口、不失真。"
+        ],
+        "checks": [
+          "修辞是不是在放大核心卖点，而不是转移注意力？",
+          "省略动词或连词后，有没有产生歧义或夸大承诺？"
+        ]
+      },
+      "version": 1
+    },
+    {
+      "id": "C-me-b2b-cold-email-patterns",
+      "title": "B2B 冷邮件四组实战模式：PPP 三行结构、Ryan Doyle 先给价值、AndCo 请教信与 Dave Gerhardt 单句问",
+      "title_en": "Four B2B cold email patterns: PPP 3-line structure, Ryan Doyle value-upfront, AndCo advice email, and Dave Gerhardt 1-liner",
+      "tags": [
+        "冷邮件",
+        "开发信",
+        "PPP结构",
+        "先给价值",
+        "请教信",
+        "单句冷邮件",
+        "Ryan Doyle",
+        "AndCo",
+        "Dave Gerhardt",
+        "Gusto",
+        "Marketing Examples"
+      ],
+      "tags_en": [
+        "cold email",
+        "B2B outreach",
+        "PPP",
+        "value upfront",
+        "advice email",
+        "one-line email",
+        "Ryan Doyle",
+        "AndCo",
+        "Dave Gerhardt",
+        "Gusto"
+      ],
+      "channels": [
+        "email",
+        "b2b_collateral"
+      ],
+      "when_stuck": {
+        "zh": [
+          "开发信写了三段自我介绍却没人回复",
+          "不知道在不约电话的前提下，冷邮件结尾该怎么写才能撬动回复"
+        ],
+        "en": [
+          "cold outreach emails get ignored because they lead with a generic pitch and a call ask",
+          "need concrete B2B cold email patterns tailored to personalised vs. templated lists"
+        ]
+      },
+      "status": "reference",
+      "case_type": "author_report",
+      "learning_origin": "benchmark_study",
+      "method_ids": [
+        "M-034",
+        "M-019"
+      ],
+      "source_refs": [
+        {
+          "source_id": "S-me-sales-ppp",
+          "locator": "nl1c.png 三例 PPP 邮件原文"
+        },
+        {
+          "source_id": "S-me-sales-step-by-step",
+          "locator": "Steps 1–4、rd1d.png 数据截图与 rd6a.png 模板图"
+        },
+        {
+          "source_id": "S-me-sales-advice-email",
+          "locator": "andco2.png 邮件原文及正文引用的 65% CTR / 55% 回复率"
+        },
+        {
+          "source_id": "S-me-sales-one-line-email",
+          "locator": "dave1a.png 单句冷邮件原文"
+        },
+        {
+          "source_id": "S-me-sales-funny-email",
+          "locator": "Gusto 案例中的三类破冰动作、Force comparisons 与清晰 CTA 改写"
+        }
+      ],
+      "observations": [
+        "PPP 模式（nl1c.png）：3 个极短示例均按“个性化体验/观察 → 可验证痛点 → 极简方案”三行展开，如 “Just used your screen recorder tool. So smooth. / I noticed it's ranking #5 on Google. / I run an SEO agency specialising in getting high-difficulty keywords to #1...”。",
+        "Ryan Doyle 流程（step-by-step，rd1d.png / rd6a.png）：先按共同触发信号收窄线索（如招 SEO 的公司、刚融资公司、FAA 新注册飞机），验证决策人邮箱，把个性化观察放进首行充当收件箱预览文本并配头像，结尾不约通话而提供低摩擦前置价值（“Can I send a one minute video with three tweaks that I think would improve your ranking.”）。原文所附推特截图自述周发 20.5K 封、70.6% 打开率、6.2% 回复率。",
+        "AndCo 请教信（andco2.png）：主题仅两词 “Freelancer advice”，开场先说明刚在伦敦推出面向自由职业者的 £20/月共享工位产品，诚恳向对方请教推广建议，末尾加一句基于对方官网的真实个性化细节（“love the /now page”）。文章转述该风格邮件取得 65% 点击率与 55% 回复率，并带回大量市场反馈。",
+        "Dave Gerhardt 单句冷邮件（dave1a.png）：全文仅一句问题 “Is there a reason you aren't doing any coaching for your exec team right now?”，目标明确限定为“先拿到回复，才有对话可推进”。",
+        "Gusto 模板邮件拆解（funny-email）：指出群发模板前必须先做“个性化 / 先给免费真价值 / 让人微笑”三者之一，并赞赏先让对方给现有供应商打分（Force comparisons）的心理动作，同时批评其结尾 CTA 含糊且最后四行冗余。"
+      ],
+      "analysis": "这五篇冷邮件拆解拼出了一套完整的现代 B2B 外联光谱：高客单可逐一调研时走 PPP + Value Upfront；早期产品探索或建联可走真诚的 Advice Email；高管极忙场景可试单句直问先开对话；不得不发大名单模板时则靠自嘲破冰与促评现状降低防备。核心共性在于把第一封邮件的门槛从“立刻买/立刻开会”降到“极轻的一句回复”。",
+      "outcome_evidence": {
+        "evidence_type": "author_report",
+        "claim": "Ryan Doyle 推特截图自述 20.5K 发送量下 70.6% 打开率、6.2% 回复率；AndCo 案例文章转述 65% 点击率、55% 回复率；其余示例为结构示范无公开数据。上述数据均未经独立第三方审计，且未披露最终商机/成交转化率。",
+        "verification_status": "not_independently_verified"
+      },
+      "transfer_limits": [
+        "邮件打开率受苹果邮件隐私保护（MPP）与域名信誉影响较大，不可仅凭单家自述数据预期同等指标。",
+        "Advice Email 若被滥用于套话推销会迅速引起专业买家反感，只适用于确有真实交流与听取建议诚意的场景。",
+        "不同国家与地区的 B2B 商业邮件合规要求（如 CAN-SPAM、GDPR、退订机制）须按目标市场严格遵守。"
+      ],
+      "application": {
+        "status": "candidate",
+        "trigger": "需要撰写高回复率的 B2B 冷启动开发信或跟进破冰邮件。",
+        "steps": [
+          "按共同需求触发信号筛选窄名单，而非全行业泛发。",
+          "花 1 分钟看对方官网或社媒，把真实具体细节放进首行（收件箱预览位）。",
+          "点出对方可核实的单一机会或让其评估当前方案，结尾改为低摩擦前置价值（如 1 分钟定制诊断）或单句易答提问。"
+        ],
+        "checks": [
+          "是否避开了“上来就要 15 分钟会议”的高摩擦请求？",
+          "全文在手机一屏内能否扫完、像真人发的纯文本便签？"
+        ]
+      },
+      "version": 1
+    },
+    {
+      "id": "C-me-conversational-and-design-academy",
+      "title": "对话感写作与客户原话采集：Design Academy 单问题表与 14 条反“大喇叭腔”细则",
+      "title_en": "Conversational copy and customer-voice capture: Design Academy's one-question sheet and 14 anti-megaphone rules",
+      "tags": [
+        "对话感写作",
+        "客户原话",
+        "Design Academy",
+        "Etsy",
+        "餐桌朗读测试",
+        "口语化",
+        "VoC",
+        "Marketing Examples"
+      ],
+      "tags_en": [
+        "conversational copywriting",
+        "customer voice",
+        "Design Academy",
+        "Etsy",
+        "kitchen table test",
+        "plain English",
+        "VoC"
+      ],
+      "channels": [
+        "landing_page",
+        "email",
+        "pdp",
+        "ad_social"
+      ],
+      "when_stuck": {
+        "zh": [
+          "落地页像泛泛的通用口号，不知道怎么把真实客户原话搬进首屏",
+          "写出来的文案端着架子、像企业官腔，怎么改得像真人对话"
+        ],
+        "en": [
+          "landing page uses catch-all positioning instead of real customer phrasing",
+          "copy sounds stiff or corporate and needs a concrete conversational rewrite checklist"
+        ]
+      },
+      "status": "reference",
+      "case_type": "author_report",
+      "learning_origin": "benchmark_study",
+      "method_ids": [
+        "M-035",
+        "M-003",
+        "M-031"
+      ],
+      "source_refs": [
+        {
+          "source_id": "S-me-customers-write-copy",
+          "locator": "Design Academy 注册邮件问题、Google Sheet 汇总及 da.png 改版前后对照图"
+        },
+        {
+          "source_id": "S-me-conversational",
+          "locator": "全文 14 条对话感写作细则（含 Dave Harland 鸣谢与餐桌朗读测试）"
+        },
+        {
+          "source_id": "S-me-copywriting-conversion",
+          "locator": "Tip 5 (Write for one reader) 与 Tip 7 (Etsy vs. Amazon Handmade 语域对照)"
+        }
+      ],
+      "observations": [
+        "Design Academy 采集流程（customers 篇与 da.png）：用户注册后即自动发出 1 封只问 1 个问题的邮件——“what is your biggest frustration with design?”，将全部回复汇入同一张 Google Sheet。",
+        "Design Academy 首屏改版前后（da.png）：从面向所有人的通用表述 “Design principles for anyone wanting to improve their UI/UX skills” 改为直接复用高频客户原话的 “Design principles for developers taught in a non-pretentious, non-bullshitty way”。创始人 Laura 自述这些词不是团队编的，而是反复听到客户这样说。",
+        "My guide to conversational copywriting（conversational 篇）汇总 14 条可检查动作：不要对着读者说教（Don't write AT the reader）、用客户原话、多用人称代词、不必拘泥学究语法、可用连词（And/But/So）开头、让读者自己被说服、用缩略词（you're）、不照抄陈词滥调、扔掉同义词词典、共情、尊重竞品、别用力过猛、讲故事、在餐桌旁大声朗读检验。",
+        "conversion 篇第 7 条用 Etsy 与 Amazon Handmade 特性页对比说明：前者语域贴近手工艺创作者的独立与创意，后者读起来像财务部门口吻。"
+      ],
+      "analysis": "把 Design Academy 的上游采集动作与 conversational 篇的 14 条落稿细则合在一起，正好回答了“口语化文案究竟靠什么来”：不是靠作者凭空卖萌，而是先建一条低成本的客户原话管道（1 个问题 + 1 张表），再用平实直白的句法与朗读测试剔除“大喇叭腔”和企业官话。",
+      "outcome_evidence": {
+        "evidence_type": "author_report",
+        "claim": "案例转述 Design Academy 创始人 Laura 的改版做法与原话来源，未披露改版前后的定量注册或付费转化对比数据。",
+        "verification_status": "unknown"
+      },
+      "transfer_limits": [
+        "Design Academy 面对的是反感装腔作势的开发者群体，故“non-bullshitty”这类粗口化表达契合其语境；进入传统政企、医疗、金融或跨境正式 B2B 采购场景时，应保留“直白不装腔”的精神但过滤不合语域的俚语。",
+        "无公开转化率前后对照，迁移时仍需在真实页面或邮件上观察点击与回复变化。"
+      ],
+      "application": {
+        "status": "candidate",
+        "trigger": "产品已有初始用户或询盘，但官网/邮件写得泛泛且有官腔。",
+        "steps": [
+          "在注册后欢迎信或客服回访中固定问 1 个痛点问题，并将原话持续汇入共享表格。",
+          "挑出高频出现的具体人群标签与吐槽原话，替换官网泛泛的“面向所有人”标题。",
+          "通篇删掉词典生僻词与大喇叭语气，最后大声朗读检查是否自然顺耳。"
+        ],
+        "checks": [
+          "标题里的人群和痛点说法，是不是直接来自客户原话而不是内部 PPT？",
+          "口语化程度是否与品牌调性、行业合规边界相符？"
+        ]
+      },
+      "version": 1
     }
   ],
   "feedback": [
@@ -10329,6 +11518,88 @@
         "M-009",
         "M-012",
         "M-019"
+      ]
+    },
+    {
+      "revision": 14,
+      "date": "2026-12-04",
+      "reason": "精读 Harry Dry《Marketing Examples》官网 11 篇原文与配图（聚焦逐句排雷、单句八重修辞、B2B 冷邮件实战模式、对话感写作与客户原话采集），新增 11 条网页来源、4 条方法（M-032–M-035）与 4 张案例记录（C-me-*）",
+      "added": [
+        "S-me-copywriting-tips",
+        "S-me-copywriting-conversion",
+        "S-me-copywriting-adjectives",
+        "S-me-rhetorical-devices",
+        "S-me-sales-ppp",
+        "S-me-sales-step-by-step",
+        "S-me-sales-advice-email",
+        "S-me-sales-one-line-email",
+        "S-me-sales-funny-email",
+        "S-me-conversational",
+        "S-me-customers-write-copy",
+        "M-032",
+        "M-033",
+        "M-034",
+        "M-035",
+        "C-me-sentence-audit-eraser-and-specifics",
+        "C-me-eight-rhetorical-devices",
+        "C-me-b2b-cold-email-patterns",
+        "C-me-conversational-and-design-academy"
+      ],
+      "updated": []
+    },
+    {
+      "revision": 15,
+      "date": "2026-12-04",
+      "reason": "登记三本已核验的英文原版 EPUB 经典书目（Ogilvy / Sugarman / Bly 4th ed.），并为 7 篇高价值经典案例补录一手英文原句、英文原版出处及 language: en 标签",
+      "added": [
+        "S-ogilvy-advertising-en-1985",
+        "S-sugarman-adweek-en-2007",
+        "S-bly-copywriters-handbook-en-4e-2020"
+      ],
+      "updated": [
+        "C-rolls-royce-specific-detail",
+        "C-shell-pipeline-objection",
+        "C-avis-service-positioning",
+        "C-sugarman-magicstat-objection-sequence",
+        "C-sugarman-grapefruit-origin-offer",
+        "C-bly-headlines-filter-readers",
+        "C-bly-blackmer-application-fit"
+      ]
+    },
+    {
+      "revision": 16,
+      "date": "2026-12-04",
+      "reason": "登记《Influence》2021 英文扩充版 EPUB，完成剩余 22 篇四本经典书目案例的一手英文原句回填与 language: en 标注，并将 2021 版已移除的桑卡咖啡案例诚实标为 en_translated，实现 --lang en/zh 彻底精准分轨",
+      "added": [
+        "S-cialdini-influence-en-2021"
+      ],
+      "updated": [
+        "S-ogilvy-advertising-en-1985",
+        "S-sugarman-adweek-en-2007",
+        "S-bly-copywriters-handbook-en-4e-2020",
+        "C-dove-positioning-continuity",
+        "C-rinso-useful-information-strategy",
+        "C-shell-fleet-saving-calculation",
+        "C-wallachs-service-evidence",
+        "C-fireball-question-sequence",
+        "C-dc10-objection-rewrite",
+        "C-scale-editing-exercise",
+        "C-sugarman-scale-buyer-questions",
+        "C-sugarman-swatch-choice-context",
+        "C-sugarman-apf-clock-calculator",
+        "C-sugarman-mail-order-mansion",
+        "C-sugarman-1976-commemorative-jewelry",
+        "C-sugarman-precor-fiction-boundary",
+        "C-sugarman-nautilus-participation",
+        "C-sugarman-gold-chains-confounds",
+        "C-bly-stock-shipment-implied-claim",
+        "C-bly-sales-letter-brochure-reply",
+        "C-cialdini-samples-and-gifts",
+        "C-cialdini-car-quote-changed",
+        "C-cialdini-scripted-testimonials",
+        "C-cialdini-beef-supply-notice",
+        "C-cialdini-cookie-availability",
+        "C-cialdini-sanka-authority"
       ]
     }
   ]

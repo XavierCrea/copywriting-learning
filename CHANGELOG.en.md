@@ -2,6 +2,13 @@
 
 [简体中文](CHANGELOG.md)
 
+## v1.5.2
+
+- **Added Harry Dry (*Marketing Examples*) copywriting & cold-email pack (`catalog.json` `r14`)**: Reviewed 11 live articles and 16 original embedded graphics; added 11 web sources (`S-me-*`), 4 methods (`M-032` sentence-level anti-fluff & eraser audit, `M-033` eight classical rhetorical devices for short headlines, `M-034` B2B cold email PPP / value-upfront / advice-email / 1-liner patterns, `M-035` single-question VoC capture & kitchen-table read-aloud check), and 4 bilingual case pairs (`C-me-*`).
+- **Backfilled verified English originals across four classic books (`catalog.json` `r15`–`r16`)**: Verified original English EPUB editions of *Ogilvy on Advertising*, *The Adweek Copywriting Handbook*, *The Copywriter's Handbook* (4th ed.), and *Influence, New and Expanded* (2021); added EPUB chapter-locator support (`format: "epub"`), backfilled verbatim English quotations into 29 classic book cases (including correcting Rolls-Royce body word count to `607 words` per Ch. 2), and honestly tagged `C-cialdini-sanka-authority` as `en_translated` after confirming its removal in the 2021 expanded edition. Library now holds **41 sources · 35 methods (`M-001`–`M-035`) · 58 bilingual cases (116 cards) · 1 verified voice archetype · 1 feedback**.
+- **Shipped first empirical native English voice archetype (`V-candid-product-en`)**: Sampled live public English pages from Basecamp, Linear, Stripe, and Marketing Examples to build Candid Product Voice (`library/voices/V-candid-product-en.md` & `voices.json`, `language: "en"`, `evidence_stage: "source_verified"`), with explicit language-separation rules in `library/voices/README.md`.
+- **Added `--lang en|zh` filtering and card routing in `scripts/library.py`**: Both `search` and `get` now support `--lang en|zh` and output `preferred_markdown_path` (`cases/en/` for English original-quote cards, `cases/` for Chinese cards; `--lang zh` matches only native Chinese cases/voices while unfiltered search enables cross-language structural borrowing); codified the 3-row bilingual routing rule in [SKILL.md](SKILL.md) and [references/writing.md](references/writing.md).
+
 ## v1.5.1
 
 - **Fixed exact-boundary parameter matching & verdict honesty in `scripts/qa_check.py`**: `--require` and `--forbid` now enforce alphanumeric/numeric boundaries for codes, voltages, currents, and dimensions (`10V` no longer passes on `110V`, and `15A` no longer matches `115A` or `15Ah`); narrowed `seamless` in `AI_SLOP_EN` to marketing collocations so engineering phrases like `seamless tubing` are not false-flagged; added explicit `verdict` and `fact_claims_verified: false` fields so format `PASS` is never mistaken for verified facts; added regression tests in `tests/test_qa_check.py`.

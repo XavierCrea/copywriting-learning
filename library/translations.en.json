@@ -1,88 +1,108 @@
 {
   "C-avis-service-positioning": {
-    "english_sha256": "c615ba50470a2436e490eaf52dc3c1016706b861d1b91ff7c6cbd7a776061a14",
-    "source_sha256": "ae83f80be5f1cf87fe3ea4b72caf947dccb9dc17d547e71659892130cd0657c6",
-    "source_version": 3
+    "english_sha256": "4fddf9a4a299fc76c2c3d0efb9af2352a6993cb360b6674059262c790a538c2d",
+    "source_sha256": "b01bbc8aa8c9aa1dcc054c09409233544188449dcc0bee357dd8b994b095f906",
+    "source_version": 4
   },
   "C-bly-blackmer-application-fit": {
-    "english_sha256": "1a6480a353efaffe9965bad5e6bf49220b4ca3b43089a076305ed9783f11af92",
-    "source_sha256": "a863b9e33528a4415aa9c682f55b1bc83eeaa4d93fb01129f32cfcceb04825d5",
-    "source_version": 1
+    "english_sha256": "0a345d8d509fe1643e2689bc20105841874f310233ae794e2a0323801ece64d8",
+    "source_sha256": "227e1faa8e67cf47c9043689590952d5a5cfbce5de1fb39132d3556efdcc4d2a",
+    "source_version": 2
   },
   "C-bly-headlines-filter-readers": {
-    "english_sha256": "bb96de0af147a8d31be91f9a4032e6254d6f14916f9fa47447178e02d559301f",
-    "source_sha256": "686700d2c4bbd7a3c034d1d0046cdf556f5f97642a0fc54b0582edc11c00c02a",
-    "source_version": 1
+    "english_sha256": "cfb62b52c6c6ad9fab1cd01eee10bc00ef54ae7c25eaa7211fe06551845035ec",
+    "source_sha256": "be92a6d6a5e39ad6b27ce76e25da14a2d9fa3f6484060b39e5906aed36ba0ae7",
+    "source_version": 2
   },
   "C-bly-sales-letter-brochure-reply": {
-    "english_sha256": "4e86337c15416890b0d4644cfc2bdbb1d2742385efbc9dfa98c1e3a847dc548a",
-    "source_sha256": "deb6e45b7f4dafb9cc662132be0769360468bb47c93b48ed0a3c59a0edab2b4e",
-    "source_version": 1
+    "english_sha256": "b20f6d5fb5320590c6f361cd891221e0bf76aabdacff1f9df06aae921e27e64a",
+    "source_sha256": "4fa3487becd69355a886d7b0025d7beebcb8455cda966882e07bc24418093de9",
+    "source_version": 2
   },
   "C-bly-stock-shipment-implied-claim": {
-    "english_sha256": "f91cc930cfabe824d18d1bf3f481ce7f76b0e65754c150c6a5c8a37e8e65e6f8",
-    "source_sha256": "d772055dc50256d900bd6dbfa755b4c4c336f47a7a5027923a1e4bee6cc81204",
-    "source_version": 1
+    "english_sha256": "f70d1232964744e89b7ab3d268c48a9a472f98f807c46d348aa04e5e5c3e79ad",
+    "source_sha256": "a6930915998a9bd875b5f7b4d8457f96633a741c64ccc63fb0b91757530ecb3e",
+    "source_version": 2
   },
   "C-cialdini-beef-supply-notice": {
-    "english_sha256": "f96ef09565d072b216b859e134d3d30acc1e8854fa737315f9c0e6c503360271",
-    "source_sha256": "f1908b03b1ef680f60b0477a1928f7d61467872c94b20a1b2e6c3e9ee4a994e0",
-    "source_version": 3
+    "english_sha256": "b22022cdfb56779097635e03ff7aa4dc19a08aef3352f6f3d6c045a4e72facfa",
+    "source_sha256": "0ffc84b18c910ce30e8a030d81db1c0bbb72a260a54cf9bf071bdb57b47f8800",
+    "source_version": 4
   },
   "C-cialdini-car-quote-changed": {
-    "english_sha256": "33e6a1f65a8d3ee9979bd9370b43ae5893de9f77ea26d87140797f0c5b1662f7",
-    "source_sha256": "d849638ed4e66866ace77a31fd58b9e3a5ddd5048c5fa82d73e7eeae5ddb843b",
-    "source_version": 3
+    "english_sha256": "5d07cee6d4ea558314a49ea784f3a975d4080f34e7b29e2e0d8ce2c6eb76b21d",
+    "source_sha256": "34674a776c05cee97065644f5434e16845ffa5d967741d0f93d018a9763e52dc",
+    "source_version": 4
   },
   "C-cialdini-cookie-availability": {
-    "english_sha256": "35d47e9db86c598504c5a241fac1f1d57f4eae697205a2a2b9d5581e5ad4fb87",
-    "source_sha256": "25d017f3bcef205a4495bf520c32a4e8a5cc862f9391db21f322b77977755a58",
-    "source_version": 3
+    "english_sha256": "5cbd181b77656349501532e7243c3c06d163e8f1c68ea064e52a0d1008fddb8a",
+    "source_sha256": "a076fa493f967ac86985d004e7c9c6771e2bd060f5193c5a8520313420f3cc8e",
+    "source_version": 4
   },
   "C-cialdini-samples-and-gifts": {
-    "english_sha256": "5075dc6b0a468949a9740c874453c9350dca2b520be785ee0c179b52e3138a1f",
-    "source_sha256": "084f5afa7f6cd53d6bdea54c289ff411512f92ef64cb8b9037a9d03da8104652",
-    "source_version": 3
+    "english_sha256": "d1e093c20dafd67699b569252c441d1cee8a50c5dd959fc53d75830004b9aed2",
+    "source_sha256": "731e1e974b8c039c0ef1972e6402f9a06c0545861033123a305f9c4fa16608a2",
+    "source_version": 4
   },
   "C-cialdini-sanka-authority": {
     "english_sha256": "b0cacb5bd2a4894565617f67da216dc75a398bd2c7fbe92594500136f3fcf626",
-    "source_sha256": "45dc5c01bf96a2ef1362900e3136218e94a1820087ea252a6a3cdb2816cf5b87",
-    "source_version": 3
+    "source_sha256": "413e8e0d55f3b1442c9d587bb18e6332a7bc203f833ffdd678c2a814f6706d83",
+    "source_version": 4
   },
   "C-cialdini-scripted-testimonials": {
-    "english_sha256": "ea6db3a49561e51bc8d9d35685efd917ad9be0e01a033f9866ffeddf734ce71a",
-    "source_sha256": "1b1c648de9b58bbdb483f4bee63d6f478406f65f15688b5b565b6d608d137284",
-    "source_version": 3
+    "english_sha256": "f2d47ca8bc8a77bee27d6305c37556c314bf7c691f9c55efa72f304595827f87",
+    "source_sha256": "83cba6cbc30fdbb16a05a3ee9c51a9c5c193228fa20fda70658c74aa3147032b",
+    "source_version": 4
   },
   "C-dc10-objection-rewrite": {
-    "english_sha256": "e092ac5fdc15d9ca936c335678268b1c3a5a22ca77a5a4181d4777043ea831fe",
-    "source_sha256": "00ef7b790451926d188946ecf6ebab8faa118064a531005a1f7442bf46567b34",
-    "source_version": 3
+    "english_sha256": "aac2ecb202ec25ec409759f961fea2c1f2cd702a96dab2ec0c91cd397202db0a",
+    "source_sha256": "209c3f0addbbb6bdf932da32a32c110619babafb107fa2d9a6881a4b841866fd",
+    "source_version": 4
   },
   "C-dove-positioning-continuity": {
-    "english_sha256": "e6a17f32b905b0d72d6c6a5d92dae76fa58b54f0a41c4a84cd5427e63614e52d",
-    "source_sha256": "40635acc33ea88ed1a7b383542fc303060be2df4fd272bdda99a724f88f54b21",
-    "source_version": 4
+    "english_sha256": "2dbe69f8afe23d0ede7d455a6f0547536c586afe8d886e7713e5ad3e95f13b53",
+    "source_sha256": "a0f5e2d36470c2ada6d2ecacd7eebd06daf1992ed52fe28ad2795ba4650e470c",
+    "source_version": 5
   },
   "C-fireball-question-sequence": {
-    "english_sha256": "e3f94b5bf2bb8c2f997896fb44b6057be611a9c2c2d728a3a37b0b4626ee47e4",
-    "source_sha256": "5828fbbf5c35002b515e9c1486f0577ab70ba86f51ba528d9ac61f842355b742",
-    "source_version": 3
+    "english_sha256": "50a8cd7bad36268eaccd824d6d8d6e833211549745e822dad22a8383e9897572",
+    "source_sha256": "93c0fd69ae8dec3a025d76add54980cc3765ad24604dd1bc69ef6380708bf098",
+    "source_version": 4
+  },
+  "C-me-b2b-cold-email-patterns": {
+    "english_sha256": "727ab13fcced43791e78a36bc833a92bc162d27d0c144c0e85bc1ac3569e4a13",
+    "source_sha256": "69a021ab1c104e3de65c3a2bbfc0555914c773d03a37b4556e1a42baba6e402c",
+    "source_version": 1
+  },
+  "C-me-conversational-and-design-academy": {
+    "english_sha256": "cad35e39fb5ec8fb1903cb0f609e9cda835ecafd1b3db62a42153a8e3a8044f9",
+    "source_sha256": "9948d5a8d236eeb981bd52bde07b4f890560c00b7e304c3226793e317698457d",
+    "source_version": 1
+  },
+  "C-me-eight-rhetorical-devices": {
+    "english_sha256": "6eaeb55f6f496aee7ed6989b51bb9bbe6bef72429e5351f41afc3f290e271499",
+    "source_sha256": "6b5b403eedc04f08634b0703da8302c1894f3ba93bb3f67fb18ec32a123fb334",
+    "source_version": 1
+  },
+  "C-me-sentence-audit-eraser-and-specifics": {
+    "english_sha256": "a5d2d408a4b3bf57fbe91f898ad99865ad3867ce54709b3f1cf057a8a6318580",
+    "source_sha256": "4bcd84262593096417369f99fb5530b5f2578a408ceaad2fa2b63169c580b8b9",
+    "source_version": 1
   },
   "C-rinso-useful-information-strategy": {
-    "english_sha256": "5f36282d8ef828a8be2fe625fc1770a75d3e1a1a11c429d52621fd3dc1cc367c",
-    "source_sha256": "c3c057e7a41e3a765b2541f7c6c8a9ecb70842bc905a0e4162c3f84a392881a5",
-    "source_version": 4
+    "english_sha256": "8b801b90cbd0af06ad0fc592ed9ebbf86577c0877e3edcb8cc837552e3ec6f74",
+    "source_sha256": "ff9f07a169c8ebae4c1ce71802349f836e0156685b800dac8945afe2a196b14b",
+    "source_version": 5
   },
   "C-rolls-royce-specific-detail": {
-    "english_sha256": "9aa7f6f526228c8a545cc416bc5c02c9f1ba5a768380992774123ba175225334",
-    "source_sha256": "84b468f5bb471e37dc4e66c07c42164c49efd337fe1f6be9e798257cb34d058b",
-    "source_version": 4
+    "english_sha256": "3149386bf10825feb954047631c304bdd31c8273f3e2a39b67dd87c6ed6056c4",
+    "source_sha256": "9cc50fb935547a4b0d271912755039480cd9e664b8f7dfcac164b5dea0e70fa4",
+    "source_version": 5
   },
   "C-scale-editing-exercise": {
-    "english_sha256": "e9bc4262954986637ae99008ba54b04c24a8967b8293ace4eaaa665148695487",
-    "source_sha256": "6e0896ff79b3076ee2dc154550d77b69b9eb44d3646029e8a4b747babfcb3a63",
-    "source_version": 3
+    "english_sha256": "1cb54a6922b8e972e2e9ecc3a906c590a6dee5b95cd75d1f7bf538264188cabf",
+    "source_sha256": "30774e72069bc3f4541a733fe2f0be60b552caf504fb312bc3c11179934be724",
+    "source_version": 4
   },
   "C-schwartz-awareness-and-postum-entry": {
     "english_sha256": "b42705a312c95bffece124afeb5e6508d2a9e5661930f3a64f10a512d9c94d6f",
@@ -105,64 +125,64 @@
     "source_version": 1
   },
   "C-shell-fleet-saving-calculation": {
-    "english_sha256": "8b4c9e9b0ac8e183aa33211a8cf8fedd5ebe4fafa5ea2ab066ed4a89ef902d97",
-    "source_sha256": "604d9a4d199842e71e9db28d1c3776c9bd74a8acc5df7f964cc46ba8085f92bf",
-    "source_version": 3
+    "english_sha256": "2cf4fded090028d6b6b124e2893e77e65e249a7d8c530712d0ae483a90a9070f",
+    "source_sha256": "ee2202d9643726add0c2293230eca03577c77b6382d1eacb86f4a62c2a348091",
+    "source_version": 4
   },
   "C-shell-pipeline-objection": {
-    "english_sha256": "21174c2c055265bf30320e300e5d65ab24d8cf05b8b6205a222d007de02b19a7",
-    "source_sha256": "8429d6165570b51518fbd4856b206415c82b79875449b6015fa2c496153646f2",
-    "source_version": 3
+    "english_sha256": "c435a6f9fddf72fa5af2d17d020cc32629198247a26c6fe281f79350f1a93c23",
+    "source_sha256": "abab9bcec04fe03dbb37b9c1bf9a197edf6c909e98610deede0937a457e5b3df",
+    "source_version": 4
   },
   "C-sugarman-1976-commemorative-jewelry": {
-    "english_sha256": "3d15adf7109407301725e77c2a0d7317242ee115aebbbdefd56b7285b2afb063",
-    "source_sha256": "a1f92f5dcec6dfc201a912d6c83bcb34a704b60e3ab17c87660f0496937fcb20",
-    "source_version": 3
+    "english_sha256": "18e5f01f3c99153e294a783807dfc3adf9299b0c2e7ceead294c8d9844dcdd84",
+    "source_sha256": "56aaec28899ed2161ad891919b218c1359dfc928da0161bd1302ba11c455af5a",
+    "source_version": 4
   },
   "C-sugarman-apf-clock-calculator": {
-    "english_sha256": "0a2d92d25fd15e3bc56e0534f7179cfae4b605436e7ef76660ea0c4e392d287d",
-    "source_sha256": "c491e85e1a87e28d368ff8603cb0b010724df673737ffdcbe09a6657d3323799",
-    "source_version": 3
+    "english_sha256": "4a3c10b014a9cb6c1dffec263d64e1709942559f3a8ab17dbdeb0592ac49765b",
+    "source_sha256": "318598716f386f2e0fe3a358658a416d92c167bc4a00cb473bf776f75d9a52dd",
+    "source_version": 4
   },
   "C-sugarman-gold-chains-confounds": {
-    "english_sha256": "b928e6e5e807fb1d113771140fa638ba1c1d373b965d3a547e94eecf0e2f0cc6",
-    "source_sha256": "5a7071d232017ad84340b8463e8cb5e5a0066f90a0c3f85fb4482b844f77cfa1",
-    "source_version": 3
+    "english_sha256": "424064750f56d9d1f0f52e083c4fb2a9ee93c031a0295db4eb93c4bf4077b788",
+    "source_sha256": "c3ed709645984f2bea9285185f126992051cf8828228a47d473dc358ebbcba02",
+    "source_version": 4
   },
   "C-sugarman-grapefruit-origin-offer": {
-    "english_sha256": "863f5b359fcbe5c48c39ac61eccf65658204ec0061f191c847203e64a502f1de",
-    "source_sha256": "bc968c866b51ad83bd1bf7dfb0ca9b4ccfbe1ba642e71e8a6e55d9fec2190dcd",
-    "source_version": 3
+    "english_sha256": "c4ec7f238e6b2b8e9845d0eeb60d0862d5f733e1f4e8f0cb3493611ed335fd0e",
+    "source_sha256": "90f6784846215e3c331afb547a0762544bd2704893048a5fd9a9b48e132b0474",
+    "source_version": 4
   },
   "C-sugarman-magicstat-objection-sequence": {
-    "english_sha256": "73ced65befd4317c7a10cbe8c2019ef0a61943f99a32a4fee88848f4ba938698",
-    "source_sha256": "c9d9717b4ae5b71cf4be35c8a8cc7739f30b0f9b03c9e17afe4a27a97aca12fb",
-    "source_version": 3
+    "english_sha256": "e9f49bbef16007f6393047a5121261f87678f40030bd43658a054fe44d6633b3",
+    "source_sha256": "d606c94c65175f2e784c4be0d9d9bdffa13c4a1149c0468f1fcfa3a57c58dc8d",
+    "source_version": 4
   },
   "C-sugarman-mail-order-mansion": {
-    "english_sha256": "1407f2e3758fa4bf7a4d7767ca2f8540f37ba36a3161119d0d7447dab73bea7f",
-    "source_sha256": "d0c831efed2850826512a36cbda82ece63ad01aadcb365470b22bf1c2a178613",
-    "source_version": 3
+    "english_sha256": "2b5fee002beba89506893999d5e1d502cfe5de9e1c01b5737bf67cbe26eb7928",
+    "source_sha256": "c314096df39b6b69ff7e8bf3c9a049db5184b26301ca0494b272491e19322a38",
+    "source_version": 4
   },
   "C-sugarman-nautilus-participation": {
-    "english_sha256": "9cde5c3f52f0b3d55c1b277865f3078ccf3a2ca0dbf566e9599447e84c214d2e",
-    "source_sha256": "a7418779e55c4f1a384c06477cfc5db3f8fb4fda3da94cfda199b7268b79adfb",
-    "source_version": 3
+    "english_sha256": "dd198f8c09c3bca02b9f28082b04c26082d15b2a34de3a7e4321f9be204f67c7",
+    "source_sha256": "ec77b6f7c365dd2bdfa17446fad71873e0126d48f585fffaf2bc487a33192f28",
+    "source_version": 4
   },
   "C-sugarman-precor-fiction-boundary": {
-    "english_sha256": "c63faf791e0ca6984f859ac35688b55045ee6e50c29a05b8a718cac4972b86f5",
-    "source_sha256": "76972eaafcfbc0930a09dda124a6390a5e9e55369d7c610350b4303eb62937c4",
-    "source_version": 3
+    "english_sha256": "4d20869f18fa493778eff1e3585c526721576343bdc1ecd75e6b871e8b3425d6",
+    "source_sha256": "83e457e6986ca842c140e2f1c4499860b73a9d310b58cce5cce0bd10bb9d97d4",
+    "source_version": 4
   },
   "C-sugarman-scale-buyer-questions": {
-    "english_sha256": "cd95cf4a5edba308b4aa4039df56c76b37fbe89a30e4b1183b78c8dd06fc78cd",
-    "source_sha256": "73f04b03f5ba5686a8ccbd600fcf9d92505221231859e8f64ac23e759dfc4f66",
-    "source_version": 3
+    "english_sha256": "fb7b190cfecc43c1559281f96e00c594e92d07ad9d89001e6b0250ce715ce290",
+    "source_sha256": "d4bb42d2950283921fa4d9ceb73a09a3eac9089d2c873adf923f6c8dda7fbf7e",
+    "source_version": 4
   },
   "C-sugarman-swatch-choice-context": {
-    "english_sha256": "0c39022d50d700655585c833c53f9e5bfc673df128fced1107904238763c27f3",
-    "source_sha256": "09d452fe1be8443c6c1149b93c9517d8eb9daf5149f88470d5273b6cccfc58d8",
-    "source_version": 3
+    "english_sha256": "ade30e9e33e23e38f50a7aa512191a3fe8968dabbf9b7eddffe614620a589420",
+    "source_sha256": "2bef432572bb12f22279b2631f54f6641a3c6f787cd85c1b44838193cc4fe89b",
+    "source_version": 4
   },
   "C-vgc-a-poetic-masterpiece": {
     "english_sha256": "89dd4308f1f3ddec28d6e97e29fd1c476a9cd5f98b37fd99f4d04c7b3870b572",
@@ -255,9 +275,9 @@
     "source_version": 2
   },
   "C-wallachs-service-evidence": {
-    "english_sha256": "4bd68af2b1d7185b4755e15193d722976f8303cc92cb3c7e32389c7e74757ac8",
-    "source_sha256": "af0fe7a3989f849cfa9f7ef323ae07817145c19c9a22cbcf6409ae3145fd9db1",
-    "source_version": 3
+    "english_sha256": "8d1e5c07682215fca856b2711c73b95976166e60fb8ade210b34026d28623a55",
+    "source_sha256": "bb7ae8750406c686c6a3add8f8a97030cf68147891bddc95dc38374f7f396885",
+    "source_version": 4
   },
   "C-xiaomi-su7-2026-capri-blue-billboard-copy": {
     "english_sha256": "320ea08846bff9364132fda25975b7d1bf7e430e68dcdac0657f3c432fa9f034",

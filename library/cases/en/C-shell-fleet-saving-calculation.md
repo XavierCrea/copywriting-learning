@@ -64,6 +64,13 @@ Evidence status: Results are reported or relayed by the source; not independentl
 
 Parallel labels make the subtraction easy to follow. *Added* keeps the adverse cost visible; *estimated* retains the forecast's status. Use current validated inputs, not the historical prices above.
 
+## Verified original English quotations
+
+- **B2B specificity rule (Ch. 11):** “Make your promise specific. Instead of generalities, use percentages, time elapsed, dollars saved. You are talking to engineers.”
+- **Case caption (Ch. 11):** “An effective strategy in business advertising is to show the reader how he can calculate the money your product would save him. This advertisement got the highest readership everywhere it ran, and brought hundreds of requests for reprints.”
+
+*English original edition:* David Ogilvy, *Ogilvy on Advertising*, First Vintage Books Edition (1985), EPUB (ISBN 978-0-8041-7005-5), Ch. 11 (*The secrets of success in business-to-business advertising*, verified 2026-12-04).
+
 ## Sources
 
 - David Ogilvy, *Ogilvy on Advertising*, full-color Chinese edition, China Machine Press, first edition and first printing August 2013; printed pp. 144, 148–149; source PDF pp. 153, 157–158. Page references are to this Chinese edition.

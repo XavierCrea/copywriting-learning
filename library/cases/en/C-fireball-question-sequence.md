@@ -53,6 +53,13 @@ Evidence status: Effectiveness unknown.
 
 The first two short questions establish use value; the third changes the time horizon to ownership. This is a planning sequence, not three mandatory questions to paste into an ad. Give each an evidence-backed answer when it matters to the reader.
 
+## Verified original English quotations
+
+- **Opening copy (Ch. 16):** “It’s you against a computer. And the action and excitement from Fireball, your own computerized pinball machine, is nothing short of spectacular.”
+- **Mechanism contrast (Ch. 16):** “Fireball’s computer replaces many of the mechanical, scoring, conventional electronics and sensing devices of a standard pinball machine.”
+
+*English original edition:* Joseph Sugarman, *The Adweek Copywriting Handbook*, John Wiley & Sons (2007), EPUB (ISBN 978-0-470-05124-5), Ch. 16 & Ch. 18 (verified 2026-12-04).
+
 ## Sources
 
 - Joseph Sugarman, *The Adweek Copywriting Handbook*, Chinese translation published by CITIC Press, first edition September 2011, second printing November 2011; printed pp. 89–91; source PDF pp. 101–103. Page references are to this Chinese edition.

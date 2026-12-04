@@ -59,6 +59,13 @@ Evidence status: Results are reported or relayed by the source; not independentl
 
 The first two sentences distinguish the customer's words from observed evidence. *Total* belongs only with complete charges. If terms change, name the change directly rather than using earlier agreement as pressure.
 
+## Verified original English quotations
+
+- **Mechanism of the low-ball (2021 ed., Ch. 7):** “That is, the car salespeople I observed threw the low-ball by proposing sweet deals, getting favorable decisions as a result, and then taking away the sweet part of the offers.”
+- **Post-decision rationalization (2021 ed., Ch. 7):** “It never occurs to the buyer that those additional reasons might never have existed had the choice not been made in the first place.”
+
+*English original edition:* Robert B. Cialdini, *Influence, New and Expanded*, Harper Business (2021), EPUB, Ch. 7 (*Commitment and Consistency*, verified 2026-12-04).
+
 ## Sources
 
 - Robert B. Cialdini, *Influence*, Chinese edition, China Renmin University Press, first edition and first printing May 2006; printed pp. 126–129; source PDF pp. 141–144. Page references are to this Chinese edition.

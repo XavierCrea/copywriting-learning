@@ -53,6 +53,12 @@ Evidence status: Effectiveness unknown.
 
 The first sentence establishes occupied space; *had to* turns the second into a selection criterion. A product should appear only after the reader understands that constraint. Do not publish the invented “we” as a customer account.
 
+## Verified original English quotations
+
+- **Candid disclosure inside the ad (Ch. 8):** “Before I tell you which rower Johnson selected, I have a confession to make. I love the Precor line of rowers so much that I probably committed a crime too. The story about Cashin Electric Company is true. Some trusted accountant was sent to prison. But his name wasn’t Johnson and his wife never called JS&A to order a thing, let alone a rower.”
+
+*English original edition:* Joseph Sugarman, *The Adweek Copywriting Handbook*, John Wiley & Sons (2007), EPUB (ISBN 978-0-470-05124-5), Ch. 8 (verified 2026-12-04).
+
 ## Sources
 
 - Joseph Sugarman, *The Adweek Copywriting Handbook*, Chinese translation published by CITIC Press, first edition September 2011, second printing November 2011; printed pp. 46–49; source PDF pp. 58–61. Page references are to this Chinese edition.

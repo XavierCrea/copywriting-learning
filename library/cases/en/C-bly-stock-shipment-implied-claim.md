@@ -24,6 +24,12 @@ A metal importer referred to the share of orders shipped from stock. Bly says th
 
 The first sentence lets *we* and *stock* sit close together without saying who owns the stock. In the revision, *last quarter* limits the time period, *82 of 100* sets the denominator, and *supplier stock* identifies its source. The second sentence gives the buyer a way to check the current order.
 
+## Verified original English quotations
+
+- **Implied claim case (4th ed., Ch. 4):** “A metals broker advertised ‘95 percent of orders shipped from stock’ to indicate ready availability. ... ‘We do ship 95 percent of orders from stock,’ the marketer explains. ‘But not from our stock—from the metal supplier’s stock. We are just a broker. But we do not advertise that, since being a broker is perceived as a negative.’”
+
+*English original edition:* Robert W. Bly, *The Copywriter’s Handbook*, Fourth Edition (St. Martin’s Griffin, April 2020), EPUB (ISBN 978-1-250-23800-9), Ch. 4 (verified 2026-12-04).
+
 ## Fit and evidence
 
 Use this edit when a claim about stock, lead time, performance, or a comparative price is technically true but may convey too much. The numbers and wording in the exercise are fictional.

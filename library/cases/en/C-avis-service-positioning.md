@@ -63,10 +63,15 @@ Evidence status: Effectiveness unknown.
 
 The repeated journey boundaries make continuity concrete. The claim requires that the same contact actually covers that scope. This borrows the move from an operating practice to a buyer convenience, not Avis's rank or slogan.
 
+## Verified original English quotations
+
+- **Ogilvy on DDB’s Avis campaign (Ch. 2, *Positioning*):** “Doyle Dane Bernbach created one of the most powerful campaigns in the history of advertising. ‘When you’re only Number 2, you try harder. Or else.’ This diabolical positioning made life miserable for Hertz, who was Number 1.”
+
 ## Sources
 
-- David Ogilvy, *Ogilvy on Advertising*, full-color Chinese edition, China Machine Press, first edition and first printing August 2013; printed pp. 8, 243–244; source PDF pp. 17, 252–253. Page references are to this Chinese edition.
+- David Ogilvy, *Ogilvy on Advertising*, First Vintage Books Edition (1985; text copyright 1983), EPUB (ISBN 978-0-8041-7005-5), Ch. 2 (*Positioning*, verified 2026-12-04).
+- David Ogilvy, *Ogilvy on Advertising*, full-color Chinese edition, China Machine Press, first edition and first printing August 2013; printed pp. 8, 243–244; source PDF pp. 17, 252–253.
 
 Related methods: M-009 — Define whom the product helps and with what; M-010 — Vary the creative while maintaining brand continuity; M-011 — Support reader benefits with product facts.
 
-Case ID `C-avis-service-positioning` · source record version 3. English case notes translate the maintained Chinese analysis. English practice added here is labeled separately and is not a recovered quotation from a historical ad.
+Case ID `C-avis-service-positioning` · source record version 4. Verbatim English quotation above is verified directly from the English EPUB edition; the original practice exercise remains labeled separately.

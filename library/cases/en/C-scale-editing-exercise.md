@@ -53,6 +53,13 @@ Evidence status: Effectiveness unknown.
 
 The revision starts with a moment instead of an abstract product description. Short clauses control pace. It is a creative hypothesis, not a camera performance claim; the scenario and ability to capture it must fit the brief. An edit should preserve required facts, not merely swap explanation for emotion.
 
+## Verified original English quotations
+
+- **First draft (Ch. 17, 66 words):** “Losing weight is not easy. Ask anyone. And, if you’ve tried it, you know that part of a good weight reduction program is your bathroom scale. A bathroom scale is like a report card. It’s a feedback mechanism that tells you how well you’ve done. In fact, one of the few pleasures of losing weight is stepping on your bathroom scale and seeing the positive results.”
+- **Edited draft (Ch. 17, 43 words):** “Losing weight is not easy. Ask anyone. One of the few pleasures of losing weight is stepping on your bathroom scale and seeing positive results. Your bathroom scale is like a report card—a feedback mechanism that tells you how well you’ve done.”
+
+*English original edition:* Joseph Sugarman, *The Adweek Copywriting Handbook*, John Wiley & Sons (2007), EPUB (ISBN 978-0-470-05124-5), Ch. 17 (*The Editing Process*, verified 2026-12-04).
+
 ## Sources
 
 - Joseph Sugarman, *The Adweek Copywriting Handbook*, Chinese translation published by CITIC Press, first edition September 2011, second printing November 2011; printed pp. 95–97; source PDF pp. 107–109. Page references are to this Chinese edition.

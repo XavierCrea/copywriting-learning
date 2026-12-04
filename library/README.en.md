@@ -2,11 +2,18 @@
 
 [English homepage](../../README.md) · [项目中文首页](../../README.zh-CN.md) · [中文案例索引](README.md)
 
-All 54 cases, teardowns, and exercises have English notes and a linked Chinese counterpart. Each page covers source observations, interpretation, application steps, limits, and reported results, followed by an English writing-craft section. Original practice is labeled separately from source quotations. Book references retain the edition and available page locators; English practice is not presented as recovered original advertising copy.
+All 58 cases, teardowns, and exercises have English notes and a linked Chinese counterpart. Each page covers source observations, interpretation, application steps, limits, and reported results, followed by an English writing-craft section. Original practice is labeled separately from source quotations. Book references retain the edition and available page locators; English practice is not presented as recovered original advertising copy.
 
 The 18 VeryGoodCopy entries also link to their original English lessons. These pages contain our case analysis and practice, not reproductions of the lessons.
 
 Start from the problem you are trying to write about. From the skill folder, run `python3 scripts/library.py search "pricing objection" --kind cases`. Use `python3 scripts/library.py get M-013 C-shell-fleet-saving-calculation` to open the method and case together. [Searchable catalog](catalog.json)
+
+## Marketing Examples (Harry Dry)
+
+- [Sentence-level anti-fluff rewrites: Trello, Frontend Mentor, Lemonade, and Zenbu](cases/en/C-me-sentence-audit-eraser-and-specifics.md) · [中文](cases/C-me-sentence-audit-eraser-and-specifics.md) – Erase filler lead-ins, swap landing-page buzzwords for falsifiable specifics, and replace static labels with forward-pulling questions.
+- [Eight rhetorical devices in one line](cases/en/C-me-eight-rhetorical-devices.md) · [中文](cases/C-me-eight-rhetorical-devices.md) – Use antithesis, verbless copy, polyptoton, asyndeton, and parallelism to give solid short claims rhythm and recall.
+- [Four B2B cold email patterns](cases/en/C-me-b2b-cold-email-patterns.md) · [中文](cases/C-me-b2b-cold-email-patterns.md) – Combine intent-narrowed lists, personalised inbox previews, upfront low-friction value, candid advice asks, or 1-line questions to earn an initial reply.
+- [Conversational copy and customer-voice capture](cases/en/C-me-conversational-and-design-academy.md) · [中文](cases/C-me-conversational-and-design-academy.md) – Collect verbatim customer pain with a single onboarding question and audit drafts with the kitchen-table read-aloud test.
 
 ## Eugene M. Schwartz: Breakthrough Advertising
 

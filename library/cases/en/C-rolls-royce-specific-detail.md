@@ -59,10 +59,19 @@ Evidence status: Results are reported or relayed by the source; not independentl
 
 The ordinary noun *keys* makes organization concrete; the second fragment supplies a situation in which it matters. The wording is supportable only if the actual layout makes keys easy to locate. It illustrates moving from “well organized” to a perceptible use detail; it is not an Ogilvy quotation.
 
+## Verified original English quotations
+
+- **Headline:** “At 60 miles an hour the loudest noise in this new Rolls-Royce comes from the electric clock”
+- **Subhead:** “What makes Rolls-Royce the best car in the world? ‘There is really no magic about it — is merely patient attention to detail’ says an eminent Rolls-Royce engineer.”
+- **Point 1:** “At 60 miles an hour the loudest noise comes from the electric clock,” reports the Technical Editor of *THE MOTOR*. Three mufflers tune out sound frequencies — acoustically.
+- **Point 5:** “The finished car spends a week in the final test-shop, being fine-tuned. Here it is subjected to 98 separate ordeals. For example, the engineers use a stethoscope to listen for axle-whine.”
+- **Word-count correction:** In Chapter 2 of the English original, Ogilvy writes “it was followed by 607 words of factual copy” (the Chinese translation lists 670).
+
 ## Sources
 
-- David Ogilvy, *Ogilvy on Advertising*, full-color Chinese edition, China Machine Press, first edition and first printing August 2013; printed pp. 6–7, 240; source PDF pp. 15–16, 249. Page references are to this Chinese edition.
+- David Ogilvy, *Ogilvy on Advertising*, First Vintage Books Edition (1985; text copyright 1983), EPUB (ISBN 978-0-8041-7005-5), Ch. 2 (*Do your homework*) & Appendix verbatim ad text (verified 2026-12-04).
+- David Ogilvy, *Ogilvy on Advertising*, full-color Chinese edition, China Machine Press, first edition and first printing August 2013; printed pp. 6–7, 240; source PDF pp. 15–16, 249.
 
 Related methods: M-001 — Research the product and buyer; M-011 — Support reader benefits with product facts; M-012 — Put a relevant benefit or real news in the headline.
 
-Case ID `C-rolls-royce-specific-detail` · source record version 4. English case notes translate the maintained Chinese analysis. English practice added here is labeled separately and is not a recovered quotation from a historical ad.
+Case ID `C-rolls-royce-specific-detail` · source record version 5. Verbatim English quotations above are verified directly from the English EPUB edition; the original practice exercise remains labeled separately.

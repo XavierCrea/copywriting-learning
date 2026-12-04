@@ -63,6 +63,13 @@ Evidence status: Results are reported or relayed by the source; not independentl
 
 A two-word problem cues recognition, followed by a short invitation and a concrete action. *Sew* earns more trust than *exceptional service* because the reader can picture it. Add actual price and eligibility nearby; this practice does not establish that any current shop offers it.
 
+## Verified original English quotations
+
+- **Ogilvy’s assessment (Ch. 9):** “In the author’s judgment, this is the best corporate campaign by any retailer. The copy was written by Leslie Pearl, and appeared in the New York Times three times a week for 26 years. Woven into the copy was the idea that Wallachs not only sold superior clothes, but also gave unusually attentive, personal and friendly service.”
+- **Reported before/after rank (Ch. 9):** “Before the campaign started, a survey was conducted to see how men rated the men’s clothing stores in New York. Wallachs came in last. Ten years later Wallachs headed the list.”
+
+*English original edition:* David Ogilvy, *Ogilvy on Advertising*, First Vintage Books Edition (1985), EPUB (ISBN 978-0-8041-7005-5), Ch. 9 (verified 2026-12-04).
+
 ## Sources
 
 - David Ogilvy, *Ogilvy on Advertising*, full-color Chinese edition, China Machine Press, first edition and first printing August 2013; printed pp. 128, 260; source PDF pp. 137, 269. Page references are to this Chinese edition.

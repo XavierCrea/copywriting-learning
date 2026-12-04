@@ -61,6 +61,13 @@ Evidence status: Results are reported or relayed by the source; not independentl
 
 The noun *page* anchors both to reading; the second uses parallel fragments to give the adjustment a moment. Different entrances retain the same function. Neither implies reduced eye strain or improved sleep.
 
+## Verified original English quotations
+
+- **Positioning statement (Ch. 2):** “I positioned Dove as a toilet bar for women with dry skin, and used a promise which had won in test: ‘Dove creams your skin while you bathe.’”
+- **Print ad copy (Appendix):** “No, dear, it isn’t a soap. Soap was never like this! So wickedly creamy. That man on TV said that DOVE is one-quarter cleansing cream—that it creams my skin while I bathe—and now I really believe him.”
+
+*English original edition:* David Ogilvy, *Ogilvy on Advertising*, First Vintage Books Edition (1985), EPUB (ISBN 978-0-8041-7005-5), Ch. 2 & Appendix verbatim ad text (verified 2026-12-04).
+
 ## Sources
 
 - David Ogilvy, *Ogilvy on Advertising*, full-color Chinese edition, China Machine Press, first edition and first printing August 2013; printed pp. 8, 14, 74, 243, 252; source PDF pp. 17, 23, 83, 252, 261. Page references are to this Chinese edition.

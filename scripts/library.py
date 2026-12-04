@@ -23,6 +23,9 @@ LEARNING_ORIGINS = {"book_canon", "benchmark_study", "co_dissected_teardown", "t
 STATUS_VALUES = {"reference", "candidate", "validated", "retired"}
 EVIDENCE_STAGES = {"source_verified", "user_endorsed", "field_validated"}
 EVIDENCE_TYPES = {"editorial_feedback", "delivery_check", "market_result"}
+LANGUAGE_VALUES = {"en", "zh", "en_translated"}
+LANG_FILTER_VALUES = {"en", "zh"}
+CRAFT_SCOPES = {"universal", "en_craft", "zh_craft"}
 CHANNEL_VALUES = {
     "ad",
     "ad_print",
@@ -259,6 +262,44 @@ def infer_evidence_stage(record, group, feedback_by_id):
     return "source_verified"
 
 
+def infer_language(record, group, sources_by_id):
+    explicit = record.get("language")
+    if isinstance(explicit, str) and explicit in LANGUAGE_VALUES:
+        return explicit
+    if group == "methods":
+        scope = record.get("craft_scope")
+        if isinstance(scope, str) and scope in CRAFT_SCOPES:
+            return scope
+        return "universal"
+    if group == "sources":
+        sid = str(record.get("id", "")).lower()
+        if "-cn-" in sid or sid.endswith("-cn") or "-zh-" in sid:
+            return "zh"
+        title = str(record.get("title", ""))
+        if HAN.search(title):
+            return "zh"
+        return "en"
+    if group == "cases":
+        langs = []
+        for ref in record.get("source_refs", []):
+            sid = ref.get("source_id") if isinstance(ref, dict) else None
+            src = sources_by_id.get(sid) if isinstance(sid, str) else None
+            if src:
+                langs.append(infer_language(src, "sources", sources_by_id))
+        if "en" in langs:
+            return "en"
+        if "zh" in langs:
+            return "zh"
+        return "en"
+    if group == "voices":
+        vid = str(record.get("id", "")).lower()
+        if vid.endswith("-zh"):
+            return "zh"
+        if vid.endswith("-en"):
+            return "en"
+    return None
+
+
 def build_method_case_links(data) -> dict[str, list[str]]:
     links: dict[str, list[str]] = {m["id"]: [] for m in data.get("methods", []) if isinstance(m, dict) and has_text(m.get("id"))}
     for case in data.get("cases", []):
@@ -303,6 +344,10 @@ def validate(root, data, check_files):
                 errors.append(label + " 的 channels 包含无效渠道值")
         if "evidence_stage" in item and item["evidence_stage"] not in EVIDENCE_STAGES:
             errors.append(label + " 的 evidence_stage 无效")
+        if "language" in item and item["language"] not in LANGUAGE_VALUES:
+            errors.append(label + " 的 language 必须为 en、zh 或 en_translated")
+        if "craft_scope" in item and item["craft_scope"] not in CRAFT_SCOPES:
+            errors.append(label + " 的 craft_scope 必须为 universal、en_craft 或 zh_craft")
         if "when_stuck" in item:
             symptoms = item["when_stuck"]
             if not isinstance(symptoms, dict) or set(symptoms) != {"zh", "en"} or any(
@@ -318,9 +363,10 @@ def validate(root, data, check_files):
         if source.get("reading_status") not in {"registered", "metadata_only", "partial_review", "full_review"}:
             errors.append(sid + " 阅读状态无效")
         if source.get("kind") == "book":
-            pages = source.get("pdf_pages")
-            if not isinstance(pages, int) or isinstance(pages, bool) or pages < 1:
-                errors.append(sid + " PDF 页数无效")
+            if source.get("format") != "epub":
+                pages = source.get("pdf_pages")
+                if not isinstance(pages, int) or isinstance(pages, bool) or pages < 1:
+                    errors.append(sid + " PDF 页数无效")
             if source.get("original_availability") == "citation_only":
                 if "path" in source or "sha256" in source:
                     errors.append(sid + " 仅提供书目引用的记录应省去本地文件路径与指纹")
@@ -363,13 +409,17 @@ def validate(root, data, check_files):
                     errors.append(rid + " 引用了不存在的来源")
                     continue
                 if source.get("kind") == "book":
-                    reviewed = {p for loc in source.get("reviewed_locations", []) for p in loc.get("pdf_pages", [])}
-                    used = ref.get("pdf_pages")
-                    pages = source.get("pdf_pages")
-                    if type(pages) is not int or not isinstance(used, list) or not used or any(
-                        type(p) is not int or not 1 <= p <= pages or p not in reviewed for p in used
-                    ):
-                        errors.append(rid + " 引用页不在实际已读范围内")
+                    if source.get("format") == "epub":
+                        if not has_text(ref.get("locator")):
+                            errors.append(rid + " 引用 EPUB 书籍需要 locator 章节定位")
+                    else:
+                        reviewed = {p for loc in source.get("reviewed_locations", []) for p in loc.get("pdf_pages", [])}
+                        used = ref.get("pdf_pages")
+                        pages = source.get("pdf_pages")
+                        if type(pages) is not int or not isinstance(used, list) or not used or any(
+                            type(p) is not int or not 1 <= p <= pages or p not in reviewed for p in used
+                        ):
+                            errors.append(rid + " 引用页不在实际已读范围内")
             if record.get("status") == "validated":
                 proof = record.get("validation_refs", [])
                 if not text_list(proof) or not proof or any(
@@ -536,6 +586,7 @@ def search_catalog(
     channel_filter: str | None = None,
     status_filter: str | None = None,
     evidence_stage_filter: str | None = None,
+    lang_filter: str | None = None,
     min_score: float = 0.0,
     brief: bool = False,
     verbose: bool = False,
@@ -575,12 +626,20 @@ def search_catalog(
             rec_channels = record.get("channels") or []
             if channel_filter not in rec_channels:
                 continue
-        records.append((group, record, rec_origin, rec_stage))
+        rec_lang = infer_language(record, group, sources_by_id)
+        if lang_filter is not None:
+            if group == "methods":
+                allowed_scopes = {"universal", f"{lang_filter}_craft"}
+                if rec_lang not in allowed_scopes:
+                    continue
+            elif rec_lang != lang_filter:
+                continue
+        records.append((group, record, rec_origin, rec_stage, rec_lang))
 
     # Also match authored Chinese tag/when_stuck phrases contained inside a Chinese query run
     han_queries = [t for t in direct_terms if HAN.search(t)]
     if han_queries:
-        for _, record, _, _ in records:
+        for _, record, _, _, _ in records:
             phrases = search_text([record.get("tags"), (record.get("when_stuck") or {}).get("zh")])
             for phrase in phrases.split():
                 if len(phrase) >= 2 and HAN.search(phrase) and any(phrase in q for q in han_queries):
@@ -594,7 +653,7 @@ def search_catalog(
         return max((w for w, values in fields.items() if any(f" {needle} " in f" {v} " for v in values)), default=0)
 
     results = []
-    for group, record, rec_origin, rec_stage in records:
+    for group, record, rec_origin, rec_stage, rec_lang in records:
         fields = search_fields(record, group)
         score = 0.0
         for term in direct_terms:
@@ -612,17 +671,30 @@ def search_catalog(
             continue
 
         raw_summary = record.get("rule") or record.get("reusable_move") or record.get("summary") or record.get("analysis") or ""
+        ws = record.get("when_stuck") or {}
+        ws_key = "en" if lang_filter == "en" and ws.get("en") else "zh"
+        pref_md = None
+        if group == "cases" and SAFE_ID.fullmatch(record["id"]):
+            pref_folder = "cases/en" if lang_filter == "en" else "cases"
+            cand_md = (root / pref_folder / f"{record['id']}.md").resolve()
+            if cand_md.is_relative_to(root) and cand_md.is_file():
+                pref_md = cand_md.relative_to(root).as_posix()
+        elif group == "voices" and has_text(record.get("markdown_path")):
+            pref_md = record["markdown_path"]
         if brief:
             row = {
                 "group": group,
                 "id": record["id"],
                 "score": score,
-                "title": record["title"],
+                "title": record.get("title_en") if lang_filter == "en" and record.get("title_en") else record["title"],
                 "learning_origin": rec_origin,
+                "language": rec_lang,
                 "channels": record.get("channels", []),
-                "when_stuck": (record.get("when_stuck") or {}).get("zh", [])[:2],
-                "summary": raw_summary[:140],
+                "when_stuck": (ws.get(ws_key) or [])[:2],
+                "summary": (record.get("summary_en") if lang_filter == "en" and record.get("summary_en") else raw_summary)[:140],
             }
+            if pref_md:
+                row["preferred_markdown_path"] = pref_md
             if group == "methods":
                 row["linked_case_count"] = len(method_links.get(record["id"], []))
         else:
@@ -631,6 +703,7 @@ def search_catalog(
                 "id": record["id"],
                 "learning_origin": rec_origin,
                 "evidence_stage": rec_stage,
+                "language": rec_lang,
                 "title": record["title"],
                 **{key: record[key] for key in ("title_en", "tags_en") if key in record},
                 "version": record.get("version", 1),
@@ -641,6 +714,8 @@ def search_catalog(
                 "source_refs": record.get("source_refs", []),
                 "summary": raw_summary[:240],
             }
+            if pref_md:
+                row["preferred_markdown_path"] = pref_md
             if group == "methods":
                 row["linked_case_ids"] = method_links.get(record["id"], [])
             if verbose:
@@ -653,7 +728,7 @@ def search_catalog(
     return {"query": query, "total_matches": len(results), "results": results[:limit]}
 
 
-def get_records(root, data, ids):
+def get_records(root, data, ids, lang_filter: str | None = None):
     sources_by_id = {s.get("id"): s for s in data.get("sources", []) if isinstance(s, dict) and s.get("id")}
     feedback_by_id = {f.get("id"): f for f in data.get("feedback", []) if isinstance(f, dict) and f.get("id")}
     method_links = build_method_case_links(data)
@@ -679,6 +754,7 @@ def get_records(root, data, ids):
         record = dict(original)
         record["learning_origin"] = infer_learning_origin(record, group, sources_by_id)
         record["evidence_stage"] = infer_evidence_stage(record, group, feedback_by_id)
+        record["language"] = infer_language(record, group, sources_by_id)
         if group == "methods":
             record["linked_case_ids"] = method_links.get(key, [])
         if group == "cases":
@@ -689,6 +765,10 @@ def get_records(root, data, ids):
                 path = (root / folder / f"{key}.md").resolve()
                 if path.is_relative_to(root) and path.is_file():
                     record[field] = path.relative_to(root).as_posix()
+            if lang_filter == "en" and record.get("markdown_path_en"):
+                record["preferred_markdown_path"] = record["markdown_path_en"]
+            elif record.get("markdown_path"):
+                record["preferred_markdown_path"] = record["markdown_path"]
         results.append({"group": group, "record": record})
     return results[0] if len(ids) == 1 else {"records": results}
 
@@ -880,6 +960,7 @@ def main():
     search.add_argument("--channel", choices=sorted(CHANNEL_VALUES))
     search.add_argument("--status", choices=sorted(STATUS_VALUES))
     search.add_argument("--evidence-stage", choices=sorted(EVIDENCE_STAGES))
+    search.add_argument("--lang", choices=sorted(LANG_FILTER_VALUES), help="按来源/母版语种筛选并指向对应语种卡片（methods 保留 universal 与对应语种工艺）")
     search.add_argument("--min-score", type=float, default=0.0)
     search.add_argument("--brief", action="store_true", help="精简输出，节省上下文")
     search.add_argument("--verbose", action="store_true", help="完整输出，包含症状与适用边界")
@@ -887,6 +968,7 @@ def main():
 
     get = subs.add_parser("get", help="按 ID 批量读取完整记录（方法自动附关联案例 ID）")
     get.add_argument("ids", nargs="+")
+    get.add_argument("--lang", choices=sorted(LANG_FILTER_VALUES), help="指定优先返回的案例卡片语种路径（preferred_markdown_path）")
 
     check = subs.add_parser("validate", help="校验结构、引用完整性、孤儿方法与案例文件")
     check.add_argument("--check-files", action="store_true", help="另核对书籍原件指纹、案例卡片与语域文件")
@@ -949,7 +1031,7 @@ def main():
             ],
         })
     elif args.command == "get":
-        emit({**context, **get_records(root, data, args.ids)})
+        emit({**context, **get_records(root, data, args.ids, lang_filter=args.lang)})
     elif args.command == "search":
         res = search_catalog(
             root,
@@ -961,6 +1043,7 @@ def main():
             channel_filter=args.channel,
             status_filter=args.status,
             evidence_stage_filter=args.evidence_stage,
+            lang_filter=args.lang,
             min_score=args.min_score,
             brief=args.brief,
             verbose=args.verbose,

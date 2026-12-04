@@ -1,4 +1,89 @@
 {
   "schema_version": 1,
-  "voices": []
+  "voices": [
+    {
+      "id": "V-candid-product-en",
+      "version": 1,
+      "language": "en",
+      "title": "清醒产品官派（英文原生）",
+      "title_en": "Candid Product Voice (Native English)",
+      "register": "candid_peer_product",
+      "evidence_stage": "source_verified",
+      "learning_origin": "benchmark_study",
+      "markdown_path": "voices/V-candid-product-en.md",
+      "channels": [
+        "landing_page",
+        "email",
+        "pdp",
+        "microcopy",
+        "headline",
+        "b2b_collateral"
+      ],
+      "tags": [
+        "清醒产品官派",
+        "去黑话",
+        "英文原生",
+        "SaaS落地页",
+        "冷邮件",
+        "反AI腔",
+        "Basecamp",
+        "Linear",
+        "Stripe",
+        "Marketing Examples"
+      ],
+      "tags_en": [
+        "candid product voice",
+        "anti-hype",
+        "no fluff",
+        "native English",
+        "SaaS hero",
+        "cold email",
+        "Basecamp",
+        "Linear",
+        "Stripe",
+        "Marketing Examples"
+      ],
+      "when_stuck": {
+        "zh": [
+          "英文落地页或产品介绍满屏黑话、像 AI 或模板官网",
+          "英文 SaaS/工具冷邮件或功能更新显得太推销、不够像聪明同行说话",
+          "想写出清醒、直白、有判断力但不油腻的英文产品文案"
+        ],
+        "en": [
+          "English landing page sounds like generic SaaS buzzwords or AI filler",
+          "need a sharp, peer-to-peer English product voice without sales megaphone hype",
+          "product email or hero needs clear contrast, concrete workflow nouns, and crisp rhythm"
+        ]
+      },
+      "summary": "像聪明同行在白板前讲道理的英文产品语域：用具体工作物件与清晰对比（Most companies vs. Here / X without Y）直指痛点，短句定调、零落地页黑话、低摩擦收口。",
+      "summary_en": "Peer-to-peer native English product register: pairs concrete workflow nouns with crisp contrasts ('At most companies... Here...', 'X without Y'), short punchlines, zero landing-page buzzwords, and low-friction next steps.",
+      "dos": [
+        "Lead with concrete workflow nouns and verbs (PRDs, diffs, slides, browser tabs, two business days).",
+        "Follow a familiar pain setup with a crisp 6-to-10-word verdict or contrast.",
+        "Use natural contractions (isn't, doesn't, you're) and calm, verifiable specifics instead of exclamation marks."
+      ],
+      "donts": [
+        "Do not use empty landing-page filler (supercharge, unleash, unlock, revolutionize, next-gen).",
+        "Do not mock the buyer—critique broken tools or industry defaults while treating the reader as an equal.",
+        "Do not force English syntax patterns (And-starters, contractions) onto Chinese drafts."
+      ],
+      "best_for": [
+        "English SaaS / developer-tool / B2B product landing pages",
+        "English cold outreach emails, product announcements, and changelogs",
+        "Rewriting buzzword-heavy English drafts into natural native prose"
+      ],
+      "anti_patterns": [
+        "Treating 'candid' as smug or snarky toward users",
+        "Dropping supporting facts in pursuit of ultra-short slogans"
+      ],
+      "source_urls": [
+        "https://basecamp.com/",
+        "https://linear.app/",
+        "https://stripe.com/",
+        "https://marketingexamples.com/copywriting/conversational",
+        "https://marketingexamples.com/copywriting/conversion"
+      ],
+      "retrieved_at": "2026-12-04"
+    }
+  ]
 }

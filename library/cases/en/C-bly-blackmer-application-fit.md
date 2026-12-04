@@ -25,8 +25,16 @@ The ad resembles a page from a directory of pump suppliers. Blackmer is circled.
 
 *For* gives the short line a selection job. *Short runs* describes the task, and *paper* keeps the claim in scope. The next sentence lets a reader check whether “short” covers their work. The setup sheet provides a practical next step without implying every label will fit.
 
+## Verified original English quotations (4th Edition, Ch. 4)
+
+- **Headline:** “There are only certain times you should call Blackmer for a pump. Know when?”
+- **Body opening (Bly’s paraphrase):** “In many applications, Blackmer performs no better or worse than any pump, so we are not a particularly advantageous choice.”
+- **Application boundary & proof:** “for certain applications (viscous fluids, fluids containing abrasives, slurries, and a few other situations) Blackmer has been proven to outperform all other pumps and is the logical brand of choice. Blackmer closed the ad by offering a free technical manual proving the claim.”
+
 ## Fit and evidence
 
 Use this when readers need to match a product to their circumstances, especially when competing offers sound alike. A shared feature can still be relevant. Any claim to an exclusive feature or better comparative performance needs its own evidence.
 
-Case ID `C-bly-blackmer-application-fit`.
+**Sources:** Robert W. Bly, *The Copywriter’s Handbook*, Fourth Edition (St. Martin’s Griffin, April 2020), EPUB (ISBN 978-1-250-23800-9), Ch. 4 (verified 2026-12-04); also cross-referenced with Chinese 3rd ed. PDF pp. 55–57.
+
+Case ID `C-bly-blackmer-application-fit` · source record version 2.

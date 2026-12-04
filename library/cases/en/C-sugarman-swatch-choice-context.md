@@ -53,6 +53,13 @@ Evidence status: Results are reported or relayed by the source; not independentl
 
 The first verb introduces one subject; the second makes the next decision explicit. This is interface-copy practice, not source copy. Keep comparison immediately accessible when fit is a prerequisite rather than a later preference.
 
+## Verified original English quotations
+
+- **Single-option test decision (Ch. 19):** “I’d like to run just the men’s watch in black in the Wall Street Journal to test the concept.”
+- **Channel boundary (Ch. 36):** “I offered a single style of the Swiss Army watch and tested it against several styles. The single style offer worked best in the mail order ad, whereas the other watch styles worked best in our catalog.”
+
+*English original edition:* Joseph Sugarman, *The Adweek Copywriting Handbook*, John Wiley & Sons (2007), EPUB (ISBN 978-0-470-05124-5), Ch. 19 & Ch. 36 (verified 2026-12-04).
+
 ## Sources
 
 - Joseph Sugarman, *The Adweek Copywriting Handbook*, Chinese translation published by CITIC Press, first edition September 2011, second printing November 2011; printed pp. 153–156, 250–251; source PDF pp. 165–168, 262–263. Page references are to this Chinese edition.

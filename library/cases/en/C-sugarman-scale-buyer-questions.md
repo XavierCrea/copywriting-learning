@@ -53,6 +53,13 @@ Evidence status: Results are reported or relayed by the source; not independentl
 
 *Itself* distinguishes product weight from capacity without technical clutter. *Confirm* names the actual next action, and *the figure* specifies the deliverable. Do not replace an unavailable number with a guessed one or invent why the customer asked.
 
+## Verified original English quotations
+
+- **Lesson from buyer calls (Ch. 18):** “I remember an ad for a scale pictured on the floor. I didn’t give the actual weight of the scale itself. ‘Who would care?’ I thought. But my prospects did care and frequently asked. We eventually included the weight of the scale in the ad.”
+- **Rule (Ch. 18):** “The point: List the physical dimensions even in cases where you think they are not that important.”
+
+*English original edition:* Joseph Sugarman, *The Adweek Copywriting Handbook*, John Wiley & Sons (2007), EPUB (ISBN 978-0-470-05124-5), Ch. 18 (verified 2026-12-04).
+
 ## Sources
 
 - Joseph Sugarman, *The Adweek Copywriting Handbook*, Chinese translation published by CITIC Press, first edition September 2011, second printing November 2011; printed pp. 115–116; source PDF pp. 127–128. Page references are to this Chinese edition.

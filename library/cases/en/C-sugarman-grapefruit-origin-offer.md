@@ -60,10 +60,17 @@ Evidence status: Results are reported or relayed by the source; not independentl
 
 *Passes*, *smaller*, and *different batch* make selection observable. Two sentences distinguish the accepted standard from the rejected alternative. This is an expression pattern, not a historical quotation or a claim about a current product.
 
+## Verified original English quotations
+
+- **Rarity anchor:** “Not one man in a thousand has ever tasted this grapefruit” / “Only 4 to 5 percent of the entire crop will qualify as a ‘Royal Ruby Red.’”
+- **Concrete grading standard:** “Even after picking there are other careful inspections each fruit must pass before I’ll accept it. I size the fruit. And I grade it for beauty. Sometimes the fruit will be wind scarred. I won’t accept it. Or sometimes it will have a bulge on the stem that we call ‘sheep nose.’ I won’t accept it.”
+- **Risk-reversal close:** “Remember, it obligates you to nothing except making a taste test of the best grapefruit that has ever been grown. And this taste test is on me!”
+
 ## Sources
 
-- Joseph Sugarman, *The Adweek Copywriting Handbook*, Chinese translation published by CITIC Press, first edition September 2011, second printing November 2011; printed pp. 193–200; source PDF pp. 205–212. Page references are to this Chinese edition.
+- Joseph Sugarman, *The Adweek Copywriting Handbook*, John Wiley & Sons (2007), EPUB (ISBN 978-0-470-05124-5), Ch. 16 (*Technical Explanation*) & Ch. 24 (*A Fluke of Nature*, verified 2026-12-04).
+- Joseph Sugarman, *The Adweek Copywriting Handbook*, Chinese translation published by CITIC Press, first edition September 2011, second printing November 2011; printed pp. 193–200; source PDF pp. 205–212.
 
 Related methods: M-004 — Follow the reader’s questions; M-011 — Support reader benefits with product facts; M-019 — Clarify the real offer and next step; M-021 — Use sourced stories to explain product value.
 
-Case ID `C-sugarman-grapefruit-origin-offer` · source record version 3. English case notes translate the maintained Chinese analysis. English practice added here is labeled separately and is not a recovered quotation from a historical ad.
+Case ID `C-sugarman-grapefruit-origin-offer` · source record version 4. Verbatim English quotations above are verified directly from the English EPUB edition; the original practice exercise remains labeled separately.

@@ -1,6 +1,6 @@
 # copywriting-learning
 
-[简体中文说明](README.zh-CN.md) · [Case 1: One Product × Six Genres](#case-1-one-product--six-genre-copy-firewall-kova-64-grinder) · [Case 2: B2B Trade-Show Follow-Up](#case-2-b2b-customer-communicationtrade-show-follow-up) · [How It Works](#architecture--how-it-works) · [Who Is This For](#who-is-this-for) · [Library Overview](#inside-the-library-catalogjson-r13) · [Get Started](#get-started)
+[简体中文说明](README.zh-CN.md) · [Case 1: One Product × Six Genres](#case-1-one-product--six-genre-copy-firewall-kova-64-grinder) · [Case 2: B2B Trade-Show Follow-Up](#case-2-b2b-customer-communicationtrade-show-follow-up) · [How It Works](#architecture--how-it-works) · [Who Is This For](#who-is-this-for) · [Library Overview](#inside-the-library-catalogjson-r16) · [Get Started](#get-started)
 
 ## Stop shipping AI buzzword soup—and stop writing brand ads like spec sheets.
 
@@ -10,7 +10,7 @@
 - **Prevent "library-template" drift:** On open-ended headlines, feed hooks, and 3-second video openers, one slot is reserved for a **Blank-Slate Native Option drafted by a clean subagent with zero skill or library context**.
 - **Right-size the workflow:** Routes light edits, clear-direction greenfield drafts, draft reviews, and open-ended multi-angle work on demand—tightening what could make buyers order the wrong thing (`QA-1`–`QA-5`) without pre-locking creative choices.
 
-**v1.5.1 · `catalog.json` `r13` · 26 verified sources · 31 searchable methods (`M-001`–`M-031`) · 54 bilingual cases (108 cards) · 6-Genre Copy Firewall · `qa_check.py` (boundary-exact) · On-Demand Blank-Slate Native Option**
+**v1.5.2 · `catalog.json` `r16` · 41 verified sources · 35 searchable methods (`M-001`–`M-035`) · 58 bilingual cases (116 cards, with verified English originals across classic books) · 1 verified English voice (`V-candid-product-en`) · `--lang en|zh` routing · 6-Genre Copy Firewall · `qa_check.py`**
 
 [English Case Index](library/README.en.md) · [中文案例索引](library/README.md) · [Writing Guide & 6-Genre Firewall](references/writing.md) · [Objective QA Gate](references/copy-qa-gate.md) · [Empirical Voice Spec](library/voices/README.md) · [Pairs with `art-direction-learning`](https://github.com/XavierCrea/art-direction-learning)
 
@@ -49,7 +49,7 @@
 
 ### 1. On-Demand Triage + 6-Genre Copy Firewall
 
-`copywriting-learning v1.5.1` avoids pre-locking routine writing tasks—clear-direction drafts go straight to copy + QA, escalating to case lookup and clean-subagent blind drafting only when direction is open or stuck:
+`copywriting-learning v1.5.2` avoids pre-locking routine writing tasks—clear-direction drafts go straight to copy + QA, escalating to case lookup and clean-subagent blind drafting only when direction is open or stuck:
 
 ```mermaid
 flowchart LR
@@ -57,7 +57,7 @@ flowchart LR
     TRI -->|"1. Light Edit / Quick Reply"| FAST["Direct Revision<br/>QA-1–QA-5 Guardrails Only"]
     TRI -->|"2. Clear-Direction Draft"| DIRECT["Draft by Genre Default<br/>No Forced Lookup / Subagent"]
     TRI -->|"3. Review / Critique Draft"| REV["4 Review Habits<br/>Spot Costliest Gap · No Invented Facts"]
-    TRI -->|"4. Stuck / Open-Ended / Rebuild"| DRAFT["Escalate to 4-Step Workflow<br/>54 Cases + Native Option on Short Hooks"]
+    TRI -->|"4. Stuck / Open-Ended / Rebuild"| DRAFT["Escalate to 4-Step Workflow<br/>58 Cases (--lang en/zh) + Native Option"]
     DIRECT --> QA["Objective QA Gate (QA-1–QA-5)<br/>Buyer-Misread Check + Exact-Boundary qa_check.py"]
     DRAFT --> QA
     REV --> QA
@@ -70,27 +70,27 @@ flowchart LR
 | **6-Genre Firewall & Writing Guide** | [references/writing.md](references/writing.md) | Sets **default** boundaries across Brand/Outdoor, Social Feed, Editorial, Short Video, PDP, and 1-to-1 Email while permitting reader-driven exceptions (such as B2B spec-selection cards in LinkedIn feeds); triggers `M-028`/`M-029` on demand. |
 | **Objective QA Gate + Exact-Boundary Checker** | [references/copy-qa-gate.md](references/copy-qa-gate.md) · [scripts/qa_check.py](scripts/qa_check.py) | Adds a buyer-misread check to `QA-1` (*"If the buyer only reads this line, what will they think they get?"*); `qa_check.py` enforces exact token boundaries on voltages/currents/models (`10V` won't match `110V`), spares engineering phrases like `seamless tubing`, and labels `PASS` explicitly as format/lexicon-only (`fact_claims_verified: false`). |
 | **Blank-Slate Native Option** | [references/writing.md](references/writing.md) §4 | On open-ended headlines, taglines, feed hooks, and video openers, spawns a clean subagent with zero skill/library context alongside 1–2 library-grounded angles; if selected, only `QA-1`–`QA-5` apply. |
-| **Empirical Voice Scaffold** | [library/voices/README.md](library/voices/README.md) | Never fabricates voice archetypes from model prior; provides a clean schema & template ready to capture verified voices once a user supplies 3+ real brand samples (`0` pre-baked archetypes; existing brand guidelines always win). |
-| **Bilingual Search & Atomic Updates** | [scripts/library.py](scripts/library.py) · [references/learning.md](references/learning.md) | CJK bi-gram natural-language search, domain synonym expansion, reverse `linked_case_ids` on `get`, atomic `apply-patch` (5-revision backups), and `feedback add`. |
+| **Empirical Voice Library (`en` / `zh` isolated)** | [library/voices/README.md](library/voices/README.md) | Never fabricates voice archetypes from model prior; strictly isolates voices by `language` (`en` vs. `zh`). Ships with `V-candid-product-en` (Candid Product Voice, sampled from Basecamp, Linear, Stripe & Marketing Examples); existing brand guidelines always win. |
+| **Bilingual Search, `--lang` Routing & Atomic Updates** | [scripts/library.py](scripts/library.py) · [references/learning.md](references/learning.md) | CJK bi-gram natural-language search, `--lang en|zh` filtering with automatic `preferred_markdown_path` card routing (`cases/en/` vs. `cases/`), EPUB locator support, reverse `linked_case_ids` on `get`, atomic `apply-patch`, and `feedback add`. |
 | **On-Demand Visual Handoff** | [references/writing.md](references/writing.md) §3 | Pure text tasks stay lean; when pairing with [`art-direction-learning`](https://github.com/XavierCrea/art-direction-learning), attaches a 3-point brief covering copy-visual division of labor, in-image vs. caption limits, and hard terms. |
 
 ### 2. Flat Repository Layout (Clone Straight Into Skills)
 
 ```text
 copywriting-learning/
-├── SKILL.md                   # Skill entry point & on-demand triage (v1.5.1)
+├── SKILL.md                   # Skill entry point, triage & bilingual --lang routing (v1.5.2)
 ├── references/                # Lean on-demand guides
-│   ├── writing.md             # 6-Genre Firewall, VoC, symptom routing, handoff & native option
+│   ├── writing.md             # 6-Genre Firewall, VoC, bilingual routing, handoff & native option
 │   ├── copy-qa-gate.md        # QA-1–QA-5 gate, buyer-misread check & 12 presets
 │   ├── learning.md            # Book/case ingestion & feedback recording guide
 │   ├── knowledge-contract.md  # Schema, evidence basis & patch contract
 │   └── source-guide.md        # Source verification & citation limits
-├── library/                   # Bilingual searchable library (catalog.json r13)
-│   ├── catalog.json           # 26 sources · 31 methods · 54 cases · 1 feedback
-│   ├── cases/ & cases/en/     # 54 bilingual case pairs (108 cards)
-│   └── voices/                # Empirical voice schema & template (populated from real samples)
+├── library/                   # Bilingual searchable library (catalog.json r16)
+│   ├── catalog.json           # 41 sources · 35 methods · 58 cases · 1 feedback
+│   ├── cases/ & cases/en/     # 58 bilingual case pairs (116 cards)
+│   └── voices/                # Empirical language-isolated voices (V-candid-product-en)
 ├── scripts/
-│   ├── library.py             # Bilingual CJK bi-gram search, batch get, atomic patch & validate
+│   ├── library.py             # Bilingual search (--lang en|zh), batch get, atomic patch & validate
 │   └── qa_check.py            # Zero-dependency exact-boundary QA checker (12 presets)
 ├── tests/                     # Regression tests for qa_check.py boundary & term matching
 ├── docs/                      # Full showcase walkthroughs (KOVA 64 & B2B Trade-Show)
@@ -110,12 +110,13 @@ copywriting-learning/
 
 ---
 
-## Inside the Library (`catalog.json` `r13`)
+## Inside the Library (`catalog.json` `r16`)
 
-Every record separates **`book_canon`**, **`benchmark_study`**, **`co_dissected_teardown`**, and **`task_feedback`**, preserving exact edition/page locators, observed craft, transfer limits, and modern `QA-1`–`QA-5` guardrails:
+Every record separates **`book_canon`**, **`benchmark_study`**, **`co_dissected_teardown`**, and **`task_feedback`**, preserving exact edition/page or EPUB chapter locators, observed craft, transfer limits, and modern `QA-1`–`QA-5` guardrails:
 
-| Source Group (`learning_origin`) | Verified Books, Studies & Teardowns (`26` total) | Methods (`31`) & Bilingual Cases (`54` pairs = `108` cards) |
+| Source Group (`learning_origin`) | Verified Books, Studies & Teardowns (`41` total) | Methods (`35`) & Bilingual Cases (`58` pairs = `116` cards) |
 | :--- | :--- | :--- |
+| **Harry Dry, *Marketing Examples*** (`benchmark_study`) | 11 verified live pages & 16 embedded graphics (17 tips, conversion copy, adjectives, 8 rhetorical devices, 5 cold-email breakdowns, conversational guide, Design Academy VoC) | Net-new `M-032`–`M-035` · `4` bilingual cases (sentence-level anti-fluff rewrites, 8 rhetorical devices, 4 B2B cold-email patterns, conversational copy & VoC capture) |
 | **Eugene M. Schwartz, *Breakthrough Advertising*** (`book_canon`) | 2004 Boardroom reissue verified (Ch. 1–14 & Epilogue complete; ~2 missing end-of-intro pages & index noted honestly as `partial_review`) | Net-new `M-028`–`M-031` + upgraded `M-005`/`006`/`009`/`012`/`019` · `4` high-density thematic bilingual cards (Awareness & Postum revival, Market Sophistication & mechanism shift, Gradualization/Redefinition/Collier price cuts, Format Camouflage/Understatement/Architecture) |
 | **Joseph Sugarman, *The Adweek Copywriting Handbook*** (`book_canon`) | Slippery slide, buyer question sequence, early objection handling, single-model focus, tangible selection details | `M-001`–`M-006`, `M-016`–`M-019`, `M-022`–`M-023` · `13` bilingual cases (Fireball, DC-10, Magic Stat, Swiss Army watch, Grapefruit, Scale inquiry, etc.) |
 | **David Ogilvy, *Ogilvy on Advertising*** (`book_canon`) | Specific quality detail, positioning continuity, useful-information ads, recalculable ROI math, service proof, challenger positioning | `M-008`–`M-015` · `7` bilingual cases (Rolls-Royce, Dove, Rinso, Shell fleet oil, Wallachs, Shell pipeline, Avis) |
@@ -148,17 +149,17 @@ All bundled scripts (`library.py`, `qa_check.py`) run on Python 3.9+ standard li
 Run from the skill root (where `SKILL.md` lives):
 
 ```bash
-# 1. Bilingual natural-language search (--brief saves context; supports --kind / --channel / --origin)
-python3 scripts/library.py search "market sophistication new mechanism" --brief --limit 3
-python3 scripts/library.py search "冷流量广告没人看" --brief --limit 3
+# 1. Bilingual natural-language search (--brief saves context; --lang en|zh routes cards & voices)
+python3 scripts/library.py search "market sophistication new mechanism" --lang en --brief --limit 3
+python3 scripts/library.py search "candid no fluff" --kind voices --lang en --brief
 
 # 2. Fetch methods (auto-includes linked_case_ids) and cases together
-python3 scripts/library.py get M-028 M-029 C-schwartz-sophistication-and-mechanism-shift
+python3 scripts/library.py get M-034 C-me-b2b-cold-email-patterns --lang en
 
 # 3. Run objective offline QA checks (12 presets: brand_ad, outdoor_short, meta_primary, editorial_long, video_hook, pdp_section, cold_email, ...)
 python3 scripts/qa_check.py --file draft.txt --preset brand_ad
 
-# 4. Validate catalog integrity, file links, and all 54 English translation fingerprints
+# 4. Validate catalog integrity, file links, and all 58 English translation fingerprints
 python3 scripts/library.py validate --check-files
 python3 tools/check_translations.py
 ```

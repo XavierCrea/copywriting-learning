@@ -53,6 +53,13 @@ Evidence status: Effectiveness unknown.
 
 Concrete nouns establish scope; active verbs make responsibility visible. Keep the action and its evidence adjacent. Complete the brackets only from confirmed facts; fluent reassurance cannot establish that a remedy occurred.
 
+## Verified original English quotations
+
+- **Core diagnosis (Ch. 26):** “This ad had a major flaw. The entire first part was missing.”
+- **Unresolved objection critique (Ch. 26):** “They picked Pete Conrad to act as spokesman in an advertisement to address the public’s concern. But instead of raising the objections of the plane crashes and then resolving the problem with the excellent copy that was written, the objection was totally ignored.”
+
+*English original edition:* Joseph Sugarman, *The Adweek Copywriting Handbook*, John Wiley & Sons (2007), EPUB (ISBN 978-0-470-05124-5), Ch. 26 (verified 2026-12-04).
+
 ## Sources
 
 - Joseph Sugarman, *The Adweek Copywriting Handbook*, Chinese translation published by CITIC Press, first edition September 2011, second printing November 2011; printed pp. 206–209; source PDF pp. 218–221. Page references are to this Chinese edition.

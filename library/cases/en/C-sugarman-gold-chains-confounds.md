@@ -53,6 +53,12 @@ Evidence status: Results are reported or relayed by the source; not independentl
 
 *Nearly* leaves room for a turn; *then* makes the discovery carry the change. Complete the story with a real evaluation, not an invented team experience. The turn should explain customer value rather than merely reveal the narrator's inconsistency.
 
+## Verified original English quotations
+
+- **Timing confound acknowledgment (Ch. 33):** “When we placed it in our catalog, prices for gold were pretty low. Right after the ad appeared, the price of gold skyrocketed, the response grew like crazy and we sold out. So it proved to be quite a successful ad, too—but probably due to the serendipity of our timing.”
+
+*English original edition:* Joseph Sugarman, *The Adweek Copywriting Handbook*, John Wiley & Sons (2007), EPUB (ISBN 978-0-470-05124-5), Ch. 33 (*Gold Space Chains*, verified 2026-12-04).
+
 ## Sources
 
 - Joseph Sugarman, *The Adweek Copywriting Handbook*, Chinese translation published by CITIC Press, first edition September 2011, second printing November 2011; printed pp. 111–112, 233–236; source PDF pp. 123–124, 245–248. Page references are to this Chinese edition.

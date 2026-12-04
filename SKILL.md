@@ -5,7 +5,7 @@ description: >-
   基于真实事实、体裁边界与可追溯案例撰写、改写或评审广告、社媒图文、短视频脚本、详情页、落地页、营销邮件和客户回复。从书籍、案例与实战反馈中沉淀可复用的写法。
 metadata:
   display_name: Copywriting · 实证文案研究与案例学习
-  version: "1.5.1"
+  version: "1.5.2"
 ---
 
 # 实证文案研究与案例学习 (Evidence-Based Copywriting & Case Learning)
@@ -17,8 +17,9 @@ metadata:
 ## 资料入口与检索工具 (Library & CLI)
 
 - 位置见 [library-location.json](references/library-location.json)；用户本轮指定的资料库优先。默认库不可读时说明实际缺口。（Windows 无 `python3` 时改用 `python`。）
-- 检索：`python3 scripts/library.py search "写作困境或口语句" --brief --limit 3`（支持中英文自然口语 CJK bi-gram 与轻量同义词；常规检索加 `--brief --limit 3` 最省上下文，`--verbose` 展开全量字段；若 [writing.md](references/writing.md) 症状表已给出明确 ID，可直接批量 `get`）。支持 `--kind`（含 `voices`）、`--channel`、`--origin`、`--status`、`--evidence-stage` 组合筛选。
-- 批量读取：`python3 scripts/library.py get M-005 C-shell-fleet-saving-calculation`（读取方法时自动附带 `linked_case_ids`；案例按需读 `markdown_path` / `markdown_path_en` 完整卡片）。命令路径相对本技能目录。
+- 检索：`python3 scripts/library.py search "写作困境或口语句" --brief --limit 3`（支持中英文自然口语 CJK bi-gram 与轻量同义词；常规检索加 `--brief --limit 3` 最省上下文，`--verbose` 展开全量字段；若 [writing.md](references/writing.md) 症状表已给出明确 ID，可直接批量 `get`）。支持 `--kind`（含 `voices`）、`--lang`（`en`/`zh`，自动过滤来源/母版语种并返回对应 `preferred_markdown_path`）、`--channel`、`--origin`、`--status`、`--evidence-stage` 组合筛选。
+- 批量读取：`python3 scripts/library.py get M-005 C-shell-fleet-saving-calculation --lang en`（读取方法时自动附带 `linked_case_ids`；案例按需读 `preferred_markdown_path` / `markdown_path` / `markdown_path_en` 完整卡片）。命令路径相对本技能目录。
+- **双语调用防串味规则**（详规见 [writing.md](references/writing.md)）：**写英文文案**时，方法全库通用，案例用 `--lang en`（读 `cases/en/` 一手英文原句卡），语感只用 `--kind voices --lang en`；**写中文文案借说服结构**时，方法与案例不限 `--lang`（读 `cases/` 中文卡，只借结构不抄英文句式）；**写中文文案找中文原生表达**时，用 `--lang zh`（仅命中中文原生案例与中文母版，无母版时不硬套英文母版）。
 - 盘点与核验：`summary` 查看资料量与阅读范围；`validate --check-files` 核对记录、指纹与引用完整性，并报告孤儿方法提示。
 - 写入与反馈：学习记录按 [学习与更新](references/learning.md) 准备补丁，用户确认后用 `apply-patch` 原子入库（保留最近 5 个回滚快照）；单次项目反馈可用 `python3 scripts/library.py feedback add ...` 登记。
 - 实际打开对应记录及必要原始页后，才能说明使用了该方法或读过该来源。文件已保存不表示整本已读。新增或改动记录时读取 [知识记录约定](references/knowledge-contract.md)。

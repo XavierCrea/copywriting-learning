@@ -26,6 +26,12 @@ Bly also gives different jobs to the letter, booklet, and reply card. A booklet 
 
 The opening refers to a question the buyer actually asked in the exercise. *Footprint* and *side clearance* tell the reader what they can find in the drawing. The closing gives the reader one choice to report. Drafts built from an incomplete brief should keep unsupported details out and show what to confirm first.
 
+## Verified original English quotations
+
+- **Letter vs. brochure division of labor (4th ed., Ch. 7):** “The heart of the package is the sales letter. Most of the selling is done in the letter; the brochure is used to highlight sales points, illustrate the product, and provide technical information not appropriate to a letter. There’s an old saying among direct-mail writers: ‘The letter sells; the brochure tells.’”
+
+*English original edition:* Robert W. Bly, *The Copywriter’s Handbook*, Fourth Edition (St. Martin’s Griffin, April 2020), EPUB (ISBN 978-1-250-23800-9), Ch. 7 (*Writing Direct Mail*, verified 2026-12-04).
+
 ## Fit and evidence
 
 Bly’s source examples are direct mail. The English exercise applies the division of labor to a trade-show email. Keep the relationship and the offer truthful. An attachment, reply, or real deadline must be available before a message promises it. The exercise has no measured results.

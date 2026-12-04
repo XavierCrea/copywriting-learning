@@ -61,6 +61,12 @@ Evidence status: Effectiveness unknown.
 
 These ask for experience without writing praise into the question. In the resulting English quote, keep specific nouns and conditions; do not polish away hesitation that changes the claim.
 
+## Verified original English quotations
+
+- **Social proof & selection-bias caveat (2021 ed., Ch. 4):** “As would be expected according to the principle of social proof, these testimonials from ‘average people like you and me’ make for quite effective advertising campaigns. They have always included a relatively subtle kind of distortion: we hear only from those who like the product; as a result, we get an acutely biased picture of the amount of social support for it.”
+
+*English original edition:* Robert B. Cialdini, *Influence, New and Expanded*, Harper Business (2021), EPUB, Ch. 4 (*Social Proof*, verified 2026-12-04).
+
 ## Sources
 
 - Robert B. Cialdini, *Influence*, Chinese edition, China Renmin University Press, first edition and first printing May 2006; printed pp. 200–202, 349–351; source PDF pp. 215–217, 364–366. Page references are to this Chinese edition.

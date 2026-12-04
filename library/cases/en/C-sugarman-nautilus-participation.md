@@ -51,6 +51,13 @@ Evidence status: Results are reported or relayed by the source; not independentl
 
 Two action verbs connect effort to a useful output. Use the stated number only if there really are three questions and the selector can support its recommendation. Avoid promising a discount whose conditions are hidden in the activity.
 
+## Verified original English quotations
+
+- **Constraint behind the stunt (Ch. 35):** “Imagine writing an ad with dozens of misspelled words and bad grammar and running it in the Wall Street Journal. ... ‘If it had to be advertised, it had to be at the full retail price,’ was the directive from the barter company representative who called me on the phone.”
+- **Offer & observed engagement (Ch. 35):** “Take advantage of this unique opportunity to own one of the finest pieces of exercise equiptment at the lowest possible cost for just being able to count our mispelled words.” / “There were exactly 25 misspelled words, but on average most people found around 20 of them.”
+
+*English original edition:* Joseph Sugarman, *The Adweek Copywriting Handbook*, John Wiley & Sons (2007), EPUB (ISBN 978-0-470-05124-5), Ch. 35 (*Nautilus Spelling Sale*, verified 2026-12-04).
+
 ## Sources
 
 - Joseph Sugarman, *The Adweek Copywriting Handbook*, Chinese translation published by CITIC Press, first edition September 2011, second printing November 2011; printed pp. 241–244; source PDF pp. 253–256. Page references are to this Chinese edition.
