@@ -1,0 +1,13 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+
+# Advisory locks created by local catalog updates
+library/.catalog.json.*
+**/history/.library.lock
+
+# Local runtime rollback snapshots (kept locally, excluded from Git history)
+library/history/*.json
+!library/history/.gitkeep

@@ -1,0 +1,272 @@
+{
+  "C-avis-service-positioning": {
+    "english_sha256": "c615ba50470a2436e490eaf52dc3c1016706b861d1b91ff7c6cbd7a776061a14",
+    "source_sha256": "ae83f80be5f1cf87fe3ea4b72caf947dccb9dc17d547e71659892130cd0657c6",
+    "source_version": 3
+  },
+  "C-bly-blackmer-application-fit": {
+    "english_sha256": "1a6480a353efaffe9965bad5e6bf49220b4ca3b43089a076305ed9783f11af92",
+    "source_sha256": "a863b9e33528a4415aa9c682f55b1bc83eeaa4d93fb01129f32cfcceb04825d5",
+    "source_version": 1
+  },
+  "C-bly-headlines-filter-readers": {
+    "english_sha256": "bb96de0af147a8d31be91f9a4032e6254d6f14916f9fa47447178e02d559301f",
+    "source_sha256": "686700d2c4bbd7a3c034d1d0046cdf556f5f97642a0fc54b0582edc11c00c02a",
+    "source_version": 1
+  },
+  "C-bly-sales-letter-brochure-reply": {
+    "english_sha256": "4e86337c15416890b0d4644cfc2bdbb1d2742385efbc9dfa98c1e3a847dc548a",
+    "source_sha256": "deb6e45b7f4dafb9cc662132be0769360468bb47c93b48ed0a3c59a0edab2b4e",
+    "source_version": 1
+  },
+  "C-bly-stock-shipment-implied-claim": {
+    "english_sha256": "f91cc930cfabe824d18d1bf3f481ce7f76b0e65754c150c6a5c8a37e8e65e6f8",
+    "source_sha256": "d772055dc50256d900bd6dbfa755b4c4c336f47a7a5027923a1e4bee6cc81204",
+    "source_version": 1
+  },
+  "C-cialdini-beef-supply-notice": {
+    "english_sha256": "f96ef09565d072b216b859e134d3d30acc1e8854fa737315f9c0e6c503360271",
+    "source_sha256": "f1908b03b1ef680f60b0477a1928f7d61467872c94b20a1b2e6c3e9ee4a994e0",
+    "source_version": 3
+  },
+  "C-cialdini-car-quote-changed": {
+    "english_sha256": "33e6a1f65a8d3ee9979bd9370b43ae5893de9f77ea26d87140797f0c5b1662f7",
+    "source_sha256": "d849638ed4e66866ace77a31fd58b9e3a5ddd5048c5fa82d73e7eeae5ddb843b",
+    "source_version": 3
+  },
+  "C-cialdini-cookie-availability": {
+    "english_sha256": "35d47e9db86c598504c5a241fac1f1d57f4eae697205a2a2b9d5581e5ad4fb87",
+    "source_sha256": "25d017f3bcef205a4495bf520c32a4e8a5cc862f9391db21f322b77977755a58",
+    "source_version": 3
+  },
+  "C-cialdini-samples-and-gifts": {
+    "english_sha256": "5075dc6b0a468949a9740c874453c9350dca2b520be785ee0c179b52e3138a1f",
+    "source_sha256": "084f5afa7f6cd53d6bdea54c289ff411512f92ef64cb8b9037a9d03da8104652",
+    "source_version": 3
+  },
+  "C-cialdini-sanka-authority": {
+    "english_sha256": "b0cacb5bd2a4894565617f67da216dc75a398bd2c7fbe92594500136f3fcf626",
+    "source_sha256": "45dc5c01bf96a2ef1362900e3136218e94a1820087ea252a6a3cdb2816cf5b87",
+    "source_version": 3
+  },
+  "C-cialdini-scripted-testimonials": {
+    "english_sha256": "ea6db3a49561e51bc8d9d35685efd917ad9be0e01a033f9866ffeddf734ce71a",
+    "source_sha256": "1b1c648de9b58bbdb483f4bee63d6f478406f65f15688b5b565b6d608d137284",
+    "source_version": 3
+  },
+  "C-dc10-objection-rewrite": {
+    "english_sha256": "e092ac5fdc15d9ca936c335678268b1c3a5a22ca77a5a4181d4777043ea831fe",
+    "source_sha256": "00ef7b790451926d188946ecf6ebab8faa118064a531005a1f7442bf46567b34",
+    "source_version": 3
+  },
+  "C-dove-positioning-continuity": {
+    "english_sha256": "e6a17f32b905b0d72d6c6a5d92dae76fa58b54f0a41c4a84cd5427e63614e52d",
+    "source_sha256": "40635acc33ea88ed1a7b383542fc303060be2df4fd272bdda99a724f88f54b21",
+    "source_version": 4
+  },
+  "C-fireball-question-sequence": {
+    "english_sha256": "e3f94b5bf2bb8c2f997896fb44b6057be611a9c2c2d728a3a37b0b4626ee47e4",
+    "source_sha256": "5828fbbf5c35002b515e9c1486f0577ab70ba86f51ba528d9ac61f842355b742",
+    "source_version": 3
+  },
+  "C-rinso-useful-information-strategy": {
+    "english_sha256": "5f36282d8ef828a8be2fe625fc1770a75d3e1a1a11c429d52621fd3dc1cc367c",
+    "source_sha256": "c3c057e7a41e3a765b2541f7c6c8a9ecb70842bc905a0e4162c3f84a392881a5",
+    "source_version": 4
+  },
+  "C-rolls-royce-specific-detail": {
+    "english_sha256": "9aa7f6f526228c8a545cc416bc5c02c9f1ba5a768380992774123ba175225334",
+    "source_sha256": "84b468f5bb471e37dc4e66c07c42164c49efd337fe1f6be9e798257cb34d058b",
+    "source_version": 4
+  },
+  "C-scale-editing-exercise": {
+    "english_sha256": "e9bc4262954986637ae99008ba54b04c24a8967b8293ace4eaaa665148695487",
+    "source_sha256": "6e0896ff79b3076ee2dc154550d77b69b9eb44d3646029e8a4b747babfcb3a63",
+    "source_version": 3
+  },
+  "C-schwartz-awareness-and-postum-entry": {
+    "english_sha256": "b42705a312c95bffece124afeb5e6508d2a9e5661930f3a64f10a512d9c94d6f",
+    "source_sha256": "d206a99fe9507a26b6190a0ca9d4c506bf445a10e8e31cd0774b63c97d4968e0",
+    "source_version": 1
+  },
+  "C-schwartz-camouflage-and-ad-architecture": {
+    "english_sha256": "7f4e9d65ce7dc595f6d566dec5655296927e902eb1802dec9ca8a0ce3b72b40e",
+    "source_sha256": "f7a7b5f2c2768473f2a2bb05b07c6f9fb2cd7a31b68a0bb5918015ea5edf723e",
+    "source_version": 1
+  },
+  "C-schwartz-gradualization-and-redefinition": {
+    "english_sha256": "ccfe2b0ba092a80f96c71e19999a23ce6d96133720443d44c7e31fa8c0b37acd",
+    "source_sha256": "e10602a7418a4d90e29256ec67c8e97abdca1005b455b732c88c2811f28b1065",
+    "source_version": 1
+  },
+  "C-schwartz-sophistication-and-mechanism-shift": {
+    "english_sha256": "3e785f4d96d9f93f8c653e14bef99669ff3b194846b06cc5f1f5e49635b30cc7",
+    "source_sha256": "0a38ee0daaf1c905fa8da6caf4342a71e04f37231326fcf362c2d0dcb13c2750",
+    "source_version": 1
+  },
+  "C-shell-fleet-saving-calculation": {
+    "english_sha256": "8b4c9e9b0ac8e183aa33211a8cf8fedd5ebe4fafa5ea2ab066ed4a89ef902d97",
+    "source_sha256": "604d9a4d199842e71e9db28d1c3776c9bd74a8acc5df7f964cc46ba8085f92bf",
+    "source_version": 3
+  },
+  "C-shell-pipeline-objection": {
+    "english_sha256": "21174c2c055265bf30320e300e5d65ab24d8cf05b8b6205a222d007de02b19a7",
+    "source_sha256": "8429d6165570b51518fbd4856b206415c82b79875449b6015fa2c496153646f2",
+    "source_version": 3
+  },
+  "C-sugarman-1976-commemorative-jewelry": {
+    "english_sha256": "3d15adf7109407301725e77c2a0d7317242ee115aebbbdefd56b7285b2afb063",
+    "source_sha256": "a1f92f5dcec6dfc201a912d6c83bcb34a704b60e3ab17c87660f0496937fcb20",
+    "source_version": 3
+  },
+  "C-sugarman-apf-clock-calculator": {
+    "english_sha256": "0a2d92d25fd15e3bc56e0534f7179cfae4b605436e7ef76660ea0c4e392d287d",
+    "source_sha256": "c491e85e1a87e28d368ff8603cb0b010724df673737ffdcbe09a6657d3323799",
+    "source_version": 3
+  },
+  "C-sugarman-gold-chains-confounds": {
+    "english_sha256": "b928e6e5e807fb1d113771140fa638ba1c1d373b965d3a547e94eecf0e2f0cc6",
+    "source_sha256": "5a7071d232017ad84340b8463e8cb5e5a0066f90a0c3f85fb4482b844f77cfa1",
+    "source_version": 3
+  },
+  "C-sugarman-grapefruit-origin-offer": {
+    "english_sha256": "863f5b359fcbe5c48c39ac61eccf65658204ec0061f191c847203e64a502f1de",
+    "source_sha256": "bc968c866b51ad83bd1bf7dfb0ca9b4ccfbe1ba642e71e8a6e55d9fec2190dcd",
+    "source_version": 3
+  },
+  "C-sugarman-magicstat-objection-sequence": {
+    "english_sha256": "73ced65befd4317c7a10cbe8c2019ef0a61943f99a32a4fee88848f4ba938698",
+    "source_sha256": "c9d9717b4ae5b71cf4be35c8a8cc7739f30b0f9b03c9e17afe4a27a97aca12fb",
+    "source_version": 3
+  },
+  "C-sugarman-mail-order-mansion": {
+    "english_sha256": "1407f2e3758fa4bf7a4d7767ca2f8540f37ba36a3161119d0d7447dab73bea7f",
+    "source_sha256": "d0c831efed2850826512a36cbda82ece63ad01aadcb365470b22bf1c2a178613",
+    "source_version": 3
+  },
+  "C-sugarman-nautilus-participation": {
+    "english_sha256": "9cde5c3f52f0b3d55c1b277865f3078ccf3a2ca0dbf566e9599447e84c214d2e",
+    "source_sha256": "a7418779e55c4f1a384c06477cfc5db3f8fb4fda3da94cfda199b7268b79adfb",
+    "source_version": 3
+  },
+  "C-sugarman-precor-fiction-boundary": {
+    "english_sha256": "c63faf791e0ca6984f859ac35688b55045ee6e50c29a05b8a718cac4972b86f5",
+    "source_sha256": "76972eaafcfbc0930a09dda124a6390a5e9e55369d7c610350b4303eb62937c4",
+    "source_version": 3
+  },
+  "C-sugarman-scale-buyer-questions": {
+    "english_sha256": "cd95cf4a5edba308b4aa4039df56c76b37fbe89a30e4b1183b78c8dd06fc78cd",
+    "source_sha256": "73f04b03f5ba5686a8ccbd600fcf9d92505221231859e8f64ac23e759dfc4f66",
+    "source_version": 3
+  },
+  "C-sugarman-swatch-choice-context": {
+    "english_sha256": "0c39022d50d700655585c833c53f9e5bfc673df128fced1107904238763c27f3",
+    "source_sha256": "09d452fe1be8443c6c1149b93c9517d8eb9daf5149f88470d5273b6cccfc58d8",
+    "source_version": 3
+  },
+  "C-vgc-a-poetic-masterpiece": {
+    "english_sha256": "89dd4308f1f3ddec28d6e97e29fd1c476a9cd5f98b37fd99f4d04c7b3870b572",
+    "source_sha256": "9a31abc1a83aa1bc4f79e6156765c5faa4e7f9ef0faae58e577eb35e99c1e0b0",
+    "source_version": 2
+  },
+  "C-vgc-artificial-writing": {
+    "english_sha256": "aa048dd48c5beeeb260839e5b95e114286662237d88868cdff54311f8d7c9540",
+    "source_sha256": "5d212cfc4dbcf3d0357ba2919b884f3389c5cec3ccc25a7e9a06e7ca3ef3ffad",
+    "source_version": 2
+  },
+  "C-vgc-benefits": {
+    "english_sha256": "a82a297958ce18dcc2fe489489ea58259a43705ba9714625c73bdbfdf369fb27",
+    "source_sha256": "7eb1160155a9dd0b0896084d0993b44145036910252759c7f7ecfeb771bbed8f",
+    "source_version": 2
+  },
+  "C-vgc-good-copywriting-practice": {
+    "english_sha256": "6f058585df1fe8cb7bcef85de1dd2de4ee746b4f308211facab64d87191bba2b",
+    "source_sha256": "c9d19aaf672560f09e7c17cc8aa0c7951c7ea0328dd987cb59fa5d42a060b5b5",
+    "source_version": 2
+  },
+  "C-vgc-horrible-horrible-copy": {
+    "english_sha256": "23d292bf4f5c1eb6394171d92b10dce6814cdaa1490b1055b07d1062179097c5",
+    "source_sha256": "23cc4e8d81471c68f39d754bc29b77f3f3dc85b33d2d280a0dca331151079289",
+    "source_version": 2
+  },
+  "C-vgc-love": {
+    "english_sha256": "be6b5f5dca57312c3e34fd552b0e894ba1756a9bf09e4adee009e1ed1b918790",
+    "source_sha256": "3bbfe905048d237901fb656fd469b2dced2061a277b33c52a6f69ee78c28e697",
+    "source_version": 2
+  },
+  "C-vgc-meeting-your-firstborn-child": {
+    "english_sha256": "937143d62ac1837e536f729af05dcd199fb10f8073a1ff359bd549748e824766",
+    "source_sha256": "7d1cf96f1cc6f3632b37db62c046332a8eeb8ad0122ac909d27aa33b89df5d33",
+    "source_version": 2
+  },
+  "C-vgc-not-doing-your-job": {
+    "english_sha256": "6038e142b75d8b4538204ad47ad90a9c4e3b4e6447ba759bc0327d87cd3a5d80",
+    "source_sha256": "ecaac094f3d00a5f9659fecb658f932cf72350efb788016b52f1c261e38f872b",
+    "source_version": 2
+  },
+  "C-vgc-noticing": {
+    "english_sha256": "e0809eb824793365b0225c7e46b6433a30276ecaab40d79e9f740165ab26491a",
+    "source_sha256": "7eeacc6b617d4265abcf9c2bba59a644bcc8d86e8611cd1d14213f55c073e6c1",
+    "source_version": 2
+  },
+  "C-vgc-one-of-the-best-copywriting-exercises": {
+    "english_sha256": "69e56a449819cd56f24941b8661194d0543c421a17217956d94bbdcb77f671df",
+    "source_sha256": "edf10cc55c072c53203428d5a7505583bc997f0d8e79829bb4e2420a3e56fac6",
+    "source_version": 3
+  },
+  "C-vgc-persona": {
+    "english_sha256": "5116689c6ca1da6a0241cd03bf360e69b910c3e6f1e4ba5200ba10b7eef289f7",
+    "source_sha256": "475ea57b71e8ed5c9e779668391286991977173f69d40116ce40e06d7ea52860",
+    "source_version": 2
+  },
+  "C-vgc-predicting-the-success-of-an-ad-campaign": {
+    "english_sha256": "657dec5efa8bb4a063653d8c3b7df53ad8aa8582405325ffd457f0124da65e1e",
+    "source_sha256": "95f643fa50d8bc8ce87d24115a9ff9d3fa782c42f44121814538fa3128925903",
+    "source_version": 2
+  },
+  "C-vgc-robbing-and-writing": {
+    "english_sha256": "892d985efa4c577cb26b518d089a6deeb23bc5a0086d324a135331866648b589",
+    "source_sha256": "6752fd96573fb6bd464fc32e5320f2c08d4d94877d240136bddfbe95666d4c9c",
+    "source_version": 2
+  },
+  "C-vgc-showing-vs-telling": {
+    "english_sha256": "a3ea7c7ea147d814c6faf128815e9cb03ab00fafc1a49c81accef56e920e1b06",
+    "source_sha256": "0698c719b85df8d39ae46f5e49cc9bd791b47a0868e28e862b868099929ea455",
+    "source_version": 2
+  },
+  "C-vgc-vignettes": {
+    "english_sha256": "f0c749230189c6a29d71be3d1b3302e32e072edf49d9b5c7fc0630877db95984",
+    "source_sha256": "68b4fae902d01ee7343b7fdadc6652d3ee5cc68a8d08822211e173176a591337",
+    "source_version": 2
+  },
+  "C-vgc-writing-better-dialogue": {
+    "english_sha256": "714088c7d07d91d242b70aeeb400d4133aeadd7f1a27e027db4a9e3d040453c8",
+    "source_sha256": "a7418c38681c3a14b866cb1ecf8cd90cd7ff4321110973a6fa6b048376940284",
+    "source_version": 2
+  },
+  "C-vgc-writing-immersive-stories": {
+    "english_sha256": "7aca96b544600bae637b1fe304e12d53a7cd388b03f5fdf911e4015913858632",
+    "source_sha256": "3edaf624ce3cfbe91b7c8fcb6ed1bffaece54c1394c1b9ba93a519c98671dd5f",
+    "source_version": 2
+  },
+  "C-vgc-writing-slow": {
+    "english_sha256": "782af1a68a5f1bc22186fef68671f66d60b0711b475918cc05d633097432813a",
+    "source_sha256": "a62fcb9f921cbc0176732e57264728547ff5df59e10332cda9466d5aa2f35360",
+    "source_version": 2
+  },
+  "C-wallachs-service-evidence": {
+    "english_sha256": "4bd68af2b1d7185b4755e15193d722976f8303cc92cb3c7e32389c7e74757ac8",
+    "source_sha256": "af0fe7a3989f849cfa9f7ef323ae07817145c19c9a22cbcf6409ae3145fd9db1",
+    "source_version": 3
+  },
+  "C-xiaomi-su7-2026-capri-blue-billboard-copy": {
+    "english_sha256": "320ea08846bff9364132fda25975b7d1bf7e430e68dcdac0657f3c432fa9f034",
+    "source_sha256": "4150f9873ac00e40a3c7c135504f0dc50a23f8ddc057594bda10bff3c2326dad",
+    "source_version": 1
+  },
+  "C-zebra-saddle-creek-workflow-proof": {
+    "english_sha256": "eeb9d964d46266cc16b8e6eb7f5778b71e4fda7d514d7080f61aa759ba2dcc6c",
+    "source_sha256": "c74efb469a9dd04e7ff940582c28719b8728f25c1ee0ac1dca0332c8af2d827e",
+    "source_version": 3
+  }
+}

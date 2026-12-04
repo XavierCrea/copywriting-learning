@@ -1,0 +1,4 @@
+interface:
+  display_name: "Copywriting · 文案研究与案例学习"
+  short_description: "Write English copy from verified facts and relevant cases."
+  default_prompt: "Use $copywriting-learning to draft English copy for my audience and goal using the facts I provide."
