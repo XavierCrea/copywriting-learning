@@ -19,7 +19,7 @@ metadata:
 - 位置见 [library-location.json](references/library-location.json)；用户本轮指定的资料库优先。默认库不可读时说明实际缺口。（Windows 无 `python3` 时改用 `python`。）
 - 检索：`python3 scripts/library.py search "写作困境或口语句" --brief --limit 3`（支持中英文自然口语 CJK bi-gram 与轻量同义词；常规检索加 `--brief --limit 3` 最省上下文，`--verbose` 展开全量字段；若 [writing.md](references/writing.md) 症状表已给出明确 ID，可直接批量 `get`）。支持 `--kind`（含 `voices`）、`--lang`（`en`/`zh`，自动过滤来源/母版语种并返回对应 `preferred_markdown_path`）、`--channel`、`--origin`、`--status`、`--evidence-stage` 组合筛选。
 - 批量读取：`python3 scripts/library.py get M-005 C-shell-fleet-saving-calculation --lang en`（读取方法时自动附带 `linked_case_ids`；案例按需读 `preferred_markdown_path` / `markdown_path` / `markdown_path_en` 完整卡片）。命令路径相对本技能目录。
-- **双语调用防串味**：检索案例与声音母版时按目标语种分轨使用 `--lang`，三类场景细则见 [writing.md](references/writing.md) 第二节。
+- **双语调用防串味**：检索案例与声音母版时按目标语种分轨使用 `--lang`；同轮要中英双语时须中英分开独立跑、严禁互译或切口镜像，说明文字统一跟随用户提问语言（细则见 [writing.md](references/writing.md) 第二节）。
 - 盘点与核验：`summary` 查看资料量与阅读范围；`validate --check-files` 核对记录、指纹与引用完整性，并报告孤儿方法提示。
 - 写入与反馈：学习记录按 [学习与更新](references/learning.md) 准备补丁，用户确认后用 `apply-patch` 原子入库（保留最近 5 个回滚快照）；单次项目反馈可用 `python3 scripts/library.py feedback add ...` 登记。
 - 实际打开对应记录及必要原始页后，才能说明使用了该方法或读过该来源。文件已保存不表示整本已读。新增或改动记录时读取 [知识记录约定](references/knowledge-contract.md)。
