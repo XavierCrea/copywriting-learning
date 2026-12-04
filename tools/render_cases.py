@@ -129,33 +129,51 @@ def render_index(cases, sources):
 
 
 def main():
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--check", action="store_true", help="核对已生成的网页和资料库是否一致")
+    parser = argparse.ArgumentParser(
+        description="Render or check library/README.md index from catalog.json while treating hand-maintained Markdown case cards (cases/*.md and cases/en/*.md) as the single source of truth for case prose."
+    )
+    parser.add_argument("--check", action="store_true", help="核对案例目录索引、中文卡存在性与英文卡片指纹")
     args = parser.parse_args()
     data = json.loads((LIBRARY / "catalog.json").read_text(encoding="utf-8"))
     sources = {source["id"]: source for source in data["sources"]}
-    methods = {method["id"]: method for method in data["methods"]}
     cases = data["cases"]
-    generated = {LIBRARY / "README.md": render_index(cases, sources)}
+
+    missing_zh = []
+    expected_zh = set()
     for case in cases:
         if not re.fullmatch(r"[A-Za-z0-9]+(?:-[A-Za-z0-9]+)*", case["id"]):
             raise ValueError(f"案例编号不适合作为文件名：{case['id']}")
-        generated[LIBRARY / "cases" / f"{case['id']}.md"] = render_case(case, sources, methods)
+        card = LIBRARY / "cases" / f"{case['id']}.md"
+        expected_zh.add(card)
+        if not card.is_file():
+            missing_zh.append(card)
+    extra_zh = sorted(set((LIBRARY / "cases").glob("*.md")) - expected_zh)
+
+    readme_path = LIBRARY / "README.md"
+    index_text = render_index(cases, sources)
 
     if args.check:
         if check_translations(LIBRARY):
             return 1
-        stale = [path for path, content in generated.items() if not path.is_file() or path.read_text(encoding="utf-8") != content]
-        stale += sorted(set((LIBRARY / "cases").glob("*.md")) - generated.keys())
-        for path in stale:
+        errors = []
+        if not readme_path.is_file():
+            errors.append(readme_path)
+        else:
+            existing = readme_path.read_text(encoding="utf-8")
+            for case in cases:
+                if f"cases/{case['id']}.md" not in existing:
+                    errors.append(LIBRARY / "cases" / f"{case['id']}.md")
+        errors.extend(missing_zh)
+        errors.extend(extra_zh)
+        for path in errors:
             print(f"需核对：{path.relative_to(LIBRARY)}")
-        if stale:
+        if errors:
             return 1
-    else:
-        (LIBRARY / "cases").mkdir(exist_ok=True)
-        for path, content in generated.items():
-            path.write_text(content, encoding="utf-8")
-    print(f"案例目录及 {len(cases)} 个案例页已核对。" if args.check else f"已生成案例目录及 {len(cases)} 个案例页。")
+        print(f"案例目录索引与 {len(cases)} 组中英手写案例卡已核对（正文以 Markdown 为准）。")
+        return 0
+
+    readme_path.write_text(index_text, encoding="utf-8")
+    print(f"已刷新案例目录索引 library/README.md（共 {len(cases)} 组案例；保留手写 Markdown 正文不覆写）。")
     return 0
 
 

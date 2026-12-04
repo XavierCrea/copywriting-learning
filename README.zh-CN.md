@@ -1,6 +1,6 @@
 # copywriting-learning · 实证商业文案技能包
 
-[English README](README.md) · [实战一：同一产品 × 六大体裁](#实战一同一产品--六大体裁防火墙kova-64-电动磨豆机) · [实战二：B2B 展会客户跟进](#实战二b2b-客户沟通展会发完目录已读不回) · [技能架构与工作原理](#技能架构与工作原理) · [面向人群](#面向人群who-is-this-for) · [知识库全景](#知识库全景概览-catalogjson-r16) · [快速上手](#快速上手)
+[English README](README.md) · [实战一：同一产品 × 六大体裁](#实战一同一产品--六大体裁防火墙kova-64-电动磨豆机) · [实战二：B2B 展会客户跟进](#实战二b2b-客户沟通展会发完目录已读不回) · [技能架构与工作原理](#技能架构与工作原理) · [面向人群](#面向人群who-is-this-for) · [知识库全景](#知识库全景概览-catalogjson-r17) · [快速上手](#快速上手)
 
 ## 告别 AI 文案的“废话堆砌与体裁串味”：懂该说什么，更懂在不同载体该克制掉什么
 
@@ -10,7 +10,7 @@
 - **不让案例库把大模型“教成套路腔”**：面对方向未定的短标题、广告主标与视频前 3 秒钩子，刻意保留 1 个**由干净子代理在零技能上下文下盲产的「原生自由对照位」**。
 - **不拿重流程拖慢小改稿与常规新稿**：任务启动按轻重自动分流（局部微调 / 常规明确起稿 / 审稿诊断 / 按需升级查案例与盲产），客观门禁 `QA-1`–`QA-5` 盯紧会让买家买错东西的细节，不以个人风格偏好退稿。
 
-**v1.5.2 · `catalog.json` `r16` · 41 项核验信源 · 35 条可检索方法（`M-001`–`M-035`） · 58 组中英双语案例（116 份卡，经典书目补齐一手英文原句） · 1 套实证英文声音母版（`V-candid-product-en`） · `--lang en|zh` 双语分轨 · 六大体裁防火墙 · `qa_check.py`**
+**v1.5.3 · `catalog.json` `r17` · 41 项核验信源 · 35 条可检索方法（`M-001`–`M-035`） · 58 组中英双语案例（全量补齐渠道标签与经典书一手英文原句） · 1 套实证英文声音母版（`V-candid-product-en`） · `--lang en|zh` 双语分轨 · `qa_check.py`（工程单位大小写与正负号精确校验）**
 
 [浏览中文案例索引](library/README.md) · [English Case Index](library/README.en.md) · [写作指南与六大体裁](references/writing.md) · [客观验收门禁](references/copy-qa-gate.md) · [实证声音母版规范](library/voices/README.md) · [搭配 `art-direction-learning` 联动](https://github.com/XavierCrea/art-direction-learning)
 
@@ -49,7 +49,7 @@
 
 ### 1. 轻重按需分流 + 六大体裁防火墙
 
-`copywriting-learning v1.5.2` 拒绝替写作者提前做死决定，启动时先按任务轻重分流，只有遇到卡点、方向未定或整页重构时才升级调用案例库与干净子代理：
+`copywriting-learning v1.5.3` 拒绝替写作者提前做死决定，启动时先按任务轻重分流，只有遇到卡点、方向未定或整页重构时才升级调用案例库与干净子代理：
 
 ```mermaid
 flowchart LR
@@ -78,14 +78,14 @@ flowchart LR
 
 ```text
 copywriting-learning/
-├── SKILL.md                   # 技能主入口、按需分流与双语 --lang 路由（v1.5.2）
+├── SKILL.md                   # 技能主入口、按需分流与双语 --lang 路由（v1.5.3）
 ├── references/                # 按需加载指南（保持精简）
 │   ├── writing.md             # 六大体裁防火墙、VoC、双语路由、图文交接与原生对照位
 │   ├── copy-qa-gate.md        # QA-1–QA-5 客观验收红线、买家误解自检与 12 种渠道预设
 │   ├── learning.md            # 拆书、拆案与实战反馈入库指南
 │   ├── knowledge-contract.md  # Schema、证据分级与补丁格式规范
 │   └── source-guide.md        # 来源核验与引证边界
-├── library/                   # 双语可检索知识库（catalog.json r16）
+├── library/                   # 双语可检索知识库（catalog.json r17）
 │   ├── catalog.json           # 41 来源 · 35 方法 · 58 案例 · 1 反馈
 │   ├── cases/ & cases/en/     # 58 组（116 份）中英双语案例卡片
 │   └── voices/                # 实证声音母版（按语种分轨，含 V-candid-product-en）
@@ -110,7 +110,7 @@ copywriting-learning/
 
 ---
 
-## 知识库全景概览 (`catalog.json` `r16`)
+## 知识库全景概览 (`catalog.json` `r17`)
 
 全库通过 `learning_origin` 严格区分**经典原著典籍（`book_canon`）**、**外部实证与方法基准（`benchmark_study`）**、**实战共创拆解（`co_dissected_teardown`）**与**任务反馈（`task_feedback`）**，所有经典案例均区分原作观察、可迁移写法与现代 `QA-1`–`QA-5` 边界：
 

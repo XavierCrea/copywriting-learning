@@ -230,17 +230,12 @@ def infer_learning_origin(record, group, sources_by_id):
     return "benchmark_study"
 
 
-def infer_evidence_stage(record, group, feedback_by_id):
-    explicit = record.get("evidence_stage")
-    if isinstance(explicit, str) and explicit in EVIDENCE_STAGES:
-        return explicit
+def derived_evidence_stage(record, group, feedback_by_id):
     if group == "feedback":
         if record.get("verified") is True and record.get("evidence_type") == "market_result":
             return "field_validated"
         if record.get("verified") is True:
             return "user_endorsed"
-        return "source_verified"
-    if group == "voices":
         return "source_verified"
     vrefs = record.get("validation_refs", [])
     if isinstance(vrefs, list) and vrefs:
@@ -260,6 +255,11 @@ def infer_evidence_stage(record, group, feedback_by_id):
     if isinstance(oe, dict) and oe.get("verification_status") == "verified_market_result":
         return "field_validated"
     return "source_verified"
+
+
+def infer_evidence_stage(record, group, feedback_by_id):
+    # Derive evidence_stage from verified feedback / market-result evidence rather than trusting unbacked tags
+    return derived_evidence_stage(record, group, feedback_by_id)
 
 
 def infer_language(record, group, sources_by_id):
@@ -426,6 +426,14 @@ def validate(root, data, check_files):
                     pid not in feedback or feedback[pid].get("verified") is not True for pid in proof
                 ):
                     errors.append(rid + " 缺少已核验反馈，不能标为 validated")
+            explicit_stage = record.get("evidence_stage")
+            if explicit_stage in ("user_endorsed", "field_validated"):
+                actual_stage = derived_evidence_stage(record, group, feedback)
+                stage_rank = {"source_verified": 0, "user_endorsed": 1, "field_validated": 2}
+                if stage_rank[actual_stage] < stage_rank[explicit_stage]:
+                    errors.append(
+                        f"{rid} 缺少对应已核验市场/反馈证据（实际推导为 {actual_stage}），不能标为 {explicit_stage}"
+                    )
             if group == "cases":
                 method_ids = record.get("method_ids")
                 if method_ids is None:
@@ -482,6 +490,13 @@ def validate(root, data, check_files):
                         errors.append(f"voices.json 包含无效或重复 ID：{vid}")
                     else:
                         vseen.add(vid)
+                    if isinstance(v, dict) and v.get("evidence_stage") in ("user_endorsed", "field_validated"):
+                        v_actual = derived_evidence_stage(v, "voices", feedback)
+                        stage_rank = {"source_verified": 0, "user_endorsed": 1, "field_validated": 2}
+                        if stage_rank[v_actual] < stage_rank[v["evidence_stage"]]:
+                            errors.append(
+                                f"{vid} 缺少对应已核验反馈证据（实际推导为 {v_actual}），不能标为 {v['evidence_stage']}"
+                            )
                     if check_files and isinstance(v, dict) and has_text(v.get("markdown_path")):
                         vmd = (root / v["markdown_path"]).resolve()
                         if not vmd.is_relative_to(root) or not vmd.is_file():
@@ -695,6 +710,8 @@ def search_catalog(
             }
             if pref_md:
                 row["preferred_markdown_path"] = pref_md
+            if group == "cases":
+                row["has_verified_original_english"] = rec_lang == "en"
             if group == "methods":
                 row["linked_case_count"] = len(method_links.get(record["id"], []))
         else:
@@ -716,6 +733,8 @@ def search_catalog(
             }
             if pref_md:
                 row["preferred_markdown_path"] = pref_md
+            if group == "cases":
+                row["has_verified_original_english"] = rec_lang == "en"
             if group == "methods":
                 row["linked_case_ids"] = method_links.get(record["id"], [])
             if verbose:
@@ -769,6 +788,7 @@ def get_records(root, data, ids, lang_filter: str | None = None):
                 record["preferred_markdown_path"] = record["markdown_path_en"]
             elif record.get("markdown_path"):
                 record["preferred_markdown_path"] = record["markdown_path"]
+            record["has_verified_original_english"] = record["language"] == "en"
         results.append({"group": group, "record": record})
     return results[0] if len(ids) == 1 else {"records": results}
 
@@ -1049,8 +1069,9 @@ def main():
             verbose=args.verbose,
         )
         if res["total_matches"] == 0:
+            ch_hint = "（--channel 仅匹配已标注渠道标签的条目）" if args.channel else ""
             print(
-                f"[hint] 未命中「{args.query}」：可尝试换更短的核心症状词（如 异议/报价/首屏/精简/邮件），或放宽 --channel/--origin 过滤。",
+                f"[hint] 未命中「{args.query}」{ch_hint}：可尝试换更短的核心症状词（如 异议/报价/首屏/精简/邮件），或放宽 --channel/--origin/--lang 过滤。",
                 file=sys.stderr,
             )
         emit({**context, **res})

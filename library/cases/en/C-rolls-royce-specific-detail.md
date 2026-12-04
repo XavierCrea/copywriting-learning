@@ -11,7 +11,7 @@
 - PDF p. 15 moves from a car photograph to the electric-clock sound headline, qualified at 60 mph, an engineering subheading, 13 numbered points, the historical $13,995 price, and dealer contact.
 - Point one attributes the observation to a technical editor of *The Motor* and mentions three silencers. Further ad claims include seven hours of engine running before installation, a final week of adjustment and 98 tests, stethoscope inspection, five primer coats, and nine finish coats.
 - Ownership details include design for owner-drivers, a length 18 inches shorter than large American cars, power assistance and automatic transmission, a three-year warranty, dealer and parts support, and a Bentley alternative.
-- On PDF p. 16, Ogilvy reports three weeks of research, 670 words of body copy, placement in two newspapers and a magazine, and $25,000 expenditure. He also recounts 500 defective cars later and ending the relationship. These are author accounts.
+- On PDF p. 16 (Chinese ed.) / Ch. 2 (English original), Ogilvy reports three weeks of research, 607 words of factual body copy (the 2013 Chinese edition prints 670), placement in two newspapers and a magazine, and $25,000 expenditure. He also recounts 500 defective cars later and ending the relationship. These are author accounts.
 
 ## How the writing works
 
@@ -49,7 +49,7 @@ Luxury is presented through use as well as status: driving, parking, warranty, a
 
 ## Reported results and evidence
 
-The pages document structure, creative process, and historical product claims, not sales lift, a conversion comparison, or ROI. Three weeks, 670 words, $25,000, and 500 defective cars are the author's account. Mercedes sales figures do not belong to this case.
+The pages document structure, creative process, and historical product claims, not sales lift, a conversion comparison, or ROI. Three weeks, 607 words (670 in the 2013 Chinese edition), $25,000, and 500 defective cars are the author's account. Mercedes sales figures do not belong to this case.
 
 Evidence status: Results are reported or relayed by the source; not independently verified.
 

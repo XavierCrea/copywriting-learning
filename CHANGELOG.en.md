@@ -2,6 +2,13 @@
 
 [简体中文](CHANGELOG.md)
 
+## v1.5.3
+
+- **Hardened engineering-unit matching in `scripts/qa_check.py`**: Numeric engineering quantities (`20mA`, `5mW`, `10mΩ`, `10V`) now enforce **case-sensitive units and sign boundaries** (`20MA` no longer passes `20mA`; `-10V`, `−10V`, and `输出-10V` no longer pass `10V`, while range expressions like `5-10V` and plain English phrases remain flexible); expanded `tests/test_qa_check.py` to 9 regression tests.
+- **Enforced evidence-stage integrity & verified-quote flags in `scripts/library.py`**: `validate()` now rejects unbacked `field_validated` / `user_endorsed` tags and `infer_evidence_stage()` derives stages strictly from verified feedback/market-result records; `get` and `search` now expose `has_verified_original_english` so readable English translations are clearly separated from verified original English quotations; added `tests/test_library.py` (4 regression tests).
+- **100% `channels` coverage (`catalog.json` `r17`) & single-source Markdown case prose**: Backfilled `channels` across all 50 legacy cases (58/58 covered, so `--channel email` now finds Bly's sales-letter case); scoped `tools/render_cases.py` to index rendering/verification only so hand-maintained Chinese Markdown case cards are never overwritten; reconciled Rolls-Royce body copy word count consistently to `607 words` across both Chinese and English cards.
+- **Resolved cross-file rule conflicts & redundancy**: Split [references/copy-qa-gate.md](references/copy-qa-gate.md) cleanly into blocking failures (`FAIL` / must fix) vs. human-review advisories (`WARN` / literal engineering usage allowed); aligned [references/writing.md](references/writing.md) visual handoff with B2B spec-card exceptions, centralized draft-count/subagent precedence in `SKILL.md`, and clarified `M-007` vs. `M-025` vs. `M-032`; replaced duplicated genre numbers with plain carrier names in [library/voices/V-candid-product-en.md](library/voices/V-candid-product-en.md).
+
 ## v1.5.2
 
 - **Added Harry Dry (*Marketing Examples*) copywriting & cold-email pack (`catalog.json` `r14`)**: Reviewed 11 live articles and 16 original embedded graphics; added 11 web sources (`S-me-*`), 4 methods (`M-032` sentence-level anti-fluff & eraser audit, `M-033` eight classical rhetorical devices for short headlines, `M-034` B2B cold email PPP / value-upfront / advice-email / 1-liner patterns, `M-035` single-question VoC capture & kitchen-table read-aloud check), and 4 bilingual case pairs (`C-me-*`).

@@ -81,6 +81,44 @@ class TestQaCheck(unittest.TestCase):
         self.assertFalse(res["fact_claims_verified"])
         self.assertIn("尚未核验", res["verdict"])
 
+    def test_engineering_unit_is_case_sensitive(self) -> None:
+        code_ma_bad, res_ma_bad = run_qa("Standby current is 20MA.", "--require", "20mA", "--strict")
+        self.assertEqual(code_ma_bad, 1)
+        self.assertEqual(res_ma_bad["status"], "FAIL")
+
+        code_ma_ok, res_ma_ok = run_qa("Standby current is 20mA.", "--require", "20mA", "--strict")
+        self.assertEqual(code_ma_ok, 0)
+        self.assertEqual(res_ma_ok["status"], "PASS")
+
+        code_mw_bad, _ = run_qa("Idle draw under 5MW.", "--require", "5mW", "--strict")
+        self.assertEqual(code_mw_bad, 1)
+
+        code_ohm_bad, _ = run_qa("Internal resistance 10MΩ.", "--require", "10mΩ", "--strict")
+        self.assertEqual(code_ohm_bad, 1)
+
+        code_ohm_ok, _ = run_qa("Internal resistance 10mΩ.", "--require", "10mΩ", "--strict")
+        self.assertEqual(code_ohm_ok, 0)
+
+    def test_signed_numeric_parameter_boundary(self) -> None:
+        for bad_text in ("Output: -10V", "Output: (−10V)", "输出-10V保护"):
+            code_bad, res_bad = run_qa(bad_text, "--require", "10V", "--strict")
+            self.assertEqual(code_bad, 1, msg=bad_text)
+            self.assertEqual(res_bad["status"], "FAIL", msg=bad_text)
+
+        code_range, _ = run_qa("Supports 5-10V input range.", "--require", "10V", "--strict")
+        self.assertEqual(code_range, 0)
+
+        code_neg_ok, _ = run_qa("Negative rail −10V regulated.", "--require=-10V", "--strict")
+        self.assertEqual(code_neg_ok, 0)
+
+        code_neg_bad, _ = run_qa("Positive rail 10V regulated.", "--require=-10V", "--strict")
+        self.assertEqual(code_neg_bad, 1)
+
+    def test_plain_english_require_remains_case_insensitive(self) -> None:
+        code, res = run_qa("Start a Free Trial with no card required.", "--require", "free trial", "--strict")
+        self.assertEqual(code, 0)
+        self.assertEqual(res["status"], "PASS")
+
 
 if __name__ == "__main__":
     unittest.main()

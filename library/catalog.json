@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": 16,
+  "revision": 17,
   "updated_at": "2026-12-04",
   "sources": [
     {
@@ -5070,7 +5070,7 @@
     {
       "id": "C-fireball-question-sequence",
       "kind": "case",
-      "version": 4,
+      "version": 5,
       "title": "Fireball 弹球机：跟随心动、说服自己和使用顾虑安排文案",
       "tags": [
         "信息顺序",
@@ -5184,12 +5184,17 @@
         ]
       },
       "learning_origin": "book_canon",
-      "language": "en"
+      "language": "en",
+      "channels": [
+        "ad_print",
+        "landing_page",
+        "pdp"
+      ]
     },
     {
       "id": "C-dc10-objection-rewrite",
       "kind": "case",
-      "version": 4,
+      "version": 5,
       "title": "DC-10 假设改稿：先回答读者真正担心的事，让专业证据有着落",
       "tags": [
         "异议",
@@ -5310,12 +5315,18 @@
         ]
       },
       "learning_origin": "book_canon",
-      "language": "en"
+      "language": "en",
+      "channels": [
+        "ad_print",
+        "brand_ad",
+        "editorial_long",
+        "landing_page"
+      ]
     },
     {
       "id": "C-scale-editing-exercise",
       "kind": "case",
-      "version": 4,
+      "version": 5,
       "title": "体重秤编辑练习：把喜悦提前，再压缩不承担任务的文字",
       "tags": [
         "精简",
@@ -5429,12 +5440,18 @@
         ]
       },
       "learning_origin": "book_canon",
-      "language": "en"
+      "language": "en",
+      "channels": [
+        "ad_print",
+        "landing_page",
+        "pdp",
+        "email"
+      ]
     },
     {
       "id": "C-rolls-royce-specific-detail",
       "kind": "case",
-      "version": 5,
+      "version": 6,
       "title": "劳斯莱斯：用可听见的品质细节，引出一套值得付高价的理由",
       "tags": [
         "劳斯莱斯",
@@ -5580,12 +5597,19 @@
         ]
       },
       "learning_origin": "book_canon",
-      "language": "en"
+      "language": "en",
+      "channels": [
+        "ad_print",
+        "brand_ad",
+        "headline",
+        "pdp",
+        "landing_page"
+      ]
     },
     {
       "id": "C-dove-positioning-continuity",
       "kind": "case",
-      "version": 5,
+      "version": 6,
       "title": "多芬：固定洗浴滋润的利益，让不同创意都把体验讲活",
       "tags": [
         "多芬",
@@ -5738,12 +5762,18 @@
         ]
       },
       "learning_origin": "book_canon",
-      "language": "en"
+      "language": "en",
+      "channels": [
+        "brand_ad",
+        "ad_print",
+        "ad_social",
+        "video_script"
+      ]
     },
     {
       "id": "C-rinso-useful-information-strategy",
       "kind": "case",
-      "version": 5,
+      "version": 6,
       "title": "林索：把广告做成可查用的去渍指南，同时检验它在强化什么利益",
       "tags": [
         "Rinso",
@@ -5895,12 +5925,17 @@
         ]
       },
       "learning_origin": "book_canon",
-      "language": "en"
+      "language": "en",
+      "channels": [
+        "ad_print",
+        "editorial_long",
+        "landing_page"
+      ]
     },
     {
       "id": "C-shell-fleet-saving-calculation",
       "kind": "case",
-      "version": 4,
+      "version": 5,
       "title": "壳牌车队用油：公开一笔能重算的净收益账，让更高单价成为可判断的投资",
       "tags": [
         "壳牌",
@@ -6065,12 +6100,18 @@
         ]
       },
       "learning_origin": "book_canon",
-      "language": "en"
+      "language": "en",
+      "channels": [
+        "b2b_collateral",
+        "ad_print",
+        "landing_page",
+        "email"
+      ]
     },
     {
       "id": "C-wallachs-service-evidence",
       "kind": "case",
-      "version": 4,
+      "version": 5,
       "title": "沃勒斯：用一件小麻烦、一份服务记录和清楚规则，把友善变成可体验的理由",
       "tags": [
         "Wallachs",
@@ -6224,12 +6265,18 @@
         ]
       },
       "learning_origin": "book_canon",
-      "language": "en"
+      "language": "en",
+      "channels": [
+        "brand_ad",
+        "ad_print",
+        "editorial_long",
+        "customer_reply"
+      ]
     },
     {
       "id": "C-shell-pipeline-objection",
       "kind": "case",
-      "version": 4,
+      "version": 5,
       "title": "壳牌管道：先承认保护风景的共同立场，再让读者重看已经复原的现场",
       "tags": [
         "壳牌",
@@ -6382,12 +6429,17 @@
         ]
       },
       "learning_origin": "book_canon",
-      "language": "en"
+      "language": "en",
+      "channels": [
+        "brand_ad",
+        "ad_print",
+        "editorial_long"
+      ]
     },
     {
       "id": "C-avis-service-positioning",
       "kind": "case",
-      "version": 4,
+      "version": 5,
       "title": "爱维斯：把第二名转成服务动机，再用旅客会遇到的小事兑现",
       "tags": [
         "爱维斯",
@@ -6540,12 +6592,18 @@
         ]
       },
       "learning_origin": "book_canon",
-      "language": "en"
+      "language": "en",
+      "channels": [
+        "brand_ad",
+        "ad_print",
+        "ad_social",
+        "headline"
+      ]
     },
     {
       "id": "C-sugarman-scale-buyer-questions",
       "kind": "case",
-      "version": 4,
+      "version": 5,
       "title": "秤的重量问询：把被忽略的规格变成足以决策的答案",
       "tags": [
         "买家提问",
@@ -6664,12 +6722,18 @@
         ]
       },
       "learning_origin": "book_canon",
-      "language": "en"
+      "language": "en",
+      "channels": [
+        "pdp",
+        "b2b_collateral",
+        "email",
+        "customer_reply"
+      ]
     },
     {
       "id": "C-sugarman-grapefruit-origin-offer",
       "kind": "case",
-      "version": 4,
+      "version": 5,
       "title": "葡萄柚：用可想象的筛选动作建立品质，再让家庭试吃完成说服",
       "tags": [
         "葡萄柚",
@@ -6830,12 +6894,18 @@
         ]
       },
       "learning_origin": "book_canon",
-      "language": "en"
+      "language": "en",
+      "channels": [
+        "ad_print",
+        "pdp",
+        "landing_page",
+        "email"
+      ]
     },
     {
       "id": "C-sugarman-magicstat-objection-sequence",
       "kind": "case",
-      "version": 4,
+      "version": 5,
       "title": "Magic Stat 恒温器：先解开安装顾虑，再把技术写成一天的舒适体验",
       "tags": [
         "MagicStat",
@@ -6974,12 +7044,17 @@
         ]
       },
       "learning_origin": "book_canon",
-      "language": "en"
+      "language": "en",
+      "channels": [
+        "ad_print",
+        "pdp",
+        "landing_page"
+      ]
     },
     {
       "id": "C-sugarman-swatch-choice-context",
       "kind": "case",
-      "version": 4,
+      "version": 5,
       "title": "瑞士军用手表：首轮广告聚焦单款，型录再帮助比较",
       "tags": [
         "瑞士军用手表",
@@ -7114,12 +7189,18 @@
         ]
       },
       "learning_origin": "book_canon",
-      "language": "en"
+      "language": "en",
+      "channels": [
+        "ad_print",
+        "landing_page",
+        "pdp",
+        "b2b_collateral"
+      ]
     },
     {
       "id": "C-sugarman-apf-clock-calculator",
       "kind": "case",
-      "version": 4,
+      "version": 5,
       "title": "APF 时钟计算器：先把新功能接到买家的工作，再决定如何推销",
       "tags": [
         "APF",
@@ -7249,12 +7330,17 @@
         ]
       },
       "learning_origin": "book_canon",
-      "language": "en"
+      "language": "en",
+      "channels": [
+        "ad_print",
+        "pdp",
+        "landing_page"
+      ]
     },
     {
       "id": "C-sugarman-mail-order-mansion",
       "kind": "case",
-      "version": 4,
+      "version": 5,
       "title": "邮购豪宅：故事能制造欲望，但仍要辨认真正的购买意向",
       "tags": [
         "豪宅",
@@ -7357,12 +7443,17 @@
         ]
       },
       "learning_origin": "book_canon",
-      "language": "en"
+      "language": "en",
+      "channels": [
+        "ad_print",
+        "editorial_long",
+        "landing_page"
+      ]
     },
     {
       "id": "C-sugarman-1976-commemorative-jewelry",
       "kind": "case",
-      "version": 4,
+      "version": 5,
       "title": "1976 年灯笼项链：把会过期的纪念主题转成持久的佩戴理由",
       "tags": [
         "热点",
@@ -7489,12 +7580,17 @@
         ]
       },
       "learning_origin": "book_canon",
-      "language": "en"
+      "language": "en",
+      "channels": [
+        "ad_print",
+        "pdp",
+        "brand_ad"
+      ]
     },
     {
       "id": "C-sugarman-precor-fiction-boundary",
       "kind": "case",
-      "version": 4,
+      "version": 5,
       "title": "Precor 划船机：让故事里的空间限制成为产品出场理由",
       "tags": [
         "Precor",
@@ -7618,12 +7714,17 @@
         ]
       },
       "learning_origin": "book_canon",
-      "language": "en"
+      "language": "en",
+      "channels": [
+        "ad_print",
+        "editorial_long",
+        "brand_story"
+      ]
     },
     {
       "id": "C-sugarman-nautilus-participation",
       "kind": "case",
-      "version": 4,
+      "version": 5,
       "title": "Nautilus拼写活动：把广告变成参与任务，同时区分解谜者与买家",
       "tags": [
         "Nautilus",
@@ -7732,12 +7833,17 @@
         ]
       },
       "learning_origin": "book_canon",
-      "language": "en"
+      "language": "en",
+      "channels": [
+        "ad_print",
+        "ad_social",
+        "landing_page"
+      ]
     },
     {
       "id": "C-sugarman-gold-chains-confounds",
       "kind": "case",
-      "version": 4,
+      "version": 5,
       "title": "黄金空间项链：用选择故事制造幽默，同时检验品牌关联与真实销量原因",
       "tags": [
         "黄金项链",
@@ -7849,12 +7955,17 @@
         ]
       },
       "learning_origin": "book_canon",
-      "language": "en"
+      "language": "en",
+      "channels": [
+        "ad_print",
+        "brand_story",
+        "pdp"
+      ]
     },
     {
       "id": "C-zebra-saddle-creek-workflow-proof",
       "kind": "case",
-      "version": 3,
+      "version": 4,
       "title": "Zebra × Saddle Creek：用岗位动作串起技术能力、经营价值与实施信心",
       "tags": [
         "Zebra",
@@ -7976,12 +8087,18 @@
           "How do I show what changes in the customer's workflow"
         ]
       },
-      "learning_origin": "benchmark_study"
+      "learning_origin": "benchmark_study",
+      "channels": [
+        "b2b_collateral",
+        "landing_page",
+        "pdp",
+        "email"
+      ]
     },
     {
       "id": "C-cialdini-samples-and-gifts",
       "kind": "case",
-      "version": 4,
+      "version": 5,
       "title": "免费试用的双重力量：先让产品被体验，再让下一步自然发生",
       "tags": [
         "互惠",
@@ -8131,12 +8248,18 @@
         ]
       },
       "learning_origin": "book_canon",
-      "language": "en"
+      "language": "en",
+      "channels": [
+        "landing_page",
+        "pdp",
+        "email",
+        "exhibition"
+      ]
     },
     {
       "id": "C-cialdini-car-quote-changed",
       "kind": "case",
-      "version": 4,
+      "version": 5,
       "title": "汽车低价诱饵：决定为何会长出新的支持理由",
       "tags": [
         "承诺和一致",
@@ -8259,12 +8382,17 @@
         ]
       },
       "learning_origin": "book_canon",
-      "language": "en"
+      "language": "en",
+      "channels": [
+        "pdp",
+        "landing_page",
+        "customer_reply"
+      ]
     },
     {
       "id": "C-cialdini-scripted-testimonials",
       "kind": "case",
-      "version": 4,
+      "version": 5,
       "title": "街访见证的说服力：让同类人的经历回答眼前疑问",
       "tags": [
         "社会认同",
@@ -8408,12 +8536,18 @@
         ]
       },
       "learning_origin": "book_canon",
-      "language": "en"
+      "language": "en",
+      "channels": [
+        "landing_page",
+        "pdp",
+        "ad_social",
+        "video_script"
+      ]
     },
     {
       "id": "C-cialdini-sanka-authority",
       "kind": "case",
-      "version": 4,
+      "version": 5,
       "title": "桑卡咖啡广告：发言者身份如何改变同一句主张的分量",
       "tags": [
         "权威",
@@ -8542,12 +8676,17 @@
         ]
       },
       "learning_origin": "book_canon",
-      "language": "en_translated"
+      "language": "en_translated",
+      "channels": [
+        "brand_ad",
+        "video_script",
+        "landing_page"
+      ]
     },
     {
       "id": "C-cialdini-beef-supply-notice",
       "kind": "case",
-      "version": 4,
+      "version": 5,
       "title": "牛肉供货通知：把真实稀缺与信息提前量写成采购理由",
       "tags": [
         "短缺",
@@ -8673,12 +8812,17 @@
         ]
       },
       "learning_origin": "book_canon",
-      "language": "en"
+      "language": "en",
+      "channels": [
+        "email",
+        "b2b_collateral",
+        "customer_reply"
+      ]
     },
     {
       "id": "C-cialdini-cookie-availability",
       "kind": "case",
-      "version": 4,
+      "version": 5,
       "title": "曲奇实验：静态稀缺、刚失去的机会与他人需求，分别改变什么",
       "tags": [
         "短缺",
@@ -8811,11 +8955,16 @@
         ]
       },
       "learning_origin": "book_canon",
-      "language": "en"
+      "language": "en",
+      "channels": [
+        "landing_page",
+        "pdp",
+        "email"
+      ]
     },
     {
       "id": "C-vgc-noticing",
-      "version": 2,
+      "version": 3,
       "title": "从观察细节找到联系｜Noticing",
       "tags": [
         "观察",
@@ -8881,11 +9030,17 @@
           "How do I find a product detail worth writing about"
         ]
       },
-      "learning_origin": "benchmark_study"
+      "learning_origin": "benchmark_study",
+      "channels": [
+        "brand_ad",
+        "editorial_long",
+        "pdp",
+        "ad_social"
+      ]
     },
     {
       "id": "C-vgc-horrible-horrible-copy",
-      "version": 2,
+      "version": 3,
       "title": "检查承诺怎样影响读者｜Horrible, horrible copy",
       "tags": [
         "承诺",
@@ -8950,11 +9105,17 @@
           "Does the ad imply a guaranteed outcome"
         ]
       },
-      "learning_origin": "benchmark_study"
+      "learning_origin": "benchmark_study",
+      "channels": [
+        "headline",
+        "landing_page",
+        "pdp",
+        "email"
+      ]
     },
     {
       "id": "C-vgc-artificial-writing",
-      "version": 2,
+      "version": 3,
       "title": "为表达补入亲历细节｜Artificial writing",
       "tags": [
         "真实经历",
@@ -9019,11 +9180,17 @@
           "How do I give the draft a real person's voice"
         ]
       },
-      "learning_origin": "benchmark_study"
+      "learning_origin": "benchmark_study",
+      "channels": [
+        "editorial_long",
+        "email",
+        "ad_social",
+        "brand_story"
+      ]
     },
     {
       "id": "C-vgc-meeting-your-firstborn-child",
-      "version": 2,
+      "version": 3,
       "title": "用情绪转折替换笼统感言｜Meeting your firstborn child",
       "tags": [
         "场景",
@@ -9088,11 +9255,16 @@
           "How do I make the emotional turn visible"
         ]
       },
-      "learning_origin": "benchmark_study"
+      "learning_origin": "benchmark_study",
+      "channels": [
+        "editorial_long",
+        "brand_story",
+        "video_script"
+      ]
     },
     {
       "id": "C-vgc-not-doing-your-job",
-      "version": 2,
+      "version": 3,
       "title": "给已有素材留出联想时间｜Not doing your job",
       "tags": [
         "创意",
@@ -9157,11 +9329,16 @@
           "How can I find a fresh angle from existing facts"
         ]
       },
-      "learning_origin": "benchmark_study"
+      "learning_origin": "benchmark_study",
+      "channels": [
+        "headline",
+        "brand_ad",
+        "ad_social"
+      ]
     },
     {
       "id": "C-vgc-persona",
-      "version": 2,
+      "version": 3,
       "title": "从一个人的处境找到共鸣｜Person(a)",
       "tags": [
         "受众",
@@ -9226,11 +9403,16 @@
           "How can a real person's situation guide the copy"
         ]
       },
-      "learning_origin": "benchmark_study"
+      "learning_origin": "benchmark_study",
+      "channels": [
+        "email",
+        "landing_page",
+        "ad_social"
+      ]
     },
     {
       "id": "C-vgc-predicting-the-success-of-an-ad-campaign",
-      "version": 2,
+      "version": 3,
       "title": "先诊断受众与交易条件｜Predicting the success of an ad campaign",
       "tags": [
         "投放诊断",
@@ -9298,11 +9480,16 @@
           "Is the problem the audience, the offer, or the creative"
         ]
       },
-      "learning_origin": "benchmark_study"
+      "learning_origin": "benchmark_study",
+      "channels": [
+        "ad_social",
+        "landing_page",
+        "email"
+      ]
     },
     {
       "id": "C-vgc-robbing-and-writing",
-      "version": 2,
+      "version": 3,
       "title": "把反复修改写进具体场景｜Robbing and writing",
       "tags": [
         "修改",
@@ -9366,11 +9553,16 @@
           "How do actions pace a scene about revision"
         ]
       },
-      "learning_origin": "benchmark_study"
+      "learning_origin": "benchmark_study",
+      "channels": [
+        "editorial_long",
+        "video_script",
+        "brand_story"
+      ]
     },
     {
       "id": "C-vgc-love",
-      "version": 2,
+      "version": 3,
       "title": "用一个具体时刻表达大概念｜Love",
       "tags": [
         "具体化",
@@ -9434,11 +9626,17 @@
           "The emotion is too abstract"
         ]
       },
-      "learning_origin": "benchmark_study"
+      "learning_origin": "benchmark_study",
+      "channels": [
+        "brand_ad",
+        "brand_story",
+        "editorial_long",
+        "ad_social"
+      ]
     },
     {
       "id": "C-vgc-good-copywriting-practice",
-      "version": 2,
+      "version": 3,
       "title": "固定为一个具体的人练笔｜Good copywriting practice",
       "tags": [
         "读者意识",
@@ -9502,11 +9700,16 @@
           "The draft sounds like a broadcast"
         ]
       },
-      "learning_origin": "benchmark_study"
+      "learning_origin": "benchmark_study",
+      "channels": [
+        "email",
+        "editorial_long",
+        "landing_page"
+      ]
     },
     {
       "id": "C-vgc-writing-immersive-stories",
-      "version": 2,
+      "version": 3,
       "title": "用动作、对话与留白制造临场感｜Writing immersive stories",
       "tags": [
         "场景",
@@ -9572,11 +9775,16 @@
           "The story tells what people felt without showing what happened"
         ]
       },
-      "learning_origin": "benchmark_study"
+      "learning_origin": "benchmark_study",
+      "channels": [
+        "editorial_long",
+        "brand_story",
+        "video_script"
+      ]
     },
     {
       "id": "C-vgc-writing-slow",
-      "version": 2,
+      "version": 3,
       "title": "让思考跟上成稿速度｜Writing, slow",
       "tags": [
         "慢写",
@@ -9641,11 +9849,16 @@
           "How do I check whether a polished draft actually makes sense"
         ]
       },
-      "learning_origin": "benchmark_study"
+      "learning_origin": "benchmark_study",
+      "channels": [
+        "editorial_long",
+        "landing_page",
+        "b2b_collateral"
+      ]
     },
     {
       "id": "C-vgc-a-poetic-masterpiece",
-      "version": 2,
+      "version": 3,
       "title": "用共同记忆赋予物品价值｜A poetic masterpiece",
       "tags": [
         "排比",
@@ -9712,11 +9925,16 @@
           "How do I use repetition without padding copy"
         ]
       },
-      "learning_origin": "benchmark_study"
+      "learning_origin": "benchmark_study",
+      "channels": [
+        "brand_ad",
+        "email",
+        "editorial_long"
+      ]
     },
     {
       "id": "C-vgc-showing-vs-telling",
-      "version": 2,
+      "version": 3,
       "title": "让具体行为承担情感｜Showing vs. telling",
       "tags": [
         "展示而非告知",
@@ -9782,11 +10000,17 @@
           "The copy calls the service thoughtful without an example"
         ]
       },
-      "learning_origin": "benchmark_study"
+      "learning_origin": "benchmark_study",
+      "channels": [
+        "brand_ad",
+        "pdp",
+        "landing_page",
+        "ad_social"
+      ]
     },
     {
       "id": "C-vgc-vignettes",
-      "version": 2,
+      "version": 3,
       "title": "用一个瞬间练习叙事收放｜Vignettes",
       "tags": [
         "微场景",
@@ -9852,11 +10076,16 @@
           "Where should the vignette end"
         ]
       },
-      "learning_origin": "benchmark_study"
+      "learning_origin": "benchmark_study",
+      "channels": [
+        "editorial_long",
+        "ad_social",
+        "brand_story"
+      ]
     },
     {
       "id": "C-vgc-benefits",
-      "version": 2,
+      "version": 3,
       "title": "追问收益背后的收益｜Benefits",
       "tags": [
         "利益挖掘",
@@ -9923,11 +10152,17 @@
           "Which deeper benefit actually matters to the reader"
         ]
       },
-      "learning_origin": "benchmark_study"
+      "learning_origin": "benchmark_study",
+      "channels": [
+        "pdp",
+        "landing_page",
+        "b2b_collateral",
+        "ad_social"
+      ]
     },
     {
       "id": "C-vgc-one-of-the-best-copywriting-exercises",
-      "version": 3,
+      "version": 4,
       "title": "压缩文章并核对信息损耗｜One of the best copywriting exercises",
       "tags": [
         "精简",
@@ -9995,11 +10230,17 @@
           "How do I shorten copy and keep the facts intact"
         ]
       },
-      "learning_origin": "benchmark_study"
+      "learning_origin": "benchmark_study",
+      "channels": [
+        "editorial_long",
+        "landing_page",
+        "email",
+        "microcopy"
+      ]
     },
     {
       "id": "C-vgc-writing-better-dialogue",
-      "version": 2,
+      "version": 3,
       "title": "让对话标签退到背景｜Writing better dialogue",
       "tags": [
         "对话",
@@ -10066,7 +10307,12 @@
           "Do we need a speaker tag on every line"
         ]
       },
-      "learning_origin": "benchmark_study"
+      "learning_origin": "benchmark_study",
+      "channels": [
+        "video_script",
+        "editorial_long",
+        "ad_social"
+      ]
     },
     {
       "id": "C-xiaomi-su7-2026-capri-blue-billboard-copy",
@@ -10137,7 +10383,7 @@
         "陌生产品或品牌优先交代是谁、卖什么。单张广告承担规格解释时，保留影响决策的证据。",
         "篇幅依实际观看情境决定。保留需要披露的条件，编辑反馈只支持对写法的评价。"
       ],
-      "version": 1,
+      "version": 2,
       "application": {
         "steps": [
           "记录受众对品牌和品类的熟悉程度，确认广告后面有哪些实际可达的信息入口。",
@@ -10153,7 +10399,13 @@
           "text": "Shade for the slower hours.",
           "note": "自拟遮阳篷广告练习。假设画面已经清楚展示遮阳篷和露台，用日常节奏写使用体验。并非小米原文或官方译文。"
         }
-      }
+      },
+      "channels": [
+        "outdoor",
+        "brand_ad",
+        "headline",
+        "exhibition"
+      ]
     },
     {
       "id": "C-bly-headlines-filter-readers",
@@ -10241,8 +10493,15 @@
         "标题单独出现时优先保留必要的识别和适用条件。",
         "4U 只用于编辑检查，紧迫性须有真实依据。历史广告中的数字不转用。"
       ],
-      "version": 2,
-      "language": "en"
+      "version": 3,
+      "language": "en",
+      "channels": [
+        "headline",
+        "ad_print",
+        "ad_social",
+        "landing_page",
+        "email"
+      ]
     },
     {
       "id": "C-bly-blackmer-application-fit",
@@ -10324,8 +10583,14 @@
         "没有同口径的竞品数据时，只陈述本产品的已知能力和适配条件。",
         "行业共用的真实工艺也可成为有价值的说明，称为独家要额外核实。"
       ],
-      "version": 2,
-      "language": "en"
+      "version": 3,
+      "language": "en",
+      "channels": [
+        "b2b_collateral",
+        "ad_print",
+        "pdp",
+        "landing_page"
+      ]
     },
     {
       "id": "C-bly-stock-shipment-implied-claim",
@@ -10405,8 +10670,14 @@
       "transfer_limits": [
         "真正需要的限定放在主张近处。无法核对的现货承诺不加入稿件。"
       ],
-      "version": 2,
-      "language": "en"
+      "version": 3,
+      "language": "en",
+      "channels": [
+        "b2b_collateral",
+        "pdp",
+        "email",
+        "customer_reply"
+      ]
     },
     {
       "id": "C-bly-sales-letter-brochure-reply",
@@ -10491,8 +10762,14 @@
       "transfer_limits": [
         "按读者关系和购买进度取舍、核对可兑现的请求。纸质投递、抽奖与回复表现不能直接迁移到电子邮件。"
       ],
-      "version": 2,
-      "language": "en"
+      "version": 3,
+      "language": "en",
+      "channels": [
+        "email",
+        "b2b_collateral",
+        "customer_reply",
+        "exhibition"
+      ]
     },
     {
       "id": "C-schwartz-awareness-and-postum-entry",
@@ -11600,6 +11877,64 @@
         "C-cialdini-beef-supply-notice",
         "C-cialdini-cookie-availability",
         "C-cialdini-sanka-authority"
+      ]
+    },
+    {
+      "revision": 17,
+      "date": "2026-12-04",
+      "reason": "为全部 50 篇尚未标注 channels 的历史案例补齐适用渠道标签，确保 --channel email/pdp/landing_page/b2b_collateral 等筛选 100% 覆盖",
+      "added": [],
+      "updated": [
+        "C-fireball-question-sequence",
+        "C-dc10-objection-rewrite",
+        "C-scale-editing-exercise",
+        "C-rolls-royce-specific-detail",
+        "C-dove-positioning-continuity",
+        "C-rinso-useful-information-strategy",
+        "C-shell-fleet-saving-calculation",
+        "C-wallachs-service-evidence",
+        "C-shell-pipeline-objection",
+        "C-avis-service-positioning",
+        "C-sugarman-scale-buyer-questions",
+        "C-sugarman-grapefruit-origin-offer",
+        "C-sugarman-magicstat-objection-sequence",
+        "C-sugarman-swatch-choice-context",
+        "C-sugarman-apf-clock-calculator",
+        "C-sugarman-mail-order-mansion",
+        "C-sugarman-1976-commemorative-jewelry",
+        "C-sugarman-precor-fiction-boundary",
+        "C-sugarman-nautilus-participation",
+        "C-sugarman-gold-chains-confounds",
+        "C-zebra-saddle-creek-workflow-proof",
+        "C-cialdini-samples-and-gifts",
+        "C-cialdini-car-quote-changed",
+        "C-cialdini-scripted-testimonials",
+        "C-cialdini-sanka-authority",
+        "C-cialdini-beef-supply-notice",
+        "C-cialdini-cookie-availability",
+        "C-vgc-noticing",
+        "C-vgc-horrible-horrible-copy",
+        "C-vgc-artificial-writing",
+        "C-vgc-meeting-your-firstborn-child",
+        "C-vgc-not-doing-your-job",
+        "C-vgc-persona",
+        "C-vgc-predicting-the-success-of-an-ad-campaign",
+        "C-vgc-robbing-and-writing",
+        "C-vgc-love",
+        "C-vgc-good-copywriting-practice",
+        "C-vgc-writing-immersive-stories",
+        "C-vgc-writing-slow",
+        "C-vgc-a-poetic-masterpiece",
+        "C-vgc-showing-vs-telling",
+        "C-vgc-vignettes",
+        "C-vgc-benefits",
+        "C-vgc-one-of-the-best-copywriting-exercises",
+        "C-vgc-writing-better-dialogue",
+        "C-xiaomi-su7-2026-capri-blue-billboard-copy",
+        "C-bly-headlines-filter-readers",
+        "C-bly-blackmer-application-fit",
+        "C-bly-stock-shipment-implied-claim",
+        "C-bly-sales-letter-brochure-reply"
       ]
     }
   ]

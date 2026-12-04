@@ -1,6 +1,6 @@
 # copywriting-learning
 
-[简体中文说明](README.zh-CN.md) · [Case 1: One Product × Six Genres](#case-1-one-product--six-genre-copy-firewall-kova-64-grinder) · [Case 2: B2B Trade-Show Follow-Up](#case-2-b2b-customer-communicationtrade-show-follow-up) · [How It Works](#architecture--how-it-works) · [Who Is This For](#who-is-this-for) · [Library Overview](#inside-the-library-catalogjson-r16) · [Get Started](#get-started)
+[简体中文说明](README.zh-CN.md) · [Case 1: One Product × Six Genres](#case-1-one-product--six-genre-copy-firewall-kova-64-grinder) · [Case 2: B2B Trade-Show Follow-Up](#case-2-b2b-customer-communicationtrade-show-follow-up) · [How It Works](#architecture--how-it-works) · [Who Is This For](#who-is-this-for) · [Library Overview](#inside-the-library-catalogjson-r17) · [Get Started](#get-started)
 
 ## Stop shipping AI buzzword soup—and stop writing brand ads like spec sheets.
 
@@ -10,7 +10,7 @@
 - **Prevent "library-template" drift:** On open-ended headlines, feed hooks, and 3-second video openers, one slot is reserved for a **Blank-Slate Native Option drafted by a clean subagent with zero skill or library context**.
 - **Right-size the workflow:** Routes light edits, clear-direction greenfield drafts, draft reviews, and open-ended multi-angle work on demand—tightening what could make buyers order the wrong thing (`QA-1`–`QA-5`) without pre-locking creative choices.
 
-**v1.5.2 · `catalog.json` `r16` · 41 verified sources · 35 searchable methods (`M-001`–`M-035`) · 58 bilingual cases (116 cards, with verified English originals across classic books) · 1 verified English voice (`V-candid-product-en`) · `--lang en|zh` routing · 6-Genre Copy Firewall · `qa_check.py`**
+**v1.5.3 · `catalog.json` `r17` · 41 verified sources · 35 searchable methods (`M-001`–`M-035`) · 58 bilingual cases (100% channel-tagged, verified English originals across classic books) · 1 verified English voice (`V-candid-product-en`) · `--lang en|zh` routing · `qa_check.py` (unit-case & sign-exact)**
 
 [English Case Index](library/README.en.md) · [中文案例索引](library/README.md) · [Writing Guide & 6-Genre Firewall](references/writing.md) · [Objective QA Gate](references/copy-qa-gate.md) · [Empirical Voice Spec](library/voices/README.md) · [Pairs with `art-direction-learning`](https://github.com/XavierCrea/art-direction-learning)
 
@@ -49,7 +49,7 @@
 
 ### 1. On-Demand Triage + 6-Genre Copy Firewall
 
-`copywriting-learning v1.5.2` avoids pre-locking routine writing tasks—clear-direction drafts go straight to copy + QA, escalating to case lookup and clean-subagent blind drafting only when direction is open or stuck:
+`copywriting-learning v1.5.3` avoids pre-locking routine writing tasks—clear-direction drafts go straight to copy + QA, escalating to case lookup and clean-subagent blind drafting only when direction is open or stuck:
 
 ```mermaid
 flowchart LR
@@ -78,14 +78,14 @@ flowchart LR
 
 ```text
 copywriting-learning/
-├── SKILL.md                   # Skill entry point, triage & bilingual --lang routing (v1.5.2)
+├── SKILL.md                   # Skill entry point, triage & bilingual --lang routing (v1.5.3)
 ├── references/                # Lean on-demand guides
 │   ├── writing.md             # 6-Genre Firewall, VoC, bilingual routing, handoff & native option
 │   ├── copy-qa-gate.md        # QA-1–QA-5 gate, buyer-misread check & 12 presets
 │   ├── learning.md            # Book/case ingestion & feedback recording guide
 │   ├── knowledge-contract.md  # Schema, evidence basis & patch contract
 │   └── source-guide.md        # Source verification & citation limits
-├── library/                   # Bilingual searchable library (catalog.json r16)
+├── library/                   # Bilingual searchable library (catalog.json r17)
 │   ├── catalog.json           # 41 sources · 35 methods · 58 cases · 1 feedback
 │   ├── cases/ & cases/en/     # 58 bilingual case pairs (116 cards)
 │   └── voices/                # Empirical language-isolated voices (V-candid-product-en)
@@ -110,7 +110,7 @@ copywriting-learning/
 
 ---
 
-## Inside the Library (`catalog.json` `r16`)
+## Inside the Library (`catalog.json` `r17`)
 
 Every record separates **`book_canon`**, **`benchmark_study`**, **`co_dissected_teardown`**, and **`task_feedback`**, preserving exact edition/page or EPUB chapter locators, observed craft, transfer limits, and modern `QA-1`–`QA-5` guardrails:
 

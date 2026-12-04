@@ -2,6 +2,13 @@
 
 [English](CHANGELOG.en.md)
 
+## v1.5.3
+
+- **加固 `scripts/qa_check.py` 工程量纲精度**：对带数字的工程单位（如 `20mA`、`5mW`、`10mΩ`、`10V`）启用**单位区分大小写 + 正负号前边界检查**（`20MA` 不再误满足 `20mA`，`-10V` / `−10V` / `输出-10V` 不再误满足 `10V`，同时保留 `5-10V` 范围与普通英文短语宽松匹配）；`tests/test_qa_check.py` 扩充至 9 项回归测试。
+- **加固 `scripts/library.py` 证据诚实度校验与英文原句区分**：`validate()` 拦截缺乏对应已核验市场/反馈证据的 `field_validated` / `user_endorsed` 错标，`infer_evidence_stage()` 严格由真实证据推导；`get` / `search` 新增 `has_verified_original_english` 布尔字段，把“可读英文笔记卡”与“已核验一手英文原句”明确区分；新增 `tests/test_library.py` 4 项回归测试。
+- **全库 58 篇案例 100% 补齐 `channels` 标签（`catalog.json` `r17`）并确立 Markdown 为正文真源**：一次性为剩余 50 篇老案例补齐适用渠道（`--channel email` 现可直接检索到 Bly 销售信等指南推荐案例）；收敛 `tools/render_cases.py` 仅负责生成/核对 `library/README.md` 索引与文件存在性，不再覆写手写中文案例卡；同步将劳斯莱斯中英卡片正文与结果摘要统一校对为英文原版 `607 words / 607 词`。
+- **消除跨文件规则冲突与冗余**：[references/copy-qa-gate.md](references/copy-qa-gate.md) 明确拆分**阻断硬错（必须修）**与**人工复核提醒（`WARN`，字面/工程用法可保留）**；[references/writing.md](references/writing.md) 明确设计交接段沿用 B2B 选型图/独立海报保留关键规格例外、明定 `SKILL.md` 为稿数与子代理触发的唯一裁决源、补齐 `M-032`–`M-035` 症状路由与 `M-007`/`M-025`/`M-032` 精简分工；[library/voices/V-candid-product-en.md](library/voices/V-candid-product-en.md) 改用载体名称替代易错位数字编号。
+
 ## v1.5.2
 
 - **新增 Harry Dry《Marketing Examples》高信噪比改写与冷邮件实证包（`catalog.json` `r14`）**：精读 11 篇官网原文及 16 张关键配图，新增 11 项来源（`S-me-*`）、4 条方法（`M-032` 逐句排雷与去落地页黑话、`M-033` 单句八重古典修辞节奏、`M-034` B2B 冷邮件 PPP/先给价值/请教信/单句问、`M-035` 单问题采集客户原话与餐桌朗读检验）与 4 组中英双语案例卡（`C-me-*`）。

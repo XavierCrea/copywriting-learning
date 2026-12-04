@@ -5,7 +5,7 @@ description: >-
   基于真实事实、体裁边界与可追溯案例撰写、改写或评审广告、社媒图文、短视频脚本、详情页、落地页、营销邮件和客户回复。从书籍、案例与实战反馈中沉淀可复用的写法。
 metadata:
   display_name: Copywriting · 实证文案研究与案例学习
-  version: "1.5.2"
+  version: "1.5.3"
 ---
 
 # 实证文案研究与案例学习 (Evidence-Based Copywriting & Case Learning)

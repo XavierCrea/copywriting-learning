@@ -134,24 +134,44 @@ RISKY_CLAIMS_ZH = [
 ]
 
 PASSIVE_EN_RE = re.compile(r"\b(?:is|are|was|were|be|been|being)\s+[a-z]+ed\b", re.IGNORECASE)
+ENGINEERING_UNIT_RE = re.compile(r"^[+\-\u2212]?\d+(?:\.\d+)?\s*[A-Za-z\u00b5\u03bc\u03a9\u00b0%]{1,5}$")
 
 
 def term_matches(term: str, text: str) -> bool:
     """Enforce alphanumeric/numeric boundaries for codes, numbers, and units (so '10V' never
-    matches '110V' and '15A' never matches '115A'), while keeping substring match for pure CJK."""
+    matches '110V' or '-10V', '15A' never matches '115A', and '20mA' never matches '20MA'),
+    while keeping case-insensitive matching for plain English phrases and substring match for pure CJK."""
     t = term.strip()
     if not t:
         return False
     if re.search(r"[A-Za-z0-9]", t):
-        prefix = r"(?<![A-Za-z0-9.])" if re.match(r"[A-Za-z0-9]", t[0]) else ""
+        is_eng_unit = bool(ENGINEERING_UNIT_RE.match(t))
+        flags = 0 if is_eng_unit else re.IGNORECASE
+        if t[0] in ("-", "\u2212"):
+            core = r"[-\u2212]" + re.escape(t[1:])
+            prefix = r"(?<![A-Za-z0-9.])"
+        elif t[0] == "+":
+            core = re.escape(t)
+            prefix = r"(?<![A-Za-z0-9.])"
+        else:
+            core = re.escape(t)
+            prefix = r"(?<![A-Za-z0-9.])" if re.match(r"[A-Za-z0-9]", t[0]) else ""
         if t[-1].isdigit():
             suffix = r"(?![A-Za-z0-9]|\.\d)"
         elif re.match(r"[A-Za-z0-9]", t[-1]):
             suffix = r"(?![A-Za-z0-9])"
         else:
             suffix = ""
-        pattern = prefix + re.escape(t) + suffix
-        return re.search(pattern, text, re.IGNORECASE) is not None
+        pattern = prefix + core + suffix
+        for m in re.finditer(pattern, text, flags):
+            start = m.start()
+            if t[0].isdigit() and start > 0 and text[start - 1] in ("-", "\u2212"):
+                # Reject unary negative sign (e.g. '-10V', '(-10V)', '输出-10V'), while allowing range dashes like '5-10V'
+                prev2 = text[start - 2] if start >= 2 else ""
+                if start == 1 or not re.match(r"[A-Za-z0-9]", prev2):
+                    continue
+            return True
+        return False
     return t.casefold() in text.casefold()
 
 
